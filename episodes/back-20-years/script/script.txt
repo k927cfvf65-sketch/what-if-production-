@@ -1,0 +1,162 @@
+# Marked narration script — words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence (v2: dead-air beats 0.4–0.8 s, end card only longer)
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# <say_x> starts a quoted line by character x (you, nana, mum, theo) for the speaker tag; it ends at the next shot or say cue.
+# VOICES (option B, chosen 12 Dec 2026): the user's narrator take reads everything EXCEPT the quoted <say_nana>/<say_theo>/<say_mum> lines
+#   (paste files voiceover_NARRATOR_PART_N). Those 10 lines are separate clips in vo/characters/ (lines.json, in script order), placed
+#   right after the narrator words before them. YOU's quoted lines stay in the narrator take.
+# Cast: YOU (red hoodie) · NANA JUNE (sage cardigan, round glasses, white bun, blue iris) · MUM (terracotta jumper, ponytail, brown iris) · THEO (blue hoodie, backwards cap, green iris)
+# Counter plate: YEAR · AGE (flip digits). Recurring props: the Future Book, the biscuit tin ("chicken fund"), Nana's crossword pen.
+# == COLD OPEN
+[o_sleep] You fall asleep in December, {2026|twenty twenty six}.
+[o_32] You're thirty two years old.
+[o_wake] You wake up <year> in December, {2006|two thousand and six}.
+[o_mirror] You're <twelve> twelve again.
+[o_stars] There are glow in the dark stars on the ceiling. <stuck> You stuck them there yourself.
+[o_knees] Your knees don't hurt. <back> Your back doesn't click.
+[o_head] And you still remember everything. <crash> Every crash. <invent> Every invention. <number> Every number that mattered.
+[o_future] Twenty years of the future, <head> all in your head.
+[o_q] So can you become a billionaire <drive> before you can even drive?
+[o_voice] Then you hear someone downstairs. <sing> They're singing the wrong words to a Christmas song.
+[o_nana] It's Nana June. |0.6|
+[o_years] In your old life, <eleven> you haven't heard that voice in eleven years.
+# == THE KITCHEN
+[k_run] You run downstairs so fast you nearly fall.
+[k_smell] The kitchen smells of burnt toast <lav> and lavender.
+[k_pen] Nana is doing the crossword. <pen> In pen. <always> She always did it in pen.
+[k_hug] You hug her for a very long time.
+[k_chicken] She laughs. <say_nana> "Goodness, chicken. <cry> Are you crying?"
+[k_cards] Later, she beats you at cards. <cheat> She cheats. <badly> Badly.
+[k_mum] Then Mum rushes in, <late> late as always. <mag> She drops a magazine on the table.
+[k_cover] The cover has a mirror on it. <person> It says the Person of the Year <you> is you.
+[k_real] That part is real. <time> Time magazine really picked "You" for {2006|two thousand and six}. <why> It was for everyone making things online. <yt> On YouTube, <blogs> blogs and MySpace.
+[k_face] You look at your face in the mirror. <braces> Braces. <hair> And a haircut Mum did herself.
+# == SCHOOL
+[s_school] School is a disaster.
+[s_maths] Your maths teacher asks you to add two fractions.
+[s_blank] You're thirty two years old. <idea> You have no idea. |0.5|
+[s_theo] At lunch, your best friend Theo <phone> shows off his new phone.
+[s_flip] It flips open. <snake> It has a game with a snake in it.
+[s_text] You try to text him back. <presses> Typing "hello" takes thirteen button presses.
+[s_pc] At home, the family computer <four> takes four minutes to turn on.
+[s_yt] YouTube isn't even two years old. <google> Google has just bought it <price> for {$1.65 billion|one point six five billion dollars}.
+[s_crazy] Lots of people think that's crazy.
+[s_xmas] Then it's Christmas Day. <every> You know what's in every present. <act> You act surprised eleven times.
+# == THE PLAN
+[p_plan] So you make a plan.
+[p_book] That night, you write down everything you remember. <name> You call it the Future Book.
+[p_page] Page one has just one line. <line> {March 2015. Nana.|March, twenty fifteen. Nana.} |0.5|
+[p_money] Every other page is about money.
+[p_probs] But there are a few problems.
+[p_twelve] You're twelve. <shares> Nobody lets a twelve year old buy shares.
+[p_pocket] You have eleven dollars of pocket money.
+[p_lotto] You try to remember a lottery number. <twenty> Just one, from twenty years of draws.
+[p_zero] You remember zero. |0.5|
+[p_date] But you do remember one date. <jan> The ninth of January.
+# == THE PHONE
+[i_tell] You tell Theo a secret. <say_you> "In three weeks, a man in black <phone> will hold up a phone.
+[i_glass] It has no keys. <button> Just one button, <glass> and a glass screen."
+[i_snake] Theo says, <say_theo> "So how do you play Snake on it?"
+[i_stage] Then, on the ninth of January, <year> {2007|two thousand and seven}, it happens.
+[i_jobs] Steve Jobs walks on stage <first> and shows the world the first iPhone.
+[i_sale] It goes on sale <june> that June.
+[i_watch] Theo watches the news clip three times. <slow> Then he turns to you, very slowly.
+[i_how] <say_theo> "How did you know that?"
+[i_word] Word gets round school. <kid> You're the kid who knows things.
+[i_exam] Kids pay you in sweets <predict> to predict their exam results. <wrong> You get most of them wrong.
+# == THE CHICKEN FUND
+[n_bowl] You ask Mum for Apple shares. <bowl> She buys you a fruit bowl.
+[n_mum] She doesn't believe a word. <telly> She says you watch too much telly.
+[n_nana] But Nana does. <pretend> Or she pretends to.
+[n_apple] You beg her to buy shares in Apple.
+[n_ok] She says, <say_nana> "The computer people? <alright> All right, chicken. <five> Five hundred dollars. <bday> For your birthday."
+[n_price] Back then, an Apple share cost about three dollars. <split> That's counting all the later splits.
+[n_now] Today, it's over three hundred.
+[n_worth] Nana's five hundred dollars <worth> would now be worth over fifty thousand.
+[n_tin] She keeps the paperwork in a biscuit tin. <fund> She calls it the chicken fund.
+# == BIG IDEAS
+[u_roll] Now you're on a roll. <pitch> You pitch Theo your next big ideas.
+[u_rooms] <say_you> "A website where strangers sleep <spare> in your spare room."
+[u_scary] Theo says, <say_theo> "That's how scary films start."
+[u_taxi] <say_you> "A taxi you call <with> with your phone."
+[u_photo] <say_theo> "My phone can't even take a proper photo."
+[u_real] Both ideas become real companies. <bil> Both end up worth billions.
+[u_yours] Neither of them is yours. |0.4|
+[u_channel] So you start a YouTube channel. <viral> After all, you know exactly what goes viral.
+[u_views] Your first video gets nine views. <six> Nana watches it six times. |0.5|
+# == THE SPOILER
+[h_skip] July, {2007|two thousand and seven}.
+[h_book] The last Harry Potter book comes out. <queue> Theo queues until midnight to get a copy.
+[h_spoil] You tell him how it ends.
+[h_days] He doesn't speak to you for nine days.
+[h_first] In your first life, <drift> you and Theo stopped talking at sixteen. <stupid> Over something stupid.
+[h_back] This time, it's only nine days. <knock> Then he knocks on your door with a football.
+# == THE CRASH
+[c_skip] Then comes the big one. <year> {2008|Two thousand and eight}.
+[c_mum] All of Mum's savings are in the stock market.
+[c_first] In your first life, <half> she lost almost half. <house> You had to sell the house.
+[c_beg] So you beg her to move them. <charts> You draw her charts in felt tip pen.
+[c_listen] And because of the iPhone thing, <finally> she finally listens.
+[c_warn] You think about warning everyone. <felt> But who believes a fourteen year old with felt tips?
+[c_lehman] On the fifteenth of September, <bank> a giant bank called Lehman Brothers <collapse> collapses.
+[c_fall] From its peak, the {S&P 500|S and P five hundred} <pct> falls by about fifty seven percent.
+[c_safe] Mum's savings are safe. <house> You keep the house.
+[c_asks] After that, Mum asks you about everything. <weather> The weather. <lottery> The lottery. <kettle> Which kettle to buy.
+[c_found] Then she finds the Future Book under your bed. <novel> She thinks you're writing a novel. <far> She says it's a bit far fetched.
+# == THE BITCOIN
+[b_skip] Now you're fifteen. <next> And you know what's coming next.
+[b_launch] In January {2009|two thousand and nine}, <on> Bitcoin switches on.
+[b_satoshi] Its creator calls themselves <name> Satoshi Nakamoto. <care> Almost nobody cares.
+[b_oct] That October, <rate> it gets its first price.
+[b_rate] One dollar buys <num> {1,309|one thousand three hundred and nine} bitcoin.
+[b_bday] You have twenty dollars of birthday money.
+[b_card] Nana pays with her card. <game> She thinks it's for a video game.
+[b_total] That's about twenty six thousand bitcoin. <laptop> You keep them on the family laptop.
+[b_pizza] In May {2010|two thousand and ten}, <man> a man buys two pizzas. <pays> He pays ten thousand bitcoin.
+[b_today] At today's price, <cost> those pizzas cost hundreds of millions of dollars.
+[b_dollar] In February {2011|twenty eleven}, <one> one bitcoin finally hits one dollar. <now> Your birthday money is now twenty six thousand dollars.
+[b_yours] And at today's price, <bil> yours is worth about a billion.
+[b_school] You're still at school, <future> and you're a future billionaire. |0.5|
+# == THE CHANNEL
+[v_skip] December, {2012|twenty twelve}.
+[v_bil] A music video becomes the first on YouTube <views> to reach a billion views.
+[v_yours] Your channel has forty one subscribers. <nana> Three of them are Nana. |0.5|
+# == THE CLEAR-OUT
+[x_skip] The next year, <uni> you leave for university.
+[x_clear] And Mum has a clear out.
+[x_call] She phones you, <proud> very proud. <say_mum> "I took all your old junk <tip> to the tip!"
+[x_laptop] <say_you> "Not the old laptop?" <say_mum> "Gone."
+[x_drive] You drive there in record time. <pile> You stare at a mountain of rubbish. |0.6|
+[x_backup] But wait. <future> You're from the future. <backup> You made a backup! <stick> On a memory stick, <book> taped inside your old maths book.
+[x_book] <say_mum> "Oh, the maths book went too."
+[x_real] This really happened to someone. <wales> In {2013|twenty thirteen}, a man in Wales <drive> threw out a hard drive. <btc> It held eight thousand bitcoin.
+[x_still] As far as anyone knows, <landfill> it's still buried in a landfill.
+[x_beat] You came back with twenty years of knowledge. <spring> And a spring clean still beat you. |0.5|
+# == NANA
+[j_money] But money was never really why you came back.
+[j_date] There's one page you've been dreading <since> since you were twelve. <one> Page one.
+[j_march] March, {2015|twenty fifteen}.
+[j_old] In your first life, <stroke> that's when Nana had a stroke.
+[j_fine] Nobody knew her blood pressure was high. <felt> She felt completely fine.
+[j_silent] That's the scary part. <none> High blood pressure usually has no symptoms at all.
+[j_who] <pct> About forty four percent of adults who have it <know> don't know. <src> That's the World Health Organization's estimate.
+[j_sneaky] So this time, you've been sneaky.
+[j_gift] Every year on her birthday, <same> you've given her the same present. <check> A check up at the doctor's.
+[j_worst] She calls it the worst present in history.
+[j_coat] The very first time, <coat> she wore her best coat, <wedding> like it was a wedding.
+[j_number] The doctor frowned at the number. <tablets> Nana got tablets. <hates> She hates them. <takes> She takes them anyway.
+[j_day] Now it's March, {2015|twenty fifteen}. <sit> You sit with her all day. <why> You don't tell her why.
+[j_nothing] Nothing happens.
+[j_cross] She does the crossword. <pen> In pen. |0.8|
+# == THE ENDING
+[e_years] The years roll on.
+[e_32] And one December night, <again> you're thirty two again. <caught> You've caught up with yourself.
+[e_not] You're not a billionaire. <landfill> Your bitcoin is somewhere under a landfill.
+[e_theo] But Theo's here. <still> Still your best friend. <book> Still not over the book.
+[e_tin] And Nana opens the biscuit tin. <say_nana> "This was always yours, chicken."
+[e_ninety] She's ninety now. <cards> She still cheats at cards. <sings> She still sings the wrong words.
+[e_page] You open the Future Book one last time. <tick> Page one has a big green tick.
+[e_used] You had twenty years of the future. <rich> You could have used it to get rich.
+[e_time] Instead, you used it to get more time <with> with the people you love.
+[e_buy] And that's the one thing <money> money can't buy.
+[e_q] So if you went back twenty years, <first> what's the first thing you'd change? <comments> Tell me in the comments. |6.0|

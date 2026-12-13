@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+tools/tts_models/
+episodes/*/build/
+episodes/*/vo/*.wav
+episodes/*/vo/*.mp3
+!episodes/*/vo/characters/
+*.raw
+.DS_Store

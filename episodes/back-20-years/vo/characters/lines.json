@@ -1,0 +1,105 @@
+{
+ "source": "dialogue_v1.mp3 (vidIQ dialogue voiceover, premade voices: Nana=Lily, Theo=Liam, Mum=Alice)",
+ "lines": [
+  {
+   "file": "01_nana_crying.wav",
+   "speaker": "nana",
+   "text": "Goodness, chicken. Are you crying?",
+   "dur": 3.52,
+   "src": [
+    0.0,
+    3.44
+   ]
+  },
+  {
+   "file": "02_theo_snake.wav",
+   "speaker": "theo",
+   "text": "So how do you play Snake on it?",
+   "dur": 2.29,
+   "src": [
+    3.9,
+    6.07
+   ]
+  },
+  {
+   "file": "03_theo_howknew.wav",
+   "speaker": "theo",
+   "text": "How did you know that?",
+   "dur": 1.29,
+   "src": [
+    6.68,
+    7.85
+   ]
+  },
+  {
+   "file": "04_nana_computer.wav",
+   "speaker": "nana",
+   "text": "The computer people? All right, chicken. Five hundred dollars. For your birthday.",
+   "dur": 5.51,
+   "src": [
+    8.17,
+    13.56
+   ]
+  },
+  {
+   "file": "05_theo_scary.wav",
+   "speaker": "theo",
+   "text": "That's how scary films start.",
+   "dur": 2.17,
+   "src": [
+    13.84,
+    15.89
+   ]
+  },
+  {
+   "file": "06_theo_photo.wav",
+   "speaker": "theo",
+   "text": "My phone can't even take a proper photo.",
+   "dur": 2.44,
+   "src": [
+    16.31,
+    18.63
+   ]
+  },
+  {
+   "file": "07_mum_tip.wav",
+   "speaker": "mum",
+   "text": "I took all your old junk to the tip!",
+   "dur": 2.14,
+   "src": [
+    18.95,
+    20.97
+   ]
+  },
+  {
+   "file": "08_mum_gone.wav",
+   "speaker": "mum",
+   "text": "Gone.",
+   "dur": 0.63,
+   "src": [
+    21.44,
+    21.95
+   ]
+  },
+  {
+   "file": "09_mum_mathsbook.wav",
+   "speaker": "mum",
+   "text": "Oh, the maths book went too.",
+   "dur": 2.06,
+   "src": [
+    22.32,
+    24.26
+   ]
+  },
+  {
+   "file": "10_nana_always.wav",
+   "speaker": "nana",
+   "text": "This was always yours, chicken.",
+   "dur": 2.18,
+   "src": [
+    24.66,
+    26.82
+   ]
+  }
+ ]
+}
