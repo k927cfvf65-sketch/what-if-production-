@@ -323,3 +323,17 @@ def limit(x, ceiling_db=-1.2, release=0.08, look=0.003):
         v = s_ if s_ < v else r * v + (1 - r) * s_
         g[i] = v
     return x * g
+
+
+def scribble(d=0.16, seed=12):
+    """Ballpoint pen writing one letter: scratchy band noise with quick stroke bursts."""
+    r = rng(seed)
+    n = secs(d)
+    strokes = np.zeros(n)
+    t = 0
+    while t < n:
+        ln = int(r.uniform(0.02, 0.05) * SR)
+        strokes[t:t + ln] = np.sin(np.linspace(0, np.pi, len(strokes[t:t + ln]))) * r.uniform(0.6, 1)
+        t += ln + int(r.uniform(0.005, 0.02) * SR)
+    x = bp(r.standard_normal(n), 2200, 7500) * strokes + 0.3 * bp(r.standard_normal(n), 500, 1500) * strokes
+    return fade(x * 0.3, 0.003, 0.01)

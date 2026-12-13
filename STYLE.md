@@ -157,7 +157,7 @@ inspired by what makes them work, never copied from them. Section 8 lists what w
   - no white pill labels with a dot
   - no grey HUD boxes
   - no YouTube-style UI
-  - no 3D-render pastiche of their sets or characters
+  - no 3D-render pastiche of their sets or characters (our 3D world, section 11, uses our own rooms, cast and palette)
   - none of their names, lines or premises
 - **Don't bring back the old format:** no full-screen day cards, no long title card, and no diagrams without
   a character in them.
@@ -184,3 +184,27 @@ inspired by what makes them work, never copied from them. Section 8 lists what w
 |---|---|---|---|---|---|---|
 | Viral references | 2.0–3.6 s | 47–56 % | 0.38–0.66 s | 115–149 Hz (male) | −13.5 to −15.3 / 2.8–4.7 | −9 to −17 dB |
 | Gold episode (old style) | 6.0 s | 44 % | 0.78 s | — | −14.2 / 2.7 | −6 dB |
+
+## 11. v3: "Story Room 3D" (from 13 December 2026)
+The user asked for the more polished feel of three new reference clips (3D rooms, smooth animation, real
+lighting, varied camera angles). Every rule above still holds; only the drawing changes.
+- **Engine:** three.js (vendored in `engine/web/vendor/three`, MIT licence) draws the room and characters.
+  The 2D engine then lays the grade, vignette, grain, overlays and captions on top.
+  - `world3d.js`: renderer, materials, room shell with windows and a sky outside, light rig (sun with
+    soft shadows, sky fill, lamp pools), pebble people 3D (`makePerson`, `POSES`), camera with depth of field.
+  - `sets3d.js`: sets (`bedroom()`, `kitchen()`) and props. Reuse and extend these for every episode.
+- **Look:** glossy black pebble heads with our painted faces, clothes with simple sewn details, warm
+  sunlight through a window as the key light, soft fill from the sky, bloom only on lamps, screens and the sun
+  (threshold 2.4, so white walls never glow).
+- **Camera vocabulary** (mix them; a cut every 2–4 s):
+  - low 3/4 wide that shows the whole room
+  - close-up with shallow depth of field (aperture 0.010–0.014)
+  - high corner wide
+  - overhead insert of hands and objects (a pen writing, a phone screen)
+  - over-the-shoulder for conversations
+  - every shot drifts slowly; nothing is ever fully still
+- **Animation:** posed limbs (`POSES` plus lerps), a walk cycle, squash on big moves, head turns toward
+  what the character looks at, blinks, talk mouth on their own lines. Ease every move in and out.
+- **Render cost:** about 0.65 frames per second per worker, roughly 4 hours for a 10-minute episode with
+  4 workers. Keep scenes lean (reuse sets, few lights with shadows) until the renderer is sped up.
+- **Reference test:** `episodes/_styletest3d` (the same 12.6 s scene as the v2 test).

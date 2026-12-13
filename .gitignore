@@ -11,3 +11,4 @@ episodes/*/vo/*.mp3
 .DS_Store
 backup/
 /*.mp4
+references/

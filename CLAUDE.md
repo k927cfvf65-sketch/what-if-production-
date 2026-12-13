@@ -1,4 +1,4 @@
-# What If — production system (v2 "Story Room")
+# What If — production system (v3 "Story Room 3D")
 
 Animated YouTube explainers ("What If ...?") drawn in code: HTML canvas engine, procedural sound, rendered to MP4.
 
@@ -12,13 +12,17 @@ Animated YouTube explainers ("What If ...?") drawn in code: HTML canvas engine, 
 - No brands, logos or real products drawn on screen. No model IDs in commits or files.
 
 ## Layout
-- `STYLE.md` — the visual and sound style guide (v2). Read before drawing anything.
+- `STYLE.md` — the visual and sound style guide (v2, plus v3 3D in section 11). Read before drawing anything.
 - `engine/web/` — `engine.js` (timeline, camera, captions, transitions, post), `lib_v2.js` (rooms, pebble people, scrapbook layer, grades),
   `props_v2.js` (sets and props), `main.js` (boot), `fonts/` + `fonts.css`.
+- 3D layer (v3): `engine/web/world3d.js` (three.js renderer, rooms, lights, pebble people 3D, DoF camera),
+  `sets3d.js` (bedroom, kitchen, props), `vendor/three/` (three.js r186, loaded by an importmap).
+  Episode index.html defines `W3D_LOADED` / `SCENES_READY` promises; scene modules await them (see `_styletest3d`).
 - `engine/audio/dsp.py` — procedural ambience, effects, felt piano / pizzicato, ducking, true-peak limiter.
 - `engine/render/` — `snap.cjs` (PNG frames), `render.cjs` (frame range -> MP4), `render_all.sh` (parallel chunks + mux), `verify_final.sh`.
 - `episodes/<ep>/` — `script/` (marked script, paste files, sources), `vo/`, `web/` (index.html, timeline.js, scenes/*.js), `audio/`, `build/` (ignored).
-- `episodes/_styletest/` — 12.6 s reference scene for the v2 look and mix.
+- `episodes/_styletest/` — 12.6 s reference scene for the v2 2D look and mix; `episodes/_styletest3d/` — the same scene in v3 3D (current look).
+- `references/` — the owner's reference clips (other creators' videos). Local only, gitignored. Never commit or push.
 
 ## Commands (from the repo root)
 ```
@@ -36,6 +40,7 @@ Python venv: `.venv` (numpy, scipy, soundfile, pyloudnorm, pocketsphinx). Playwr
 - Look at frames (snap / film strip) after every visual change; check every shot at least once.
 
 ## Gotchas
+- 3D renders at ~0.65 fps per worker. Bloom threshold stays 2.4 (only emissives glow). PCFSoftShadowMap is gone in r186; use PCFShadowMap.
 - `ctx.filter` only inside `cached()`/`blurred()` (expensive per frame). Heads use cached sprites (`headSprite`).
 - Radial gradients with two different centres paint hard edges; use concentric ones or crescents.
 - Everything must be deterministic in T (seeded randomness only) so parallel render chunks match.
