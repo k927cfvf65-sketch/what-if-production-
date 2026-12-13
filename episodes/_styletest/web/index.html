@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What If — v2 style test</title>
+<link rel="stylesheet" href="/engine/web/fonts.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <div id="ui"><button id="play">Play</button><input id="scrub" type="range" min="0" max="1000" value="0"><span id="tc">0:00.00</span><span id="shot"></span></div>
+</div>
+<audio id="aud" src="../build/mix.wav" preload="auto"></audio>
+<script src="timeline.js"></script>
+<script src="/engine/web/engine.js"></script>
+<script src="/engine/web/lib_v2.js"></script>
+<script src="/engine/web/props_v2.js"></script>
+<script src="scenes/test.js"></script>
+<script src="/engine/web/main.js"></script>
+</body>
+</html>
