@@ -97,7 +97,7 @@ shot('j_gift', KI, (S, t) => {
   ['2010', '2011', '2012', '2013', '2014'].forEach((y, i) => tag(ctx, 900 + (i % 2) * 30, 150 + i * 80, 'Birthday ' + y, 'time', tagIn(t, S.c('same', 1.62) + i * 0.22), { rot: (i % 2 ? 1 : -1) * 0.04, size: 24 }));
   stamp(ctx, 430, 660, 'CHECK-UP', (t - S.c('check', 3.11) - 0.4) / 0.45, PAL.green, -0.12, 0.9);
 } });
-sfx('paper', at('j_gift', 'check', 0.0), -22); sfx('thump', at('j_gift', 'check', 0.42), -22, { a: { f0: 150, f1: 70, d: 0.12 } });
+sfx('thump', at('j_gift', 'check', 0.42), -24, { a: { f0: 150, f1: 70, d: 0.12 } });
 
 shot('j_worst', KI, (S, t) => {
   KI.mood('day'); KI.paper.mesh.visible = false; KI.pen.visible = false;

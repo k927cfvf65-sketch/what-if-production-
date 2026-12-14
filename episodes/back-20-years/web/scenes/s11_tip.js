@@ -16,7 +16,7 @@ shot('x_clear', LV, (S, t) => {
   LV.mum.root.visible = true; LV.mum.set({ pos: [-0.2, 0, -0.9], ry: 0.25, T: S.T, pose: 'hips', face: 'smug', sq: KF(t, [[0.3, 1], [0.45, 1.06], [0.7, 1]]) });
   return C(S, { p: [0.6, 1.5, 2.6], p2: [0.4, 1.45, 2.3], l: [-0.4, 0.8, -0.2], f: 40, dof: [0.006, 0.008] });
 }, { trans: WHIP(1), over: (ctx, S, t) => tag(ctx, 1460, 250, 'Clear out', 'problem', tagIn(t, 0.4), { rot: 0.05 }) });
-sfx('rustle', at('x_clear', null, 0.3), -22, { a: { d: 0.8 } });
+sfx('rustle', at('x_clear', null, 1.6), -25, { a: { d: 0.6 } });
 
 // ---------------------------------------------------------------- the phone call (dorm)
 function dormCall(S, o = {}) {

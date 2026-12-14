@@ -186,18 +186,37 @@ def room(loc, d, seed):
     return [(dsp.room_tone(d, s, 400), -41)]
 
 
+# room sound follows the set each shot is in (finer than the music beats)
+LOCS = [
+    ('o_sleep', 'bed_night'), ('o_wake', 'bed_day'), ('o_nana', 'kitchen'), ('o_years', 'bed_day'), ('k_run', 'kitchen'),
+    ('s_school', 'class'), ('s_theo', 'canteen'), ('s_pc', 'living_pc'), ('s_xmas', 'living_xmas'),
+    ('p_plan', 'bed_night'), ('p_twelve', 'living_pc'), ('p_pocket', 'table'), ('p_lotto', 'bed_night'),
+    ('i_tell', 'canteen'), ('i_stage', 'stage'), ('i_watch', 'living_tv'), ('i_word', 'hallway'),
+    ('n_bowl', 'kitchen'), ('n_price', 'table'), ('n_tin', 'kitchen'),
+    ('u_roll', 'living_pc'),
+    ('h_skip', 'street_night'), ('h_spoil', 'canteen'), ('h_first', 'street_day'),
+    ('c_skip', 'living_tv'), ('c_mum', 'kitchen_eve'), ('c_first', 'street_day'), ('c_beg', 'living_tv'), ('c_warn', 'street_day'),
+    ('c_lehman', 'living_tv'), ('c_safe', 'kitchen_eve'), ('c_found', 'bed_night'),
+    ('b_skip', 'bed_night'), ('b_satoshi', 'night_quiet'), ('b_oct', 'bed_night'), ('b_rate', 'table'), ('b_card', 'kitchen'),
+    ('b_total', 'living_pc'), ('b_pizza', 'table'), ('b_dollar', 'bed_night'), ('b_school', 'class'),
+    ('v_skip', 'bed_day'),
+    ('x_skip', 'street_day'), ('x_clear', 'table'), ('x_call', 'dorm'), ('x_drive', 'landfill'),
+    ('j_money', 'kitchen_eve'), ('j_date', 'table'), ('j_march', 'kitchen'), ('j_old', 'kitchen_quiet'), ('j_silent', 'table'),
+    ('j_sneaky', 'kitchen'), ('j_coat', 'doctor'), ('j_day', 'kitchen_quiet'), ('j_nothing', 'kitchen_night'),
+    ('e_years', 'kitchen_night'), ('e_32', 'bed_night'), ('e_not', 'landfill'), ('e_theo', 'kitchen_night'), ('e_page', 'table'),
+    ('e_used', 'kitchen_night'), ('e_q', 'table'),
+]
+LOCS = [l for l in LOCS if l[0] in SHOT]
+merged = []
+for sid, loc in LOCS:
+    if not merged or merged[-1][1] != loc:
+        merged.append((SHOT[sid], loc))
 AMB = dsp.bus(DUR)
 XF = 0.25
-for i, b in enumerate(BEATS):
-    t0, t1 = starts[i], starts[i + 1]
-    if i > 0 and BEATS[i - 1][3] == b[3]:
-        continue                                   # same location carries on: handled by the first beat's span
-    j = i + 1
-    while j < len(BEATS) and BEATS[j][3] == b[3]:
-        j += 1
-    t1 = starts[j]
+for i, (t0, loc) in enumerate(merged):
+    t1 = merged[i + 1][0] if i + 1 < len(merged) else DUR
     d = t1 - t0 + XF
-    for k, (x, g) in enumerate(room(b[3], d, 100 + 7 * i)):
+    for k, (x, g) in enumerate(room(loc, d, 100 + 7 * i)):
         if x.ndim == 1:
             x = np.vstack([x, x]) * 0.7
         place(AMB, dsp.fade(x.copy(), 0.06 if i else 0.5, XF), t0, g)
@@ -230,6 +249,7 @@ if os.path.exists(sfx_path):
 else:
     for i in range(1, len(BEATS)):                 # until the scenes exist: a soft whoosh into each new beat
         place(SFX, dsp.whoosh(0.35, 300, 4000, seed=500 + i, peak=0.7), starts[i] - 0.28, -24)
+SFX = SFX - 0.4 * dsp.hp(SFX, 5500, 2)              # soften clicks and paper a little above 6 kHz
 SFX = dsp.reverb(SFX, size=0.9, wet=0.12, seed=6)
 
 # ---------------------------------------------------------------- mix
@@ -263,7 +283,8 @@ mix[:, :dsp.secs(0.4)] *= np.linspace(0, 1, dsp.secs(0.4))
 mix[:, n - dsp.secs(1.5):] *= np.linspace(1, 0, dsp.secs(1.5)) ** 1.5
 
 # ---------------------------------------------------------------- master: gentle high shelf, -14 LUFS integrated, true peak <= -1 dBTP
-mix = mix - 0.2 * dsp.hp(mix, 6500, 2)                 # about -2 dB above 7 kHz: tames the take's crisp top
+lr = lambda fn, x, fc: fn(fn(x, fc, 2), fc, 2)         # Linkwitz-Riley split: low + high sums flat
+mix = lr(dsp.lp, mix, 6000) + 0.7 * lr(dsp.hp, mix, 6000)   # about -3 dB above 6 kHz: tames the take's crisp top
 lufs = meter.integrated_loudness(mix.T)
 mix = mix * dsp.db(-14.0 - lufs)
 for _ in range(5):
