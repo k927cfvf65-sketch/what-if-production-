@@ -22,7 +22,7 @@ shot('j_date', TB, (S, t) => {
   const Y = TB.Y;
   return C(S, { p: [0.12, Y + 0.6, 0.45], p2: [0.11, Y + 0.38, 0.22], l: [0.1, Y, 0.0], f: 36, dof: [0.006, 0.008] });
 }, { trans: DISS(0.4), vig: 0.5, over: (ctx, S, t) => {
-  const n = toScreen(TB.book.localToWorld(V([0.11, 0.02, 0.03])));
+  const n = toScreen(TB.book.localToWorld(V([0.109, 0.017, -0.033])));
   ring(ctx, n.x, n.y, 230, 100, (t - S.c('one', 3.66)) / 0.5);
   tag(ctx, 380, 250, 'Since you were 12', 'time', tagIn(t, S.c('since', 1.6)), { rot: -0.05 });
 } });
@@ -111,6 +111,7 @@ sfx('thump', at('j_worst', null, 0.52), -22, { a: { f0: 150, f1: 70, d: 0.12 } }
 const pills = PR.pillBox(); pills.position.set(0.15, 0.775, -1.0); pills.rotation.y = 0.3; DR.scene.add(pills);
 const ch1 = DR.scene.children.find((c) => c.isGroup && Math.abs(c.position.x - 0.2) < 0.01 && Math.abs(c.position.z + 0.2) < 0.01); if (ch1) ch1.rotation.y = Math.PI;
 const NSEAT = [0.2, 0.11, -0.2], DOC = [1.15, 0.11, -1.85];
+{ const fw = new THREE.Mesh(new THREE.BoxGeometry(5.0, 2.6, 0.12), new THREE.MeshStandardMaterial({ color: '#cfe3e0', roughness: 0.95 })); fw.position.set(0, 1.3, 2.16); DR.scene.add(fw); }
 const drR = DR.reset; DR.reset = () => { drR(); for (const P of Object.values(DR.people)) P.root.visible = false; };
 shot('j_coat', DR, (S, t) => {
   const cc = S.c('coat', 1.13);
