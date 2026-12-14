@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="/engine/web/fonts.css">
+<script>window.W3D_LOADED = new Promise(r => (window.__w3dResolve = r));</script>
+<script type="importmap">{"imports":{"three":"/engine/web/vendor/three/build/three.module.js","three/addons/":"/engine/web/vendor/three/examples/jsm/"}}</script>
+</head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script>window.TIMELINE = { duration: 1, shots: [{ id: 'x', start: 0 }], cues: [], words: [], captions: [] };</script>
+<script src="/engine/web/engine.js"></script>
+<script src="/engine/web/lib_v2.js"></script>
+<script type="module" src="/engine/web/world3d.js"></script>
+<script type="module">
+import * as SETS from './sets.js';
+const W3 = window.W3D; const made = {};
+window.SETS = SETS;
+window.view = (name, cam, fn) => {
+  const s = made[name] || (made[name] = SETS[name]());
+  if (s.reset) s.reset();
+  if (fn) new Function('S', 'W3', 'T', fn)(s, W3, 1.0);
+  const ctx = document.getElementById('c').getContext('2d');
+  ctx.drawImage(W3.render(s.scene, cam), 0, 0);
+  return document.getElementById('c').toDataURL('image/jpeg', 0.85).split(',')[1];
+};
+window.DEBUG_READY = true;
+</script>
+</body></html>

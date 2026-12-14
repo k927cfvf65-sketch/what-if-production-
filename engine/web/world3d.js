@@ -287,10 +287,10 @@ function lightRig(scene, o) {
   sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.025; sun.shadow.radius = 3; sun.shadow.blurSamples = 12;
   scene.add(sun);
   const [sc, gc, si] = o.sky || ['#fff1dc', '#8a6a50', 1.1];
-  scene.add(new THREE.HemisphereLight(sc, gc, si));
-  for (const f of o.fill || []) { const p = new THREE.PointLight(f.col || '#ffd9a8', f.int ?? 2, f.dist ?? 6, 2); p.position.copy(V3(f.pos)); scene.add(p); }
+  const hemi = new THREE.HemisphereLight(sc, gc, si); scene.add(hemi);
+  const fills = (o.fill || []).map(f => { const p = new THREE.PointLight(f.col || '#ffd9a8', f.int ?? 2, f.dist ?? 6, 2); p.position.copy(V3(f.pos)); scene.add(p); return p; });
   scene.environment = envTex; scene.environmentIntensity = o.envInt ?? 0.35;
-  return { sun };
+  return { sun, hemi, fills };
 }
 
 // ---------------------------------------------------------------- pebble people 3D
@@ -309,6 +309,18 @@ const POSES = {
   think: { l: [0.12, 0.05, -0.15], r: [0.15, -0.55, -2.3] },
   cheeks: { l: [0.4, -0.9, -2.2], r: [0.4, -0.9, -2.2] },
   point: { l: [0.12, 0.05, -0.15], r: [0.25, -1.45, -0.05] },
+  hold: { l: [0.18, -0.75, -1.05], r: [0.18, -0.75, -1.05] },          // both hands in front of the chest (book, tin, cards)
+  phone: { l: [0.12, 0.05, -0.15], r: [0.12, -0.95, -1.45] },          // looking at a phone in the right hand
+  phone2: { l: [0.18, -0.85, -1.3], r: [0.12, -0.95, -1.45] },         // phone in both hands, thumbs typing
+  ear: { l: [0.12, 0.05, -0.15], r: [0.55, -0.55, -2.55] },             // phone to the ear
+  present: { l: [0.12, 0.05, -0.15], r: [0.35, -2.35, -0.35] },         // holding something up high
+  type: { l: [0.2, -0.6, -0.9], r: [0.2, -0.6, -0.9] },                // hands on a keyboard
+  facepalm: { l: [0.12, 0.05, -0.15], r: [0.32, -1.05, -2.45] },
+  cross: { l: [0.42, -0.75, -1.95], r: [0.42, -0.75, -1.95] },         // arms folded
+  beg: { l: [0.3, -1.1, -1.2], r: [0.3, -1.1, -1.2] },                  // hands together, pleading
+  knock: { l: [0.12, 0.05, -0.15], r: [0.4, -1.2, -1.7] },
+  ball: { l: [0.35, -0.55, -0.95], r: [0.12, 0.05, -0.15] },           // football under the left arm
+  stretch: { l: [2.75, -0.1, -0.1], r: [2.75, -0.1, -0.1] },
 };
 function lerpPose(a, b, t) { const f = (x, y) => x.map((v, i) => lerp(v, y[i], t)); return { l: f(a.l, b.l), r: f(a.r, b.r) }; }
 
@@ -326,6 +338,13 @@ function torsoTex(o) {
       x.strokeStyle = shade(o.col, -0.3); x.lineWidth = 4;
       x.beginPath(); x.moveTo(cx - 70, h - 26); x.lineTo(cx - 55, h * 0.5); x.lineTo(cx + 55, h * 0.5); x.lineTo(cx + 70, h - 26); x.stroke();
       x.setLineDash([6, 6]); x.lineWidth = 2; x.strokeStyle = shade(o.col, 0.2); x.beginPath(); x.moveTo(cx - 64, h - 30); x.lineTo(cx - 51, h * 0.53); x.lineTo(cx + 51, h * 0.53); x.lineTo(cx + 64, h - 30); x.stroke(); x.setLineDash([]);
+    } else if (o.kind === 'coat' || o.kind === 'labcoat') {
+      const lap = o.kind === 'labcoat' ? '#d9dde2' : shade(o.col, -0.25), shirt = o.kind === 'labcoat' ? '#8fb0d6' : '#f1e6d2';
+      x.fillStyle = shirt; x.beginPath(); x.moveTo(cx - 40, 0); x.lineTo(cx + 40, 0); x.lineTo(cx, h * 0.55); x.closePath(); x.fill();
+      x.fillStyle = lap; for (const sd of [-1, 1]) { x.beginPath(); x.moveTo(cx + sd * 40, 0); x.lineTo(cx + sd * 78, 0); x.lineTo(cx + sd * 30, h * 0.42); x.lineTo(cx, h * 0.58); x.closePath(); x.fill(); }
+      x.strokeStyle = shade(o.col, -0.35); x.lineWidth = 3; x.beginPath(); x.moveTo(cx, h * 0.58); x.lineTo(cx, h); x.stroke();
+      x.fillStyle = o.kind === 'labcoat' ? '#c9cdd3' : '#2a1d14'; for (let k = 0; k < 3; k++) { x.beginPath(); x.arc(cx - 12, h * 0.64 + k * 26, 5.5, 0, TAU); x.fill(); }
+      if (o.kind === 'labcoat') { x.strokeStyle = '#b9bec6'; x.lineWidth = 3; x.strokeRect(cx + 40, h * 0.55, 56, 44); x.fillStyle = '#1f3f8a'; x.fillRect(cx + 52, h * 0.5, 6, 22); }
     } else if (o.kind === 'jumper') {
       x.strokeStyle = shade(o.col, -0.22); x.lineWidth = 3; for (let k = 0; k < w; k += 10) { x.beginPath(); x.moveTo(k, h - 26); x.lineTo(k, h); x.stroke(); }
     }
@@ -404,12 +423,25 @@ function makePerson(o) {
     const bun = sph(R * 0.33, hm, 28, 20); bun.scale.set(1, 0.85, 1); bun.position.set(0, R * 0.86, -R * 0.55); headG.add(bun);
     const band = shadowy(new THREE.Mesh(new THREE.TorusGeometry(R * 0.24, R * 0.035, 8, 24), mat('#8FB39A', 0.6))); band.position.copy(bun.position).add(new THREE.Vector3(0, -R * 0.12, R * 0.1)); band.rotation.x = 1.0; headG.add(band);
   }
+  if (acc.includes('ponytail')) {
+    const tail = shadowy(new THREE.Mesh(new THREE.CapsuleGeometry(R * 0.24, R * 0.55, 8, 16), glossBlack));
+    tail.position.set(0, -R * 0.12, -R * 1.08); tail.rotation.x = 0.22; headG.add(tail);
+    const tie = shadowy(new THREE.Mesh(new THREE.TorusGeometry(R * 0.2, R * 0.06, 8, 20), mat(o.tieCol || '#E0A93A', 0.5)));
+    tie.position.set(0, R * 0.3, -R * 0.98); tie.rotation.x = 1.75; headG.add(tie);
+  }
+  if (acc.includes('beard')) {
+    const bd = shadowy(new THREE.Mesh(new THREE.SphereGeometry(R * 1.02, 40, 20, Math.PI * 0.62, Math.PI * 0.76, Math.PI * 0.62, Math.PI * 0.3), mat('#2a1f18', 0.9)));
+    headG.add(bd);
+  }
   if (acc.includes('cap')) {
     const cm = mat(o.capCol || '#E0A93A', 0.7);
     const c = shadowy(new THREE.Mesh(new THREE.SphereGeometry(R * 1.04, 36, 18, 0, TAU, 0, 1.25), cm)); c.rotation.x = 0.1; headG.add(c);
     const peak = box(R * 1.1, 0.02, R * 0.8, cm, 0.01); peak.position.set(0, R * 0.42, -R * 1.05); peak.rotation.x = 0.25; headG.add(peak);
   }
   const P = { root, body, hips, torso, legs, arms, neck, headG, head, faceMesh, fc, faceTex, R, o, _faceKey: '' };
+  if (o.silhouette) {                         // anonymous figure: one matte near-black material, no face
+    const sm = mat('#0b0a0c', 0.85); root.traverse(m => { if (m.isMesh && m !== faceMesh) m.material = sm; }); faceMesh.visible = false;
+  }
   // props carried in the right hand
   P.hold = (obj, side = 1) => { const a = arms[side > 0 ? 1 : 0]; a.tip.add(obj); return obj; };
   P.set = (st) => setPerson(P, st);
@@ -450,15 +482,16 @@ function setPerson(P, st) {
   // head
   P.neck.rotation.set(st.headPitch || 0, st.headYaw || 0, st.headRoll || 0, 'YXZ');
   // face texture (only redrawn when something visible changed)
+  if (o.silhouette) return;
   const look = st.look || { x: 0, y: 0 };
   const bl = blinkAmt(T, o.seed || 1);
   const talkOpen = st.talk ? ((Math.sin(T * 17 + (o.seed || 1)) + Math.sin(T * 11.3)) > 0.2 ? 1 : 0) : -1;
-  const key = [st.face || 'neutral', look.x.toFixed(2), look.y.toFixed(2), bl.toFixed(2), talkOpen, st.lids ?? ''].join('|');
+  const key = [st.face || 'neutral', look.x.toFixed(2), look.y.toFixed(2), bl.toFixed(2), talkOpen, st.lids ?? '', st.braces ? 1 : 0].join('|');
   if (key !== P._faceKey) {
     P._faceKey = key;
     const x = P.fc.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, 512, 512);
     x.translate(256, (Math.PI / 2 - 0.55) / 1.8 * 512); x.scale(1, 284 / 256);
-    face(x, 0, 0, 236, { face: st.face || 'neutral', look, T, seed: o.seed || 1, iris: o.iris, acc: [], talk: !!st.talk, lids: st.lids });
+    face(x, 0, 0, 236, { face: st.face || 'neutral', look, T, seed: o.seed || 1, iris: o.iris, acc: [], talk: !!st.talk, lids: st.lids, braces: st.braces });
     P.faceTex.needsUpdate = true;
   }
 }

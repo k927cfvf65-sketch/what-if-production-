@@ -6,7 +6,7 @@ const W3 = await window.W3D_LOADED;
 const { THREE, mat, glossBlack, tex, T2, box, cyl, sph, plane, at, group, shadowy, roomShell, lightRig, makePerson } = W3;
 
 // ---------------------------------------------------------------- small props
-function plant(s = 1) {
+export function plant(s = 1) {
   const g = new THREE.Group();
   const pot = cyl(0.16, 0.12, 0.28, mat('#c8643c', 0.7)); pot.position.y = 0.14; g.add(pot);
   const soil = cyl(0.15, 0.15, 0.02, mat('#4a3020', 1)); soil.position.y = 0.27; g.add(soil);
@@ -17,7 +17,7 @@ function plant(s = 1) {
   }
   g.scale.setScalar(s); return g;
 }
-function digitalClock(text = '7:02') {
+export function digitalClock(text = '7:02') {
   const g = new THREE.Group();
   const body = box(0.24, 0.12, 0.1, mat('#3a3e47', 0.5), 0.02); body.position.y = 0.06; g.add(body);
   const face = new THREE.Mesh(new THREE.PlaneGeometry(0.19, 0.075), new THREE.MeshBasicMaterial({
@@ -27,7 +27,7 @@ function digitalClock(text = '7:02') {
   face.position.set(0, 0.065, 0.051); g.add(face);
   return g;
 }
-function lampSmall(on = true) {
+export function lampSmall(on = true) {
   const g = new THREE.Group();
   const base = cyl(0.08, 0.1, 0.04, mat('#8A5A3A', 0.5)); base.position.y = 0.02; g.add(base);
   const stem = cyl(0.012, 0.012, 0.3, mat('#d8b36a', 0.3, { metalness: 0.8 })); stem.position.y = 0.19; g.add(stem);
@@ -35,18 +35,18 @@ function lampSmall(on = true) {
   const sh = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.15, 0.17, 24, 1, true), shadeM); sh.position.y = 0.4; sh.castShadow = true; g.add(sh);
   return g;
 }
-function poster(w, h, draw, key) {
+export function poster(w, h, draw, key) {
   const m = new THREE.MeshStandardMaterial({ map: tex('poster|' + key, Math.round(w * 600), Math.round(h * 600), draw), roughness: 0.7 });
   return shadowy(new THREE.Mesh(new THREE.PlaneGeometry(w, h), m), false, true);
 }
-function mugMesh(col = '#C8643C') {
+export function mugMesh(col = '#C8643C') {
   const g = new THREE.Group(), m = mat(col, 0.35);
   const body = cyl(0.045, 0.042, 0.1, m, 24); body.position.y = 0.05; g.add(body);
   const tea = cyl(0.04, 0.04, 0.005, mat('#6b3d22', 0.2)); tea.position.y = 0.092; g.add(tea);
   const h = shadowy(new THREE.Mesh(new THREE.TorusGeometry(0.028, 0.009, 8, 16), m)); h.position.set(0.05, 0.05, 0); g.add(h);
   return g;
 }
-function toastPlate() {
+export function toastPlate() {
   const g = new THREE.Group();
   const p = cyl(0.13, 0.1, 0.018, mat('#f6f2ea', 0.3), 32); p.position.y = 0.009; g.add(p);
   for (const [dx, rot] of [[-0.03, 0.2], [0.04, -0.3]]) {
@@ -54,7 +54,7 @@ function toastPlate() {
   }
   return g;
 }
-function penMesh() {
+export function penMesh() {
   const g = new THREE.Group();
   const b = cyl(0.007, 0.007, 0.14, mat('#1f3f8a', 0.35), 10); b.position.y = 0.07; g.add(b);
   const c = cyl(0.0075, 0.0075, 0.02, mat('#d8b36a', 0.3, { metalness: 0.7 }), 10); c.position.y = 0.135; g.add(c);
@@ -62,7 +62,7 @@ function penMesh() {
   return g;
 }
 // crossword newspaper with letters written so far (n letters of `word`), redrawn only when n changes
-function newspaper() {
+export function newspaper() {
   const c = document.createElement('canvas'); c.width = 1024; c.height = 720;
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
   let lastN = -1;
@@ -97,9 +97,9 @@ export function bedroom() {
   const W = 5.2, D = 4.4, Hh = 2.7;
   scene.add(roomShell({ w: W, d: D, h: Hh, wall: mat('#ffffff', 0.95, { map: T2.paint('#A9C2B0') }), floor: mat('#ffffff', 0.7, { map: T2.wood('#a8704a') }),
     walls: ['back', 'left', 'right'], windows: [{ wall: 'back', c: 1.0, y0: 0.95, w: 1.5, h: 1.3 }], sky: 'morning', skirting: '#f2eadc' }));
-  lightRig(scene, { sun: { dir: [0.8, 0.5, -0.55], col: '#ffc98a', int: 5.5, target: [-0.6, 0.5, -1.0], area: 5 }, sky: ['#eef0f2', '#8a6a50', 0.85],
-    fill: [{ pos: [0.6, 1.4, 1.6], col: '#ffe2b8', int: 1.2, dist: 7 }, { pos: [-0.2, 0.9, -1.7], col: '#ffc27a', int: 0.8, dist: 2.5 }], envInt: 0.3 });
   const o = {};
+  o.rig = lightRig(scene, { sun: { dir: [0.8, 0.5, -0.55], col: '#ffc98a', int: 5.5, target: [-0.6, 0.5, -1.0], area: 5 }, sky: ['#eef0f2', '#8a6a50', 0.85],
+    fill: [{ pos: [0.6, 1.4, 1.6], col: '#ffe2b8', int: 1.2, dist: 7 }, { pos: [-0.2, 0.9, -1.7], col: '#ffc27a', int: 0.8, dist: 2.5 }], envInt: 0.3 });
   // bed against the back wall, left of centre
   const bx = -0.95, wood = mat('#8A5A3A', 0.6), woodD = mat('#704529', 0.6);
   const bed = new THREE.Group(); bed.position.set(bx, 0, -1.15); scene.add(bed);
@@ -115,14 +115,14 @@ export function bedroom() {
   nt.add(at(box(0.5, 0.55, 0.42, mat('#9a6a47', 0.6), 0.03), 0, 0.275, 0));
   nt.add(at(box(0.36, 0.14, 0.02, mat('#7c5034', 0.6), 0.01), 0, 0.33, 0.215));
   o.clock = digitalClock('7:02'); o.clock.position.set(0.1, 0.55, 0.05); o.clock.rotation.y = -0.3; nt.add(o.clock);
-  const lamp = lampSmall(true); lamp.position.set(-0.13, 0.55, -0.05); nt.add(lamp);
+  const lamp = lampSmall(true); lamp.position.set(-0.13, 0.55, -0.05); nt.add(lamp); o.lamp = lamp;
   const phone = box(0.06, 0.02, 0.1, mat('#8d96a6', 0.35, { metalness: 0.4 }), 0.008); phone.position.set(0.12, 0.56, 0.17); phone.rotation.y = 0.4; nt.add(phone);
   // desk with a chunky 2006 monitor on the right wall
   const desk = new THREE.Group(); desk.position.set(2.2, 0, -0.4); desk.rotation.y = -Math.PI / 2; scene.add(desk);
   desk.add(at(box(1.3, 0.05, 0.6, mat('#b98a5e', 0.55), 0.01), 0, 0.74, 0));
   for (const [dx, dz] of [[-0.6, -0.25], [0.6, -0.25], [-0.6, 0.25], [0.6, 0.25]]) desk.add(at(box(0.05, 0.72, 0.05, mat('#8A5A3A', 0.6), 0.01), dx, 0.36, dz));
   desk.add(at(box(0.44, 0.38, 0.42, mat('#d9d4c8', 0.5), 0.05), 0, 0.96, -0.08));
-  const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.26), new THREE.MeshBasicMaterial({ color: '#263a52', toneMapped: true })); scr.position.set(0, 0.97, 0.131); desk.add(scr);
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.26), new THREE.MeshBasicMaterial({ color: '#263a52', toneMapped: true })); scr.position.set(0, 0.97, 0.131); desk.add(scr); o.desk = desk; o.screen = scr;
   desk.add(at(box(0.4, 0.02, 0.14, mat('#e8e4da', 0.6), 0.008), 0, 0.775, 0.2));
   // posters (our own designs)
   const p1 = poster(0.62, 0.85, (x, w, h) => {
@@ -153,9 +153,9 @@ export function kitchen() {
   const W = 5.6, D = 4.6, Hh = 2.7;
   scene.add(roomShell({ w: W, d: D, h: Hh, wall: mat('#ffffff', 0.95, { map: T2.wallpaper('#EEDFC4', '#D2B48A') }), floor: mat('#ffffff', 0.45, { map: T2.tile('#EDE2CB', '#B98F66') }),
     walls: ['back', 'left', 'right'], windows: [{ wall: 'back', c: 0.55, y0: 1.05, w: 1.35, h: 1.1 }, { wall: 'left', c: -0.4, y0: 1.0, w: 1.1, h: 1.15 }], sky: 'morning', skirting: '#e9dcc4' }));
-  lightRig(scene, { sun: { dir: [-1.0, 0.85, -0.45], col: '#ffd6a0', int: 4.0, target: [0, 0, 0], area: 5 }, sky: ['#fff2de', '#9a7a5a', 1.0],
-    fill: [{ pos: [0.2, 2.0, 0.3], col: '#ffd59a', int: 2.2, dist: 4.5 }, { pos: [0.8, 1.2, 2.2], col: '#ffe8c8', int: 1.2, dist: 6 }] });
   const o = {};
+  o.rig = lightRig(scene, { sun: { dir: [-1.0, 0.85, -0.45], col: '#ffd6a0', int: 4.0, target: [0, 0, 0], area: 5 }, sky: ['#fff2de', '#9a7a5a', 1.0],
+    fill: [{ pos: [0.2, 2.0, 0.3], col: '#ffd59a', int: 2.2, dist: 4.5 }, { pos: [0.8, 1.2, 2.2], col: '#ffe8c8', int: 1.2, dist: 6 }] });
   const cab = mat('#9a6a47', 0.55), cabD = mat('#7c5034', 0.6), top = mat('#E4CFAE', 0.4), brass = mat('#d8b36a', 0.3, { metalness: 0.8 });
   // lower cabinets + counter along the back wall, sink under the window
   for (let i = 0; i < 6; i++) {
@@ -220,7 +220,7 @@ export function kitchen() {
   pend.add(at(cyl(0.006, 0.006, 0.7, mat('#2a1d14', 0.5), 6), 0, -0.35, 0));
   const shadeM = new THREE.MeshStandardMaterial({ color: '#C8643C', roughness: 0.5, side: THREE.DoubleSide });
   pend.add(at(shadowy(new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.2, 32, 1, true), shadeM), false, false), 0, -0.78, 0));
-  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.05, 16, 12), new THREE.MeshBasicMaterial({ color: new THREE.Color('#fff1c8').multiplyScalar(10), toneMapped: false })); bulb.position.y = -0.86; pend.add(bulb);
+  const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.05, 16, 12), new THREE.MeshBasicMaterial({ color: new THREE.Color('#fff1c8').multiplyScalar(10), toneMapped: false })); bulb.position.y = -0.86; pend.add(bulb); o.bulb = bulb;
   // table things
   const np = newspaper(); np.mesh.position.set(0.18, 0.782, -0.12); np.mesh.rotation.z = 0.08; tb.add(np.mesh); o.paper = np;
   const mg = mugMesh('#C8643C'); mg.position.set(-0.28, 0.78, -0.12); tb.add(mg); o.mug = mg;

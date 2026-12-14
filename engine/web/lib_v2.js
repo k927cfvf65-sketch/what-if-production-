@@ -373,6 +373,10 @@ function face(ctx, hx, hy, R, o) {
   else if (m === 'flat') { ctx.beginPath(); ctx.moveTo(mx - mw * 0.6, my + mw * 0.15); ctx.lineTo(mx + mw * 0.6, my + mw * 0.15); ctx.stroke(); }
   else if (m === 'talkO') { ellipse(ctx, mx, my + mw * 0.2, mw * 0.55, mw * 0.5); ctx.fill(); }
   else if (m === 'talkC') { ellipse(ctx, mx, my + mw * 0.15, mw * 0.6, mw * 0.2); ctx.fill(); }
+  if (o.braces && (m === 'grin' || m === 'laugh')) {           // train-track braces across the grin
+    const y = my + mw * 0.32; ctx.strokeStyle = '#8f98a6'; ctx.lineWidth = R * 0.028; ctx.beginPath(); ctx.moveTo(mx - mw * 0.95, y - mw * 0.08); ctx.quadraticCurveTo(mx, y + mw * 0.12, mx + mw * 0.95, y - mw * 0.08); ctx.stroke();
+    ctx.fillStyle = '#b8c0cc'; for (let k = -3; k <= 3; k++) { const bx = mx + k * mw * 0.27, by = y + mw * 0.06 * (1 - (k / 3.5) ** 2) - mw * 0.03; ctx.fillRect(bx - R * 0.022, by - R * 0.022, R * 0.044, R * 0.044); }
+  }
   ctx.restore();
 }
 // mitten hand
