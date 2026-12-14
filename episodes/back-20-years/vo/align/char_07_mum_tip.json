@@ -1,0 +1,95 @@
+{
+"files": [
+{
+"file": "07_mum_tip.wav",
+"dur": 2.14,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "I",
+"n": "i",
+"file": "07_mum_tip.wav",
+"t0": 0.05,
+"t1": 0.2,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "took",
+"n": "took",
+"file": "07_mum_tip.wav",
+"t0": 0.2,
+"t1": 0.46,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "all",
+"n": "all",
+"file": "07_mum_tip.wav",
+"t0": 0.46,
+"t1": 0.61,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "07_mum_tip.wav",
+"t0": 0.61,
+"t1": 0.83,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "old",
+"n": "old",
+"file": "07_mum_tip.wav",
+"t0": 0.83,
+"t1": 1.05,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "junk",
+"n": "junk",
+"file": "07_mum_tip.wav",
+"t0": 1.05,
+"t1": 1.45,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "07_mum_tip.wav",
+"t0": 1.45,
+"t1": 1.55,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "07_mum_tip.wav",
+"t0": 1.55,
+"t1": 1.66,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "tip!",
+"n": "tip",
+"file": "07_mum_tip.wav",
+"t0": 1.66,
+"t1": 2.13,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"I took all your old junk to the tip!"
+]
+}

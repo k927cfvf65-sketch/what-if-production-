@@ -1,0 +1,86 @@
+{
+"files": [
+{
+"file": "02_theo_snake.wav",
+"dur": 2.29,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "So",
+"n": "so",
+"file": "02_theo_snake.wav",
+"t0": 0.0,
+"t1": 0.49,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "how",
+"n": "how",
+"file": "02_theo_snake.wav",
+"t0": 0.71,
+"t1": 0.92,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "do",
+"n": "do",
+"file": "02_theo_snake.wav",
+"t0": 0.92,
+"t1": 1.0,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "02_theo_snake.wav",
+"t0": 1.0,
+"t1": 1.12,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "play",
+"n": "play",
+"file": "02_theo_snake.wav",
+"t0": 1.12,
+"t1": 1.35,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Snake",
+"n": "snake",
+"file": "02_theo_snake.wav",
+"t0": 1.35,
+"t1": 1.93,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "02_theo_snake.wav",
+"t0": 1.93,
+"t1": 2.13,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "it?",
+"n": "it",
+"file": "02_theo_snake.wav",
+"t0": 2.13,
+"t1": 2.29,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"So how do you play Snake on it?"
+]
+}

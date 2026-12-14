@@ -1,0 +1,68 @@
+{
+"files": [
+{
+"file": "09_mum_mathsbook.wav",
+"dur": 2.06,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Oh,",
+"n": "oh",
+"file": "09_mum_mathsbook.wav",
+"t0": 0.05,
+"t1": 0.41,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "09_mum_mathsbook.wav",
+"t0": 0.41,
+"t1": 0.64,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "maths",
+"n": "maths",
+"file": "09_mum_mathsbook.wav",
+"t0": 0.64,
+"t1": 1.05,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "book",
+"n": "book",
+"file": "09_mum_mathsbook.wav",
+"t0": 1.05,
+"t1": 1.31,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "went",
+"n": "went",
+"file": "09_mum_mathsbook.wav",
+"t0": 1.31,
+"t1": 1.55,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "too.",
+"n": "too",
+"file": "09_mum_mathsbook.wav",
+"t0": 1.55,
+"t1": 2.06,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"Oh, the maths book went too."
+]
+}

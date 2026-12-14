@@ -1,0 +1,23 @@
+{
+"files": [
+{
+"file": "08_mum_gone.wav",
+"dur": 0.63,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Gone.",
+"n": "gone",
+"file": "08_mum_gone.wav",
+"t0": 0.0,
+"t1": 0.53,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"Gone."
+]
+}

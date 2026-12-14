@@ -1,0 +1,59 @@
+{
+"files": [
+{
+"file": "10_nana_always.wav",
+"dur": 2.18,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "This",
+"n": "this",
+"file": "10_nana_always.wav",
+"t0": 0.0,
+"t1": 0.28,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "10_nana_always.wav",
+"t0": 0.28,
+"t1": 0.5,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "always",
+"n": "always",
+"file": "10_nana_always.wav",
+"t0": 0.5,
+"t1": 1.05,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "yours,",
+"n": "yours",
+"file": "10_nana_always.wav",
+"t0": 1.05,
+"t1": 1.51,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "chicken.",
+"n": "chicken",
+"file": "10_nana_always.wav",
+"t0": 1.51,
+"t1": 2.18,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"This was always yours, chicken."
+]
+}

@@ -1,0 +1,86 @@
+{
+"files": [
+{
+"file": "06_theo_photo.wav",
+"dur": 2.44,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "My",
+"n": "my",
+"file": "06_theo_photo.wav",
+"t0": 0.53,
+"t1": 0.64,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "phone",
+"n": "phone",
+"file": "06_theo_photo.wav",
+"t0": 0.64,
+"t1": 0.9,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "can't",
+"n": "can't",
+"file": "06_theo_photo.wav",
+"t0": 0.9,
+"t1": 1.08,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "even",
+"n": "even",
+"file": "06_theo_photo.wav",
+"t0": 1.08,
+"t1": 1.23,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "take",
+"n": "take",
+"file": "06_theo_photo.wav",
+"t0": 1.23,
+"t1": 1.39,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "06_theo_photo.wav",
+"t0": 1.39,
+"t1": 1.45,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "proper",
+"n": "proper",
+"file": "06_theo_photo.wav",
+"t0": 1.45,
+"t1": 1.81,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "photo.",
+"n": "photo",
+"file": "06_theo_photo.wav",
+"t0": 1.81,
+"t1": 2.44,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"My phone can't even take a proper photo."
+]
+}

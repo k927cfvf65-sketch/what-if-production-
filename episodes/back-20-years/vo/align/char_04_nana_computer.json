@@ -1,0 +1,125 @@
+{
+"files": [
+{
+"file": "04_nana_computer.wav",
+"dur": 5.51,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "The",
+"n": "the",
+"file": "04_nana_computer.wav",
+"t0": 0.0,
+"t1": 0.37,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "computer",
+"n": "computer",
+"file": "04_nana_computer.wav",
+"t0": 0.37,
+"t1": 0.97,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "people?",
+"n": "people",
+"file": "04_nana_computer.wav",
+"t0": 0.97,
+"t1": 1.47,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "All",
+"n": "all",
+"file": "04_nana_computer.wav",
+"t0": 2.0,
+"t1": 2.22,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "right,",
+"n": "right",
+"file": "04_nana_computer.wav",
+"t0": 2.22,
+"t1": 2.48,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "chicken.",
+"n": "chicken",
+"file": "04_nana_computer.wav",
+"t0": 2.48,
+"t1": 2.95,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "Five",
+"n": "five",
+"file": "04_nana_computer.wav",
+"t0": 3.16,
+"t1": 3.57,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "hundred",
+"n": "hundred",
+"file": "04_nana_computer.wav",
+"t0": 3.57,
+"t1": 3.87,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "dollars.",
+"n": "dollars",
+"file": "04_nana_computer.wav",
+"t0": 3.87,
+"t1": 4.37,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "For",
+"n": "for",
+"file": "04_nana_computer.wav",
+"t0": 4.64,
+"t1": 4.78,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "04_nana_computer.wav",
+"t0": 4.78,
+"t1": 4.9,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "birthday.",
+"n": "birthday",
+"file": "04_nana_computer.wav",
+"t0": 4.9,
+"t1": 5.51,
+"sent": 3,
+"src": "align"
+}
+],
+"sentences": [
+"The computer people?",
+"All right, chicken.",
+"Five hundred dollars.",
+"For your birthday."
+]
+}
