@@ -47,7 +47,7 @@ const BEG = [0.72, 0, -0.38];
 shot('n_apple', KI, (S, t) => {
   nanaSit(S.T, { pose: 'table', face: 'tender', headYaw: 0.55, look: { x: 0.5, y: 0 } }); KI.paper.draw(5);
   KI.you.root.visible = true; KI.you.set({ pos: BEG, ry: angTo(BEG, NANA), T: S.T, pose: 'beg', face: 'worried', talk: true, sq: 1 + Math.sin(S.T * 10) * 0.015, headPitch: -0.1, lean: 0.12 });
-  return C(S, { p: [0.0, 1.38, 0.95], p2: [0.02, 1.36, 0.82], l: [0.4, 1.05, -0.5], f: 36, dof: [0.008, 0.01] });
+  return C(S, { p: [-0.85, 1.42, 1.45], p2: [-0.75, 1.4, 1.3], l: [0.42, 1.0, -0.45], f: 36, dof: [0.008, 0.01] });
 }, { trans: WHIP(1), over: (ctx, S, t) => tag(ctx, 380, 240, 'Please!', 'problem', tagIn(t, 0.4), { rot: -0.05 }) });
 
 shot('n_ok', KI, (S, t) => {

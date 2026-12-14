@@ -94,7 +94,7 @@ shot('u_views', LV, (S, t) => {
   const views = t < sx ? 9 : 9;
   LV.monitor.screen('v' + views, viewsScreen(views));
   LV.nana.root.visible = true; LV.nana.set({ pos: PCSEAT, ry: angTo(PCSEAT, [2.1, 0, -2.2]), seated: true, T: S.T, pose: t < sx ? 'type' : 'cheer', face: t < sx ? 'happy' : 'laugh', headPitch: -0.05 });
-  return C(S, { p: [1.3, 1.32, -1.05], p2: [1.4, 1.28, -1.18], l: [2.1, 1.0, -2.05], f: 38, f2: 34, dof: [0.008, 0.01] });
+  return C(S, { p: [1.05, 1.62, -0.45], p2: [1.12, 1.58, -0.6], l: [2.15, 1.05, -1.95], f: 34, dof: [0.008, 0.01] });
 }, { trans: WHIP(1), over: (ctx, S, t) => {
   const sx = S.c('six', 2.8);
   F.bigNum(ctx, 620, 300, '9 views', (t - 0.6) / 0.4, PAL.ink, 90, 0.04);
