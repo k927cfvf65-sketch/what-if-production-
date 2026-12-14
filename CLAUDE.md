@@ -40,7 +40,10 @@ Python venv: `.venv` (numpy, scipy, soundfile, pyloudnorm, pocketsphinx). Playwr
 - Look at frames (snap / film strip) after every visual change; check every shot at least once.
 
 ## Gotchas
-- 3D renders at ~0.65 fps per worker. Bloom threshold stays 2.4 (only emissives glow). PCFSoftShadowMap is gone in r186; use PCFShadowMap.
+- 3D render speed: ~4.6 fps with 4 workers (a 10-minute episode is ~2.2 h). world3d uses its own fast post chain (one MSAA scene pass,
+  half/quarter-res DoF and bloom, one full-res final pass); `window.W3D_POST = 'composer'` switches back to the old EffectComposer
+  chain for A/B checks. Bloom threshold stays 2.4 (only emissives glow). PCFSoftShadowMap is gone in r186; use PCFShadowMap.
+- Video bitrate is capped at 4.5 Mbit/s (render.cjs, MAXRATE) so episodes stay under 400 MiB; verify_final.sh checks the size.
 - `ctx.filter` only inside `cached()`/`blurred()` (expensive per frame). Heads use cached sprites (`headSprite`).
 - Radial gradients with two different centres paint hard edges; use concentric ones or crescents.
 - Everything must be deterministic in T (seeded randomness only) so parallel render chunks match.

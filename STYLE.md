@@ -205,6 +205,6 @@ lighting, varied camera angles). Every rule above still holds; only the drawing 
   - every shot drifts slowly; nothing is ever fully still
 - **Animation:** posed limbs (`POSES` plus lerps), a walk cycle, squash on big moves, head turns toward
   what the character looks at, blinks, talk mouth on their own lines. Ease every move in and out.
-- **Render cost:** about 0.65 frames per second per worker, roughly 4 hours for a 10-minute episode with
-  4 workers. Keep scenes lean (reuse sets, few lights with shadows) until the renderer is sped up.
+- **Render cost:** about 4.6 frames per second with 4 workers, roughly 2.2 hours for a 10-minute episode.
+  Depth of field adds about 30% to a shot. Keep scenes lean (reuse sets, one shadow-casting sun).
 - **Reference test:** `episodes/_styletest3d` (the same 12.6 s scene as the v2 test).

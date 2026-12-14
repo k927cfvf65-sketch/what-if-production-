@@ -13,6 +13,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const GW = 1920, GH = 1080;
@@ -28,6 +29,81 @@ const renderPass = new RenderPass(new THREE.Scene(), new THREE.PerspectiveCamera
 const bokeh = new BokehPass(renderPass.scene, renderPass.camera, { focus: 3, aperture: 0.002, maxblur: 0.008 });
 const bloom = new UnrealBloomPass(new THREE.Vector2(GW / 2, GH / 2), 0.35, 0.45, 2.4);
 composer.addPass(renderPass); composer.addPass(bokeh); composer.addPass(bloom); composer.addPass(new OutputPass());
+
+// ---------------------------------------------------------------- fast post (default)
+// One MSAA scene pass, then small half/quarter-res passes, then ONE full-res pass that does depth of field,
+// bloom, tone mapping and sRGB together. About 2x faster than the composer chain under SwiftShader.
+// DoF: colour blurred at half res (level 1) and quarter res (level 2) with circle-of-confusion-weighted taps,
+// so sharp foreground does not halo into the blurred background; the final pass blends sharp -> L1 -> L2 by
+// CoC = min(|dist - focus| * aperture, maxblur) / maxblur (same parameters as the old BokehPass).
+// Bloom: the UnrealBloomPass mip chain (same look: threshold 2.4, radius 0.45), added in the final pass.
+const HW = GW / 2, HH = GH / 2, QW = GW / 4, QH = GH / 4;
+const rtScene = new THREE.WebGLRenderTarget(GW, GH, { type: THREE.HalfFloatType, samples: 4, depthTexture: new THREE.DepthTexture(GW, GH) });
+rtScene.resolveDepthBuffer = true;
+const mkRT = (w, h) => new THREE.WebGLRenderTarget(w, h, { type: THREE.HalfFloatType, depthBuffer: false });
+const hA = mkRT(HW, HH), hB = mkRT(HW, HH), qA = mkRT(QW, QH), qB = mkRT(QW, QH);
+const quad = new FullScreenQuad(null);
+const VS = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }';
+const cocGLSL = `
+  #include <packing>
+  uniform sampler2D tDepth; uniform float focus, aperture, maxblur, cNear, cFar;
+  float cocAt(vec2 uv){ float z = -perspectiveDepthToViewZ(texture2D(tDepth, uv).x, cNear, cFar);
+    return clamp(abs(z - focus) * aperture / maxblur, 0.0, 1.0); }`;
+const dofU = () => ({ tDepth: { value: rtScene.depthTexture }, focus: { value: 3 }, aperture: { value: 0.004 }, maxblur: { value: 0.01 }, cNear: { value: 0.1 }, cFar: { value: 100 } });
+// full -> half: 4 taps, CoC-weighted; alpha = CoC
+const downMat = new THREE.ShaderMaterial({ uniforms: { tColor: { value: rtScene.texture }, px: { value: new THREE.Vector2(1 / GW, 1 / GH) }, ...dofU() }, vertexShader: VS,
+  fragmentShader: `uniform sampler2D tColor; uniform vec2 px; varying vec2 vUv; ${cocGLSL}
+  void main(){ vec3 s = vec3(0.0); float ws = 0.0, cc = 0.0;
+    for (int i = 0; i < 4; i++) { vec2 o = vec2(i == 0 || i == 2 ? -0.5 : 0.5, i < 2 ? -0.5 : 0.5) * px;
+      float c = cocAt(vUv + o); float w = 0.02 + c; s += texture2D(tColor, vUv + o).rgb * w; ws += w; cc += c; }
+    gl_FragColor = vec4(s / ws, cc * 0.25); }` });
+// separable gaussian (9 taps, spacing = step texels), CoC-weighted; alpha carried from centre
+const blurMat = new THREE.ShaderMaterial({ uniforms: { tSrc: { value: null }, dir: { value: new THREE.Vector2() }, sigma: { value: 2 } }, vertexShader: VS,
+  fragmentShader: `uniform sampler2D tSrc; uniform vec2 dir; uniform float sigma; varying vec2 vUv;
+  void main(){ vec4 c0 = texture2D(tSrc, vUv); float step = max(sigma * 0.75, 0.5); vec3 s = vec3(0.0); float ws = 0.0;
+    for (int i = -4; i <= 4; i++) { float x = float(i) * step; vec4 t = texture2D(tSrc, vUv + dir * x);
+      float w = exp(-x * x / (2.0 * sigma * sigma)) * (0.02 + t.a); s += t.rgb * w; ws += w; }
+    gl_FragColor = vec4(s / ws, c0.a); }` });
+// half -> quarter (bilinear centre tap averages 2x2), alpha kept
+const copyMat = new THREE.ShaderMaterial({ uniforms: { tSrc: { value: null } }, vertexShader: VS,
+  fragmentShader: 'uniform sampler2D tSrc; varying vec2 vUv; void main(){ gl_FragColor = texture2D(tSrc, vUv); }' });
+const finalMat = new THREE.RawShaderMaterial({
+  glslVersion: THREE.GLSL3,
+  uniforms: { tColor: { value: rtScene.texture }, tL1: { value: hA.texture }, tL2: { value: qA.texture }, tBloom: { value: null },
+    dofOn: { value: 0 }, bloomOn: { value: 0 }, toneMappingExposure: { value: 1 }, ...dofU() },
+  defines: { ACES_FILMIC_TONE_MAPPING: '', SRGB_TRANSFER: '' },
+  vertexShader: `precision highp float; uniform mat4 modelViewMatrix, projectionMatrix; in vec3 position; in vec2 uv; out vec2 vUv;
+    void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+  fragmentShader: `precision highp float; in vec2 vUv; out vec4 fragColor;
+    #define texture2D texture
+    uniform sampler2D tColor, tL1, tL2, tBloom; uniform float dofOn, bloomOn;
+    ${cocGLSL}
+    #include <tonemapping_pars_fragment>
+    #include <colorspace_pars_fragment>
+    void main(){ vec3 c = texture(tColor, vUv).rgb;
+      if (dofOn > 0.5) { float k = cocAt(vUv);
+        vec3 b1 = texture(tL1, vUv).rgb, b2 = texture(tL2, vUv).rgb;
+        c = k < 0.5 ? mix(c, b1, pow(k * 2.0, 1.7)) : mix(b1, b2, k * 2.0 - 1.0); }   // pow: lerped blur reads softer than its radius
+      if (bloomOn > 0.5) c += texture(tBloom, vUv).rgb;
+      fragColor = sRGBTransferOETF(vec4(ACESFilmicToneMapping(c), 1.0));
+    }` });
+function pass(m, target) { quad.material = m; renderer.setRenderTarget(target); quad.render(renderer); }
+function bloomMips(src, strength) {           // UnrealBloomPass steps 1-3 without its full-res blend
+  const B = bloom;
+  B.highPassUniforms.tDiffuse.value = src; B.highPassUniforms.luminosityThreshold.value = B.threshold;
+  pass(B.materialHighPassFilter, B.renderTargetBright);
+  let inp = B.renderTargetBright;
+  for (let i = 0; i < B.nMips; i++) {
+    const m = B.separableBlurMaterials[i];
+    m.uniforms.colorTexture.value = inp.texture; m.uniforms.direction.value = UnrealBloomPass.BlurDirectionX; pass(m, B.renderTargetsHorizontal[i]);
+    m.uniforms.colorTexture.value = B.renderTargetsHorizontal[i].texture; m.uniforms.direction.value = UnrealBloomPass.BlurDirectionY; pass(m, B.renderTargetsVertical[i]);
+    inp = B.renderTargetsVertical[i];
+  }
+  const cm = B.compositeMaterial; cm.uniforms.bloomStrength.value = strength; cm.uniforms.bloomRadius.value = B.radius;
+  cm.uniforms.bloomTintColors.value = B.bloomTintColors;
+  pass(cm, B.renderTargetsHorizontal[0]);
+  return B.renderTargetsHorizontal[0].texture;
+}
 
 const pmrem = new THREE.PMREMGenerator(renderer);
 const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
@@ -394,19 +470,41 @@ function render(scene, c) {
   cam.fov = c.fov || 35; cam.position.copy(V3(c.pos)); cam.up.set(0, 1, 0);
   cam.lookAt(V3(c.look)); if (c.roll) cam.rotateZ(c.roll);
   cam.updateProjectionMatrix();
-  renderPass.scene = scene; renderPass.camera = cam;
-  bokeh.scene = scene; bokeh.camera = cam;
-  const dof = c.dof;
-  bokeh.enabled = !!dof;
-  if (dof) {
-    const u = bokeh.uniforms;
-    u.focus.value = dof.focus === undefined || dof.focus === 'look' ? cam.position.distanceTo(V3(c.look)) : dof.focus;
-    u.aperture.value = dof.aperture ?? 0.004; u.maxblur.value = dof.maxblur ?? 0.01;
-    u.aspect.value = GW / GH; u.nearClip.value = cam.near; u.farClip.value = cam.far;
+  const dof = c.dof, focus = dof && (dof.focus === undefined || dof.focus === 'look') ? cam.position.distanceTo(V3(c.look)) : dof && dof.focus;
+  const strength = c.bloom ?? 0.35;
+  if (window.W3D_POST === 'composer') {         // reference path (old chain), kept for A/B checks
+    renderPass.scene = scene; renderPass.camera = cam; bokeh.scene = scene; bokeh.camera = cam;
+    bokeh.enabled = !!dof;
+    if (dof) { const u = bokeh.uniforms; u.focus.value = focus; u.aperture.value = dof.aperture ?? 0.004; u.maxblur.value = dof.maxblur ?? 0.01;
+      u.aspect.value = GW / GH; u.nearClip.value = cam.near; u.farClip.value = cam.far; }
+    bloom.strength = strength; renderer.toneMappingExposure = c.exposure ?? 1.0;
+    composer.render();
+    return renderer.domElement;
   }
-  bloom.strength = c.bloom ?? 0.35;
-  renderer.toneMappingExposure = c.exposure ?? 1.0;
-  composer.render();
+  renderer.toneMappingExposure = 1.0;
+  renderer.setRenderTarget(rtScene); renderer.render(scene, cam);
+  const ac = renderer.autoClear; renderer.autoClear = false;
+  const fu = finalMat.uniforms;
+  fu.dofOn.value = dof ? 1 : 0;
+  if (dof) {
+    const maxblur = dof.maxblur ?? 0.01, R = 0.4 * maxblur * GW;     // blur radius in full-res px at CoC 1 (as BokehShader: outer taps at 0.4 * dofblur)
+    for (const u of [downMat.uniforms, fu]) {
+      u.focus.value = focus; u.aperture.value = dof.aperture ?? 0.004; u.maxblur.value = maxblur; u.cNear.value = cam.near; u.cFar.value = cam.far;
+    }
+    pass(downMat, hA);
+    const s1 = R / 4 / 2, s2 = Math.sqrt((R / 2) ** 2 - (R / 4) ** 2) / 4;   // L1 sigma R/4 (CoC 0.5), L2 total sigma R/2 (CoC 1), in their own texels
+    const bm = blurMat.uniforms;
+    bm.sigma.value = s1; bm.tSrc.value = hA.texture; bm.dir.value.set(1 / HW, 0); pass(blurMat, hB);
+    bm.tSrc.value = hB.texture; bm.dir.value.set(0, 1 / HH); pass(blurMat, hA);
+    copyMat.uniforms.tSrc.value = hA.texture; pass(copyMat, qA);
+    bm.sigma.value = s2; bm.tSrc.value = qA.texture; bm.dir.value.set(1 / QW, 0); pass(blurMat, qB);
+    bm.tSrc.value = qB.texture; bm.dir.value.set(0, 1 / QH); pass(blurMat, qA);
+  }
+  fu.bloomOn.value = strength > 0 ? 1 : 0;
+  if (strength > 0) fu.tBloom.value = bloomMips(rtScene.texture, strength);
+  fu.toneMappingExposure.value = c.exposure ?? 1.0;
+  pass(finalMat, null);
+  renderer.autoClear = ac;
   return renderer.domElement;
 }
 
