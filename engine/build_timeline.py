@@ -185,7 +185,7 @@ def main(ep):
             if piece and last_n is not None:
                 nw = nxt_after.get(max(j for j in range(i) if items[j]['k'] == 'n'))
                 gap = (nw['t0'] - last_n['t1']) if nw is not None and nw['file'] == last_n['file'] else 0.5
-                cut = last_n['t1'] + min(gap * 0.5, 0.4)
+                cut = min(last_n['t1'] + min(gap * 0.5, 0.4), nfile_dur[last_n['file']])
                 last_n['cut'] = cut
                 close_piece(cut)
             if it['k'] == 'pause':

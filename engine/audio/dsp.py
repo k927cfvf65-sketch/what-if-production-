@@ -242,6 +242,20 @@ def hz(name):
     return 440.0 * 2 ** ((NOTE[n] + 12 * (o + 1) - 69) / 12)
 
 
+def _memo(fn):
+    """cache a note generator by its arguments; returns a fresh copy each call (callers may modify it)"""
+    cache = {}
+
+    def wrap(*a, **k):
+        key = (a, tuple(sorted(k.items())))
+        if key not in cache:
+            cache[key] = fn(*a, **k)
+        return cache[key].copy()
+    wrap.__name__, wrap.__doc__ = fn.__name__, fn.__doc__
+    return wrap
+
+
+@_memo
 def felt_piano(f, d=2.5, vel=0.7, seed=10):
     """Soft felt piano: inharmonic partials with per-partial decay, felt hammer thump, warm low-pass."""
     r = rng(seed + int(f))
@@ -261,6 +275,7 @@ def felt_piano(f, d=2.5, vel=0.7, seed=10):
     return fade(y * vel * 0.32, 0, 0.08)
 
 
+@_memo
 def pizz(f, d=0.7, vel=0.7, seed=11):
     """Plucked string (Karplus-Strong) with a woody body."""
     r = rng(seed + int(f))
@@ -284,16 +299,20 @@ def chord(names, at, d, B, vel=0.5, spread=0.03, inst=felt_piano, gain_db=0.0, p
 
 # ---------------------------------------------------------------- mix helpers
 def envelope_follow(x, att=0.04, rel=0.3):
-    """Smoothed amplitude envelope (mono) for ducking."""
+    """Smoothed amplitude envelope (mono) for ducking. Runs at a 1 kHz control rate, then interpolates."""
     a = np.abs(x if x.ndim == 1 else x.mean(axis=0))
-    ga, gr = np.exp(-1 / (att * SR)), np.exp(-1 / (rel * SR))
-    out = np.zeros_like(a)
+    blk = 48
+    nb = int(np.ceil(len(a) / blk))
+    pk = np.pad(a, (0, nb * blk - len(a))).reshape(nb, blk).max(axis=1)
+    cr = SR / blk
+    ga, gr = np.exp(-1 / (att * cr)), np.exp(-1 / (rel * cr))
+    out = np.empty(nb)
     v = 0.0
-    for i, s in enumerate(a):
-        g = ga if s > v else gr
-        v = g * v + (1 - g) * s
+    for i, s_ in enumerate(pk.tolist()):
+        g = ga if s_ > v else gr
+        v = g * v + (1 - g) * s_
         out[i] = v
-    return out
+    return np.interp(np.arange(len(a)), np.arange(nb) * blk + blk / 2, out)
 
 
 def duck_gain(voice, depth_db=8.0, thresh=0.01, att=0.05, rel=0.35):
@@ -309,20 +328,27 @@ def true_peak_db(x):
 
 
 def limit(x, ceiling_db=-1.2, release=0.08, look=0.003):
-    """Look-ahead peak limiter on 4x-oversampled peaks (keeps true peak under ceiling_db)."""
+    """Look-ahead peak limiter on 4x-oversampled peaks (keeps true peak under ceiling_db).
+    Gain runs per 16-sample block (look-ahead covers the block), then is interpolated sample-accurately."""
     from scipy.ndimage import minimum_filter1d
     c = db(ceiling_db)
     n = x.shape[1]
     up = np.abs(signal.resample_poly(x, 4, 1, axis=-1)).max(axis=0)[:4 * n]
-    pk = up.reshape(n, 4).max(axis=1)
+    pk = np.pad(up, (0, 4 * n - len(up))).reshape(n, 4).max(axis=1)
     need = minimum_filter1d(np.minimum(1, c / np.maximum(pk, 1e-9)), size=2 * secs(look) + 1, mode='nearest')
-    g = np.empty_like(need)
+    blk = 16
+    nb = int(np.ceil(n / blk))
+    nb_need = np.pad(need, (0, nb * blk - n), constant_values=1).reshape(nb, blk).min(axis=1)
+    nb_need = np.minimum(nb_need, np.concatenate([nb_need[1:], [1.0]]))      # reach the next block's level in time
+    g = np.empty(nb)
     v = 1.0
-    r = np.exp(-1 / (release * SR))
-    for i, s_ in enumerate(need):
+    r = np.exp(-blk / (release * SR))
+    for i, s_ in enumerate(nb_need.tolist()):
         v = s_ if s_ < v else r * v + (1 - r) * s_
         g[i] = v
-    return x * g
+    gs = np.interp(np.arange(n), np.arange(nb) * blk, g)
+    gs = np.minimum(gs, need)                                                   # never above what each sample needs
+    return x * gs
 
 
 def scribble(d=0.16, seed=12):
@@ -337,3 +363,117 @@ def scribble(d=0.16, seed=12):
         t += ln + int(r.uniform(0.005, 0.02) * SR)
     x = bp(r.standard_normal(n), 2200, 7500) * strokes + 0.3 * bp(r.standard_normal(n), 500, 1500) * strokes
     return fade(x * 0.3, 0.003, 0.01)
+
+
+# ---------------------------------------------------------------- more ambience (v3 episodes)
+def murmur(dur, seed=20, density=1.0, warm=2600):
+    """Room full of people talking, far off: band-passed noise with syllable-rate wobble, a few 'voices' panned."""
+    r = rng(seed)
+    n = secs(dur)
+    out = np.zeros((2, n))
+    t = np.arange(n) / SR
+    for k in range(int(4 + 4 * density)):
+        src = bp(r.standard_normal(n), r.uniform(250, 500), r.uniform(1400, warm))
+        syl = 0.5 + 0.5 * np.sin(2 * np.pi * r.uniform(3.0, 5.5) * t + r.uniform(0, 6.3))
+        phrase = np.clip(np.sin(2 * np.pi * r.uniform(0.15, 0.35) * t + r.uniform(0, 6.3)) * 1.6, 0, 1)
+        v = src * syl * phrase
+        pan = r.uniform(-0.8, 0.8)
+        th = (pan + 1) * np.pi / 4
+        out += np.vstack([v * np.cos(th), v * np.sin(th)])
+    return lp(out, 3200) * 0.06 / np.sqrt(4 + 4 * density) * 3
+
+
+def traffic(dur, seed=21):
+    """Distant road: low rumble with slow swells of passing cars."""
+    r = rng(seed)
+    n = secs(dur)
+    base = np.vstack([lp(pink(n, r), 300), lp(pink(n, r), 300)]) * 0.12
+    t = np.arange(n) / SR
+    sw = np.zeros(n)
+    tt = r.uniform(0, 3)
+    while tt < dur:
+        c, w = tt, r.uniform(2.5, 5)
+        sw += np.exp(-((t - c) / (w / 2.5)) ** 2) * r.uniform(0.4, 1)
+        tt += r.uniform(3, 8)
+    car = np.vstack([lp(pink(n, r), 900), lp(pink(n, r), 900)]) * sw * 0.18
+    return hp(base + car, 30)
+
+
+def wind(dur, seed=22, strength=1.0):
+    """Outdoor wind: slowly gusting low-mid noise."""
+    r = rng(seed)
+    n = secs(dur)
+    t = np.arange(n) / SR
+    gust = 0.55 + 0.45 * np.sin(2 * np.pi * 0.11 * t + 1) * np.sin(2 * np.pi * 0.037 * t + 2)
+    L = bp(pink(n, r), 120, 1200) * gust
+    R = bp(pink(n, r), 120, 1200) * gust[::-1]
+    return np.vstack([L, R]) * 0.22 * strength
+
+
+def gull(r):
+    """One seagull call: falling 'kee-ow' with a rough edge."""
+    d = r.uniform(0.35, 0.6)
+    t = t_(d)
+    f = r.uniform(1300, 1700) * (1 - 0.35 * (t / d) ** 1.5)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.4 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)
+    x *= np.sin(np.pi * t / d) ** 0.8 * (1 + 0.3 * np.sin(2 * np.pi * 35 * t))
+    return bp(x, 700, 5000) * 0.25
+
+
+def gulls(dur, seed=23, density=0.5):
+    r = rng(seed)
+    B = bus(dur)
+    t = r.uniform(0.5, 2)
+    while t < dur:
+        for k in range(r.integers(1, 4)):
+            place(B, gull(r), t + k * r.uniform(0.4, 0.7), r.uniform(-10, -2), r.uniform(-0.8, 0.8))
+        t += r.uniform(2.5, 6) / density
+    return B
+
+
+def fluoro(dur, level=0.012):
+    """Fluorescent-light buzz (100 Hz and its harmonics) for offices and classrooms."""
+    t = t_(dur)
+    x = sum(np.sin(2 * np.pi * 100 * k * t + k) / k ** 1.3 for k in range(1, 8))
+    return x * level
+
+
+def applause(d=3.0, seed=24, size=1.0):
+    """A crowd clapping: dense random claps with a swell and a fade."""
+    r = rng(seed)
+    n = secs(d)
+    x = np.zeros((2, n))
+    k = int(220 * size * d)
+    for _ in range(k):
+        i = int(r.uniform(0, n - secs(0.03)))
+        c = bp(r.standard_normal(secs(0.02)), r.uniform(800, 1800), r.uniform(3000, 6000)) * np.exp(-np.arange(secs(0.02)) / SR / 0.004)
+        pan = r.uniform(-1, 1)
+        x[0, i:i + len(c)] += c * (1 - pan) / 2
+        x[1, i:i + len(c)] += c * (1 + pan) / 2
+    e = np.minimum(1, np.arange(n) / secs(0.4)) * np.minimum(1, (n - np.arange(n)) / secs(1.2))
+    return x * e * 0.25
+
+
+def crackle(dur, seed=25):
+    """Fireplace: soft roar with random pops."""
+    r = rng(seed)
+    n = secs(dur)
+    roar = np.vstack([lp(pink(n, r), 500), lp(pink(n, r), 500)]) * 0.08
+    pops = np.zeros(n)
+    for _ in range(int(dur * 7)):
+        i = int(r.uniform(0, n - 400))
+        pops[i:i + 300] += hp(r.standard_normal(300), 1500) * np.exp(-np.arange(300) / 40) * r.uniform(0.1, 0.6)
+    return roar + np.vstack([pops, pops]) * 0.3
+
+
+def pc_hum(dur, seed=26):
+    """Old desktop computer: fan whir, a low hum and occasional hard-drive ticks."""
+    r = rng(seed)
+    n = secs(dur)
+    fan = bp(pink(n, r), 300, 2500) * 0.05 + hum(dur, 60, 0.01)
+    ticks = np.zeros(n)
+    for _ in range(int(dur * 3)):
+        i = int(r.uniform(0, n - 600))
+        ticks[i:i + 500] += bp(r.standard_normal(500), 2000, 6000) * np.exp(-np.arange(500) / 60) * r.uniform(0.05, 0.25)
+    return np.vstack([fan + ticks, fan + ticks * 0.7])
