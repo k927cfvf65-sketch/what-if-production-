@@ -120,12 +120,12 @@ shot('c_safe', KI, (S, t) => {
   const hc = S.c('house', 2.13);
   KI.mood('eve');
   const a = [-0.44, 0, 0.75], b = [0.04, 0, 0.75];
-  KI.mum.root.visible = true; KI.mum.set({ pos: a, ry: angTo(a, b), T: S.T, pose: 'hug', face: 'tender', lids: 1, headRoll: 0.15, sq: 1 + Math.sin(S.T * 1.3) * 0.01 });
-  KI.you.root.visible = true; KI.you.set({ pos: b, ry: angTo(b, a), T: S.T, pose: 'hug', face: 'happy', headRoll: -0.15 });
+  KI.mum.root.visible = true; KI.mum.set({ pos: a, ry: angTo(a, b), T: S.T, pose: 'hug', face: 'tender', lids: 1, headRoll: 0.1, headYaw: -0.75, sq: 1 + Math.sin(S.T * 1.3) * 0.01 });
+  KI.you.root.visible = true; KI.you.set({ pos: b, ry: angTo(b, a), T: S.T, pose: 'hug', face: 'happy', headRoll: -0.1, headYaw: 0.75 });
   return C(S, { p: [-0.15, 1.42, 2.45], p2: [-0.17, 1.4, 2.2], l: [-0.2, 1.15, 0.75], f: 32, dof: [0.008, 0.01] });
 }, { trans: FADE(0.4), grade: 'payoff', gamt: 0.3, over: (ctx, S, t) => {
-  stamp(ctx, 420, 300, 'SAFE', (t - 0.6) / 0.45, PAL.green, -0.12, 1.0);
-  tag(ctx, 1460, 260, 'House: kept', 'fact', tagIn(t, S.c('house', 2.13) + 0.2), { rot: 0.05 });
+  stamp(ctx, 1480, 280, 'SAFE', (t - 0.6) / 0.45, PAL.green, -0.12, 1.0);
+  tag(ctx, 1450, 520, 'House: kept', 'fact', tagIn(t, S.c('house', 2.13) + 0.2), { rot: 0.05 });
 } });
 sfx('thump', at('c_safe', null, 0.62), -22, { a: { f0: 150, f1: 70, d: 0.12 } });
 
