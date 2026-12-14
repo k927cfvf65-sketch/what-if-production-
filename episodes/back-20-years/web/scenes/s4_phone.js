@@ -49,7 +49,6 @@ for (let i = 0; i < 4; i++) sfx('beep', at('i_snake', null, 0.2 + i * 0.3), -32,
 // ---------------------------------------------------------------- the stage
 let stageKey = '';
 function stageScreen(mode) {
-  if (mode === stageKey) return; stageKey = mode;
   if (mode === 'glow') { ST.screen.draw('glow0', ST.screen.__glow || (() => {})); }
   if (mode === 'dark') ST.screen.draw('dark', (x, w, h) => { x.fillStyle = rg(x, w / 2, h / 2, 0, w * 0.6, [[0, '#141a26'], [1, '#05070d']]); x.fillRect(0, 0, w, h); });
   if (mode === 'june') ST.screen.draw('june', (x, w, h) => { x.fillStyle = rg(x, w / 2, h / 2, 0, w * 0.6, [[0, '#3a4e78'], [1, '#05070d']]); x.fillRect(0, 0, w, h); x.fillStyle = '#f3f6fb'; x.font = '900 120px Montserrat'; x.textAlign = 'center'; x.fillText('JUNE', w / 2, h * 0.5); x.font = '700 46px Montserrat'; x.fillStyle = '#9fb8d8'; x.fillText('IN SHOPS', w / 2, h * 0.64); });

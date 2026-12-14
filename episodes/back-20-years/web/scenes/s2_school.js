@@ -7,6 +7,7 @@ import * as PR from '../props.js';
 // ---------------------------------------------------------------- classroom staging
 const KIDS = [['k1', 0, 0], ['k2', 0, 2], ['k3', 1, 0], ['k4', 1, 2], ['k5', 2, 1]];
 function classroom(S, t, o = {}) {
+  CL.chalk('frac', [['1/3  +  1/4  =  ?', 150, 220]]);
   KIDS.forEach(([k, r, c], i) => {
     const P = CL[k]; P.root.visible = true;
     P.set({ pos: DESK_SEAT(r, c), ry: Math.PI, seated: true, T: S.T + i, pose: i % 2 ? 'write' : 'table', face: o.kidFace || (i % 3 ? 'neutral' : 'sleepy'),
