@@ -96,3 +96,16 @@ export const at = (shotId, cue, off = 0) => (cue ? CUE(shotId, cue, START(shotId
 // ---------------------------------------------------------------- simple helpers for people
 // hide every person in set.people except the listed ones
 export function only(set, names) { for (const [k, P] of Object.entries(set.people || {})) P.root.visible = names.includes(k); }
+
+// absolute time of the n-th spoken word starting with `word` in a shot (for sfx cues)
+export function atW(shotId, word, n = 0, off = 0) {
+  let k = 0;
+  for (const x of window.TIMELINE.words) if (x.shot === shotId && x.w.toLowerCase().replace(/[^a-z0-9]/g, '').startsWith(word)) { if (k++ === n) return x.s + off; }
+  return START(shotId) + off;
+}
+// put an object (already in the scene) at a world point with a world rotation; re-parents it to the scene if a hand held it
+export function place(scene, obj, p, rot = [0, 0, 0], s) {
+  if (obj.parent !== scene) scene.add(obj);
+  obj.visible = true; obj.position.set(p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]); obj.rotation.set(rot[0], rot[1], rot[2], rot[3] || 'XYZ'); if (s) obj.scale.setScalar(s);
+}
+export const tagIn = (t, t0) => (t - t0) / 0.6;

@@ -5,8 +5,8 @@ import { carMesh } from '../sets.js';
 import * as F from './fx2d.js';
 import * as PR from '../props.js';
 
-const BED = { x: -0.95, z: -1.35 };
-const kidBed = (up, T, o = {}) => { BR.you.root.visible = true; BR.you.set({ pos: [BED.x, 0.19 + 0.13 * (1 - up), BED.z], inBed: true, recline: lerp(1.38, 0, up), T, ...o }); };
+export const BED = { x: -0.95, z: -1.35 };
+export const kidBed = (up, T, o = {}) => { BR.you.root.visible = true; BR.you.set({ pos: [BED.x, 0.19 + 0.13 * (1 - up), BED.z], inBed: true, recline: lerp(1.38, 0, up), T, ...o }); };
 const tagIn = (t, t0) => (t - t0) / 0.6;
 W3.mat('#e2ab62', 0.9).color.set('#3e2616');          // Nana's toast is burnt
 
@@ -110,8 +110,8 @@ shot('o_voice', BR, (S, t) => {
 }, { trans: DISS(0.35), over: (ctx, S, t) => { F.notes(ctx, t, 1900, 560, 4, 3, clamp((t - 0.6) / 0.5), -1); tag(ctx, 1420, 220, 'Wrong words', 'problem', tagIn(t, S.c('sing', 2.5) + 0.2), { rot: 0.05 }); } });
 
 // ======================================================================= NANA + KITCHEN
-const NANA = [0.15, 0.11, -0.66], KSEAT = [0.95, 0.11, 0.35], KSEAT_RY = -Math.PI / 2 - 0.3;
-const nanaSit = (T, o = {}) => { KI.nana.root.visible = true; KI.nana.set({ pos: NANA, seated: true, T, pose: 'write', ...o }); };
+export const NANA = [0.15, 0.11, -0.66], KSEAT = [0.95, 0.11, 0.35], KSEAT_RY = -Math.PI / 2 - 0.3;
+export const nanaSit = (T, o = {}) => { KI.nana.root.visible = true; KI.nana.set({ pos: NANA, seated: true, T, pose: 'write', ...o }); };
 shot('o_nana', KI, (S, t) => {
   nanaSit(S.T, { face: 'happy', talk: Math.sin(S.T * 2.2) > -0.3, headRoll: Math.sin(S.T * 3.0) * 0.12, headPitch: 0.1, look: { x: 0.1, y: 0.4 }, armsAdd: { r: [Math.sin(S.T * 9) * 0.05, 0, 0] } });
   KI.paper.draw(3);

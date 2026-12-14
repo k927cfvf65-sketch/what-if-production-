@@ -25,6 +25,6 @@ window.SKIPS = [
   { t: S0('e_years', 0.05), d: 1.6, labels: ['MAR 2015', 'JAN 2019', 'JAN 2023', 'DEC 2026'] },
 ];
 window.FACTS = [];
-const mods = ['s1_open'];
+const mods = ['s1_open', 's2_school'];
 for (const m of mods) await import('./' + m + '.js');
 window.__scenesResolve();
