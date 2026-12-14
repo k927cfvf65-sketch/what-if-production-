@@ -122,3 +122,20 @@ export function cross(ctx, x, y, s, p) {
   if (k2 > 0) { ctx.beginPath(); ctx.moveTo(x + s, y - s); ctx.lineTo(x + s - 2 * s * k2, y - s + 2 * s * k2); ctx.stroke(); }
   ctx.restore();
 }
+// paper wall calendar page, one day ringed. p: slide-in 0..1, rp: ring 0..1
+export function calendar(ctx, x, y, p, month, year, day, rp = 0, opt = {}) {
+  if (p <= 0) return;
+  const w = opt.w || 420, h = w * 1.05, sc = E.outBack(clamp(p / 0.5)), first = opt.first ?? 1, days = opt.days || 31;
+  ctx.save(); ctx.translate(x, y); ctx.rotate(opt.rot ?? 0.04); ctx.scale(sc, sc);
+  ctx.shadowColor = 'rgba(30,15,5,0.45)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 12; ctx.fillStyle = '#fbf8f1'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#C9473A'; ctx.fillRect(-w / 2, -h / 2, w, h * 0.2);
+  ctx.fillStyle = '#fff'; ctx.font = `900 ${w * 0.1}px Montserrat`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(month + ' ' + year, 0, -h / 2 + h * 0.1);
+  const cw = w / 7, ch = (h * 0.8 - 30) / 6;
+  ctx.font = `700 ${w * 0.045}px Inter`; ctx.fillStyle = '#8a7a6a'; 'MTWTFSS'.split('').forEach((d, i) => ctx.fillText(d, -w / 2 + cw * (i + 0.5), -h / 2 + h * 0.2 + 16));
+  let cell = null;
+  for (let d = 1; d <= days; d++) { const k = d - 1 + first, cx = -w / 2 + cw * (k % 7 + 0.5), cy = -h / 2 + h * 0.2 + 30 + ch * (Math.floor(k / 7) + 0.5);
+    ctx.fillStyle = d === day ? '#2a1d14' : '#5a4a3a'; ctx.font = `${d === day ? 900 : 600} ${w * 0.055}px Inter`; ctx.fillText(String(d), cx, cy); if (d === day) cell = [cx, cy]; }
+  if (cell && rp > 0) { ctx.strokeStyle = '#C9473A'; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.beginPath(); const n = 40, end = Math.floor(n * 1.1 * clamp(rp));
+    for (let i = 0; i <= end; i++) { const a = -2 + i / n * TAU; const px = cell[0] + Math.cos(a) * cw * 0.55, py = cell[1] + Math.sin(a) * ch * 0.55; i ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke(); }
+  ctx.restore();
+}
