@@ -1,0 +1,28 @@
+CHARACTER LINES FOR GEMINI (optional: the vidIQ clips in vo/characters already cover these)
+One generation per character, Single speaker. Paste the style prompt into the style box and the lines into the text box.
+The kid's own lines ("you") are read by the narrator and are already in the NARRATOR PART files.
+
+=== NANA ===  voice: Gacrux (backup: Sulafat)
+Style prompt:
+Speak as Nana June, a warm, funny British grandmother in her seventies. Soft, a little croaky, full of love. Natural and unhurried, with a short pause between lines. On the last line, go quiet and tender, close to tears.
+Lines:
+Goodness, chicken. Are you crying?
+The computer people? All right, chicken. Five hundred dollars. For your birthday.
+This was always yours, chicken.
+
+=== THEO ===  voice: Leda (backup: Fenrir)
+Style prompt:
+Speak as Theo, a cheeky twelve-year-old British boy talking to his best friend. Quick, curious and a bit sceptical, like a kid in the playground. Short pause between lines.
+Lines:
+So how do you play Snake on it?
+How did you know that?
+That's how scary films start.
+My phone can't even take a proper photo.
+
+=== MUM ===  voice: Aoede (backup: Kore)
+Style prompt:
+Speak as Mum, a cheerful, busy British mum in her forties, very pleased with herself for tidying up. Bright and breezy, with no idea she has thrown away anything valuable. Short pause between lines.
+Lines:
+I took all your old junk to the tip!
+Gone.
+Oh, the maths book went too.
