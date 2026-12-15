@@ -1,0 +1,114 @@
+{
+"files": [
+{
+"file": "03_nana_ace.wav",
+"dur": 5.71,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "I'll",
+"n": "i'll",
+"file": "03_nana_ace.wav",
+"t0": 0.6,
+"t1": 0.75,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "hide",
+"n": "hide",
+"file": "03_nana_ace.wav",
+"t0": 0.75,
+"t1": 1.15,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "03_nana_ace.wav",
+"t0": 1.15,
+"t1": 1.39,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "ace",
+"n": "ace",
+"file": "03_nana_ace.wav",
+"t0": 1.39,
+"t1": 1.74,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "03_nana_ace.wav",
+"t0": 1.74,
+"t1": 1.84,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "my",
+"n": "my",
+"file": "03_nana_ace.wav",
+"t0": 1.84,
+"t1": 2.04,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "cardigan",
+"n": "cardigan",
+"file": "03_nana_ace.wav",
+"t0": 2.04,
+"t1": 2.81,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "again.",
+"n": "again",
+"file": "03_nana_ace.wav",
+"t0": 2.81,
+"t1": 3.26,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "They",
+"n": "they",
+"file": "03_nana_ace.wav",
+"t0": 4.03,
+"t1": 4.21,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "03_nana_ace.wav",
+"t0": 4.21,
+"t1": 4.73,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "notice.",
+"n": "notice",
+"file": "03_nana_ace.wav",
+"t0": 4.73,
+"t1": 5.45,
+"sent": 1,
+"src": "align"
+}
+],
+"sentences": [
+"I'll hide the ace in my cardigan again.",
+"They never notice."
+]
+}

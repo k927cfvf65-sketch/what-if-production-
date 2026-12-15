@@ -1,0 +1,78 @@
+{
+"files": [
+{
+"file": "05_theo_keep.wav",
+"dur": 3.5,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Just",
+"n": "just",
+"file": "05_theo_keep.wav",
+"t0": 0.0,
+"t1": 0.18,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "keep",
+"n": "keep",
+"file": "05_theo_keep.wav",
+"t0": 0.18,
+"t1": 0.5,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "them",
+"n": "them",
+"file": "05_theo_keep.wav",
+"t0": 0.5,
+"t1": 0.61,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "laughing.",
+"n": "laughing",
+"file": "05_theo_keep.wav",
+"t0": 0.61,
+"t1": 1.24,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Then",
+"n": "then",
+"file": "05_theo_keep.wav",
+"t0": 1.59,
+"t1": 1.9,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "nobody",
+"n": "nobody",
+"file": "05_theo_keep.wav",
+"t0": 2.35,
+"t1": 2.64,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "asks.",
+"n": "asks",
+"file": "05_theo_keep.wav",
+"t0": 2.64,
+"t1": 3.24,
+"sent": 1,
+"src": "align"
+}
+],
+"sentences": [
+"Just keep them laughing.",
+"Then nobody asks."
+]
+}

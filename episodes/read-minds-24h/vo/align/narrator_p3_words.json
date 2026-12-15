@@ -1,0 +1,2410 @@
+{
+"files": [
+{
+"file": "narrator_part3_v1.wav",
+"dur": 98.11,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Later,",
+"n": "later",
+"file": "narrator_part3_v1.wav",
+"t0": 0.0,
+"t1": 0.41,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 0.57,
+"t1": 0.68,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "look",
+"n": "look",
+"file": "narrator_part3_v1.wav",
+"t0": 0.68,
+"t1": 0.83,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_part3_v1.wav",
+"t0": 0.83,
+"t1": 0.97,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "up.",
+"n": "up",
+"file": "narrator_part3_v1.wav",
+"t0": 0.97,
+"t1": 1.19,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Can",
+"n": "can",
+"file": "narrator_part3_v1.wav",
+"t0": 1.75,
+"t1": 1.93,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "anyone",
+"n": "anyone",
+"file": "narrator_part3_v1.wav",
+"t0": 1.93,
+"t1": 2.42,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "really",
+"n": "really",
+"file": "narrator_part3_v1.wav",
+"t0": 2.42,
+"t1": 2.79,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "read",
+"n": "read",
+"file": "narrator_part3_v1.wav",
+"t0": 2.79,
+"t1": 3.24,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "minds?",
+"n": "minds",
+"file": "narrator_part3_v1.wav",
+"t0": 3.24,
+"t1": 3.88,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "Here's",
+"n": "here's",
+"file": "narrator_part3_v1.wav",
+"t0": 4.64,
+"t1": 4.81,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 4.81,
+"t1": 4.88,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "strange",
+"n": "strange",
+"file": "narrator_part3_v1.wav",
+"t0": 4.88,
+"t1": 5.18,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "part.",
+"n": "part",
+"file": "narrator_part3_v1.wav",
+"t0": 5.18,
+"t1": 5.67,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "Scientists",
+"n": "scientists",
+"file": "narrator_part3_v1.wav",
+"t0": 5.67,
+"t1": 6.22,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_part3_v1.wav",
+"t0": 6.22,
+"t1": 6.27,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "already",
+"n": "already",
+"file": "narrator_part3_v1.wav",
+"t0": 6.27,
+"t1": 6.76,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "trying.",
+"n": "trying",
+"file": "narrator_part3_v1.wav",
+"t0": 6.76,
+"t1": 7.3,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "In",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 7.74,
+"t1": 7.87,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "twenty",
+"n": "twenty",
+"file": "narrator_part3_v1.wav",
+"t0": 7.87,
+"t1": 8.15,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "twenty",
+"n": "twenty",
+"file": "narrator_part3_v1.wav",
+"t0": 8.15,
+"t1": 8.41,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "three,",
+"n": "three",
+"file": "narrator_part3_v1.wav",
+"t0": 8.41,
+"t1": 8.77,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_part3_v1.wav",
+"t0": 8.77,
+"t1": 8.84,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "team",
+"n": "team",
+"file": "narrator_part3_v1.wav",
+"t0": 8.84,
+"t1": 9.07,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 9.07,
+"t1": 9.17,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "Texas",
+"n": "texas",
+"file": "narrator_part3_v1.wav",
+"t0": 9.17,
+"t1": 9.7,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "turned",
+"n": "turned",
+"file": "narrator_part3_v1.wav",
+"t0": 9.7,
+"t1": 10.05,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "brain",
+"n": "brain",
+"file": "narrator_part3_v1.wav",
+"t0": 10.05,
+"t1": 10.35,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "scans",
+"n": "scans",
+"file": "narrator_part3_v1.wav",
+"t0": 10.35,
+"t1": 10.69,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "into",
+"n": "into",
+"file": "narrator_part3_v1.wav",
+"t0": 10.69,
+"t1": 10.91,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "sentences.",
+"n": "sentences",
+"file": "narrator_part3_v1.wav",
+"t0": 10.91,
+"t1": 11.68,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_part3_v1.wav",
+"t0": 12.19,
+"t1": 12.33,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "only",
+"n": "only",
+"file": "narrator_part3_v1.wav",
+"t0": 12.33,
+"t1": 12.49,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "got",
+"n": "got",
+"file": "narrator_part3_v1.wav",
+"t0": 12.49,
+"t1": 12.6,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 12.6,
+"t1": 12.67,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "gist.",
+"n": "gist",
+"file": "narrator_part3_v1.wav",
+"t0": 12.67,
+"t1": 13.2,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_part3_v1.wav",
+"t0": 13.2,
+"t1": 13.39,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "each",
+"n": "each",
+"file": "narrator_part3_v1.wav",
+"t0": 13.39,
+"t1": 13.56,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "person",
+"n": "person",
+"file": "narrator_part3_v1.wav",
+"t0": 13.56,
+"t1": 13.86,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "had",
+"n": "had",
+"file": "narrator_part3_v1.wav",
+"t0": 13.86,
+"t1": 14.0,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_part3_v1.wav",
+"t0": 14.0,
+"t1": 14.12,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "lie",
+"n": "lie",
+"file": "narrator_part3_v1.wav",
+"t0": 14.12,
+"t1": 14.29,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 14.29,
+"t1": 14.36,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_part3_v1.wav",
+"t0": 14.36,
+"t1": 14.4,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "giant",
+"n": "giant",
+"file": "narrator_part3_v1.wav",
+"t0": 14.4,
+"t1": 14.81,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "scanner",
+"n": "scanner",
+"file": "narrator_part3_v1.wav",
+"t0": 14.81,
+"t1": 15.23,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_part3_v1.wav",
+"t0": 15.23,
+"t1": 15.37,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "sixteen",
+"n": "sixteen",
+"file": "narrator_part3_v1.wav",
+"t0": 15.37,
+"t1": 15.89,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "hours",
+"n": "hours",
+"file": "narrator_part3_v1.wav",
+"t0": 15.89,
+"t1": 16.24,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "first.",
+"n": "first",
+"file": "narrator_part3_v1.wav",
+"t0": 16.24,
+"t1": 16.66,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "When",
+"n": "when",
+"file": "narrator_part3_v1.wav",
+"t0": 17.41,
+"t1": 17.55,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "they",
+"n": "they",
+"file": "narrator_part3_v1.wav",
+"t0": 17.55,
+"t1": 17.62,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "watched",
+"n": "watched",
+"file": "narrator_part3_v1.wav",
+"t0": 17.62,
+"t1": 17.95,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "silent",
+"n": "silent",
+"file": "narrator_part3_v1.wav",
+"t0": 17.95,
+"t1": 18.34,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "films",
+"n": "films",
+"file": "narrator_part3_v1.wav",
+"t0": 18.34,
+"t1": 18.84,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 18.84,
+"t1": 18.91,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 18.91,
+"t1": 18.97,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "scanner,",
+"n": "scanner",
+"file": "narrator_part3_v1.wav",
+"t0": 18.97,
+"t1": 19.27,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_part3_v1.wav",
+"t0": 19.27,
+"t1": 19.58,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "could",
+"n": "could",
+"file": "narrator_part3_v1.wav",
+"t0": 19.58,
+"t1": 19.71,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "even",
+"n": "even",
+"file": "narrator_part3_v1.wav",
+"t0": 19.71,
+"t1": 19.9,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "describe",
+"n": "describe",
+"file": "narrator_part3_v1.wav",
+"t0": 19.9,
+"t1": 20.28,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "what",
+"n": "what",
+"file": "narrator_part3_v1.wav",
+"t0": 20.28,
+"t1": 20.37,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "narrator_part3_v1.wav",
+"t0": 20.37,
+"t1": 20.49,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "happening.",
+"n": "happening",
+"file": "narrator_part3_v1.wav",
+"t0": 20.49,
+"t1": 20.94,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "In",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 21.75,
+"t1": 21.84,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "twenty",
+"n": "twenty",
+"file": "narrator_part3_v1.wav",
+"t0": 21.84,
+"t1": 22.1,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "twenty",
+"n": "twenty",
+"file": "narrator_part3_v1.wav",
+"t0": 22.1,
+"t1": 22.33,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "five,",
+"n": "five",
+"file": "narrator_part3_v1.wav",
+"t0": 22.33,
+"t1": 22.73,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_part3_v1.wav",
+"t0": 22.73,
+"t1": 22.81,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "team",
+"n": "team",
+"file": "narrator_part3_v1.wav",
+"t0": 22.81,
+"t1": 23.06,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_part3_v1.wav",
+"t0": 23.06,
+"t1": 23.12,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "Stanford",
+"n": "stanford",
+"file": "narrator_part3_v1.wav",
+"t0": 23.12,
+"t1": 23.72,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "tested",
+"n": "tested",
+"file": "narrator_part3_v1.wav",
+"t0": 23.72,
+"t1": 24.11,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_part3_v1.wav",
+"t0": 24.11,
+"t1": 24.15,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "brain",
+"n": "brain",
+"file": "narrator_part3_v1.wav",
+"t0": 24.15,
+"t1": 24.6,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "implant",
+"n": "implant",
+"file": "narrator_part3_v1.wav",
+"t0": 24.6,
+"t1": 25.27,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_part3_v1.wav",
+"t0": 25.27,
+"t1": 25.39,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "could",
+"n": "could",
+"file": "narrator_part3_v1.wav",
+"t0": 25.39,
+"t1": 25.51,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "pick",
+"n": "pick",
+"file": "narrator_part3_v1.wav",
+"t0": 25.51,
+"t1": 25.64,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "up",
+"n": "up",
+"file": "narrator_part3_v1.wav",
+"t0": 25.64,
+"t1": 25.76,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "words",
+"n": "words",
+"file": "narrator_part3_v1.wav",
+"t0": 25.76,
+"t1": 26.15,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "people",
+"n": "people",
+"file": "narrator_part3_v1.wav",
+"t0": 26.15,
+"t1": 26.41,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "imagined",
+"n": "imagined",
+"file": "narrator_part3_v1.wav",
+"t0": 26.41,
+"t1": 27.02,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "saying.",
+"n": "saying",
+"file": "narrator_part3_v1.wav",
+"t0": 27.02,
+"t1": 27.47,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_part3_v1.wav",
+"t0": 28.14,
+"t1": 28.22,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "narrator_part3_v1.wav",
+"t0": 28.22,
+"t1": 28.31,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "built",
+"n": "built",
+"file": "narrator_part3_v1.wav",
+"t0": 28.31,
+"t1": 28.49,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_part3_v1.wav",
+"t0": 28.49,
+"t1": 28.57,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "people",
+"n": "people",
+"file": "narrator_part3_v1.wav",
+"t0": 28.57,
+"t1": 28.79,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "who",
+"n": "who",
+"file": "narrator_part3_v1.wav",
+"t0": 28.79,
+"t1": 28.86,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "can't",
+"n": "can't",
+"file": "narrator_part3_v1.wav",
+"t0": 28.86,
+"t1": 29.1,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "speak.",
+"n": "speak",
+"file": "narrator_part3_v1.wav",
+"t0": 29.1,
+"t1": 29.53,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_part3_v1.wav",
+"t0": 30.03,
+"t1": 30.14,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_part3_v1.wav",
+"t0": 30.14,
+"t1": 30.21,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "keep",
+"n": "keep",
+"file": "narrator_part3_v1.wav",
+"t0": 30.21,
+"t1": 30.37,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "their",
+"n": "their",
+"file": "narrator_part3_v1.wav",
+"t0": 30.37,
+"t1": 30.46,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "private",
+"n": "private",
+"file": "narrator_part3_v1.wav",
+"t0": 30.46,
+"t1": 30.88,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "thoughts",
+"n": "thoughts",
+"file": "narrator_part3_v1.wav",
+"t0": 30.88,
+"t1": 31.16,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "private,",
+"n": "private",
+"file": "narrator_part3_v1.wav",
+"t0": 31.16,
+"t1": 31.87,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_part3_v1.wav",
+"t0": 31.87,
+"t1": 32.02,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "only",
+"n": "only",
+"file": "narrator_part3_v1.wav",
+"t0": 32.02,
+"t1": 32.22,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "switched",
+"n": "switched",
+"file": "narrator_part3_v1.wav",
+"t0": 32.22,
+"t1": 32.54,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_part3_v1.wav",
+"t0": 32.54,
+"t1": 32.75,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "when",
+"n": "when",
+"file": "narrator_part3_v1.wav",
+"t0": 32.75,
+"t1": 32.85,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "they",
+"n": "they",
+"file": "narrator_part3_v1.wav",
+"t0": 32.85,
+"t1": 32.92,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "thought",
+"n": "thought",
+"file": "narrator_part3_v1.wav",
+"t0": 32.92,
+"t1": 33.16,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_part3_v1.wav",
+"t0": 33.16,
+"t1": 33.26,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_part3_v1.wav",
+"t0": 33.26,
+"t1": 33.3,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "password.",
+"n": "password",
+"file": "narrator_part3_v1.wav",
+"t0": 33.3,
+"t1": 34.2,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "Chitty",
+"n": "chitty",
+"file": "narrator_part3_v1.wav",
+"t0": 34.98,
+"t1": 35.23,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "chitty",
+"n": "chitty",
+"file": "narrator_part3_v1.wav",
+"t0": 35.23,
+"t1": 35.46,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "bang",
+"n": "bang",
+"file": "narrator_part3_v1.wav",
+"t0": 35.46,
+"t1": 35.67,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "bang.",
+"n": "bang",
+"file": "narrator_part3_v1.wav",
+"t0": 35.67,
+"t1": 35.88,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "Even",
+"n": "even",
+"file": "narrator_part3_v1.wav",
+"t0": 36.3,
+"t1": 36.6,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 36.6,
+"t1": 36.68,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "machine",
+"n": "machine",
+"file": "narrator_part3_v1.wav",
+"t0": 36.68,
+"t1": 37.38,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "needs",
+"n": "needs",
+"file": "narrator_part3_v1.wav",
+"t0": 37.38,
+"t1": 37.63,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_part3_v1.wav",
+"t0": 37.63,
+"t1": 37.68,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "password.",
+"n": "password",
+"file": "narrator_part3_v1.wav",
+"t0": 37.68,
+"t1": 38.44,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 39.15,
+"t1": 39.3,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "didn't.",
+"n": "didn't",
+"file": "narrator_part3_v1.wav",
+"t0": 39.3,
+"t1": 39.69,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "All",
+"n": "all",
+"file": "narrator_part3_v1.wav",
+"t0": 40.39,
+"t1": 40.55,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "day,",
+"n": "day",
+"file": "narrator_part3_v1.wav",
+"t0": 40.55,
+"t1": 40.74,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "you've",
+"n": "you've",
+"file": "narrator_part3_v1.wav",
+"t0": 40.74,
+"t1": 40.87,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "been",
+"n": "been",
+"file": "narrator_part3_v1.wav",
+"t0": 40.87,
+"t1": 40.98,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "walking",
+"n": "walking",
+"file": "narrator_part3_v1.wav",
+"t0": 40.98,
+"t1": 41.37,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "around",
+"n": "around",
+"file": "narrator_part3_v1.wav",
+"t0": 41.37,
+"t1": 41.75,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "inside",
+"n": "inside",
+"file": "narrator_part3_v1.wav",
+"t0": 41.75,
+"t1": 42.07,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "people's",
+"n": "people's",
+"file": "narrator_part3_v1.wav",
+"t0": 42.07,
+"t1": 42.37,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "heads.",
+"n": "heads",
+"file": "narrator_part3_v1.wav",
+"t0": 42.37,
+"t1": 42.75,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "Nobody",
+"n": "nobody",
+"file": "narrator_part3_v1.wav",
+"t0": 43.39,
+"t1": 43.67,
+"sent": 15,
+"src": "align"
+},
+{
+"w": "invited",
+"n": "invited",
+"file": "narrator_part3_v1.wav",
+"t0": 43.67,
+"t1": 44.06,
+"sent": 15,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 44.06,
+"t1": 44.21,
+"sent": 15,
+"src": "align"
+},
+{
+"w": "in.",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 44.21,
+"t1": 44.36,
+"sent": 15,
+"src": "align"
+},
+{
+"w": "That",
+"n": "that",
+"file": "narrator_part3_v1.wav",
+"t0": 45.39,
+"t1": 45.57,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "evening,",
+"n": "evening",
+"file": "narrator_part3_v1.wav",
+"t0": 45.57,
+"t1": 46.19,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "you're",
+"n": "you're",
+"file": "narrator_part3_v1.wav",
+"t0": 46.32,
+"t1": 46.51,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "more",
+"n": "more",
+"file": "narrator_part3_v1.wav",
+"t0": 46.51,
+"t1": 46.74,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "tired",
+"n": "tired",
+"file": "narrator_part3_v1.wav",
+"t0": 46.74,
+"t1": 47.12,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "than",
+"n": "than",
+"file": "narrator_part3_v1.wav",
+"t0": 47.12,
+"t1": 47.26,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "you've",
+"n": "you've",
+"file": "narrator_part3_v1.wav",
+"t0": 47.26,
+"t1": 47.44,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "ever",
+"n": "ever",
+"file": "narrator_part3_v1.wav",
+"t0": 47.57,
+"t1": 47.8,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "been.",
+"n": "been",
+"file": "narrator_part3_v1.wav",
+"t0": 47.8,
+"t1": 48.1,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "Nana",
+"n": "nana",
+"file": "narrator_part3_v1.wav",
+"t0": 48.85,
+"t1": 49.27,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "beats",
+"n": "beats",
+"file": "narrator_part3_v1.wav",
+"t0": 49.27,
+"t1": 49.57,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 49.57,
+"t1": 49.67,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_part3_v1.wav",
+"t0": 49.67,
+"t1": 49.76,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "cards.",
+"n": "cards",
+"file": "narrator_part3_v1.wav",
+"t0": 49.76,
+"t1": 50.27,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 50.95,
+"t1": 51.1,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "let",
+"n": "let",
+"file": "narrator_part3_v1.wav",
+"t0": 51.1,
+"t1": 51.24,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 51.24,
+"t1": 51.32,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "cardigan",
+"n": "cardigan",
+"file": "narrator_part3_v1.wav",
+"t0": 51.32,
+"t1": 51.81,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "win.",
+"n": "win",
+"file": "narrator_part3_v1.wav",
+"t0": 51.81,
+"t1": 52.04,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_part3_v1.wav",
+"t0": 53.23,
+"t1": 53.41,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "time",
+"n": "time",
+"file": "narrator_part3_v1.wav",
+"t0": 53.41,
+"t1": 53.61,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "she",
+"n": "she",
+"file": "narrator_part3_v1.wav",
+"t0": 53.61,
+"t1": 53.72,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "shuffles,",
+"n": "shuffles",
+"file": "narrator_part3_v1.wav",
+"t0": 53.72,
+"t1": 54.32,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "she",
+"n": "she",
+"file": "narrator_part3_v1.wav",
+"t0": 54.32,
+"t1": 54.46,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "thinks",
+"n": "thinks",
+"file": "narrator_part3_v1.wav",
+"t0": 54.46,
+"t1": 54.68,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "about",
+"n": "about",
+"file": "narrator_part3_v1.wav",
+"t0": 54.68,
+"t1": 54.87,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "Grandad.",
+"n": "grandad",
+"file": "narrator_part3_v1.wav",
+"t0": 54.87,
+"t1": 55.52,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "He's",
+"n": "he's",
+"file": "narrator_part3_v1.wav",
+"t0": 56.3,
+"t1": 56.47,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 56.47,
+"t1": 56.54,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_part3_v1.wav",
+"t0": 56.54,
+"t1": 56.67,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "who",
+"n": "who",
+"file": "narrator_part3_v1.wav",
+"t0": 56.67,
+"t1": 56.78,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "taught",
+"n": "taught",
+"file": "narrator_part3_v1.wav",
+"t0": 56.78,
+"t1": 57.04,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "her",
+"n": "her",
+"file": "narrator_part3_v1.wav",
+"t0": 57.04,
+"t1": 57.04,
+"sent": 20,
+"src": "est"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_part3_v1.wav",
+"t0": 57.04,
+"t1": 57.14,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "cheat.",
+"n": "cheat",
+"file": "narrator_part3_v1.wav",
+"t0": 57.14,
+"t1": 57.46,
+"sent": 20,
+"src": "anchor"
+},
+{
+"w": "At",
+"n": "at",
+"file": "narrator_part3_v1.wav",
+"t0": 58.86,
+"t1": 58.98,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "dinner,",
+"n": "dinner",
+"file": "narrator_part3_v1.wav",
+"t0": 58.98,
+"t1": 59.33,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "Mum",
+"n": "mum",
+"file": "narrator_part3_v1.wav",
+"t0": 59.81,
+"t1": 59.98,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "asks",
+"n": "asks",
+"file": "narrator_part3_v1.wav",
+"t0": 59.98,
+"t1": 60.26,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "how",
+"n": "how",
+"file": "narrator_part3_v1.wav",
+"t0": 60.26,
+"t1": 60.37,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_part3_v1.wav",
+"t0": 60.37,
+"t1": 60.51,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "day",
+"n": "day",
+"file": "narrator_part3_v1.wav",
+"t0": 60.51,
+"t1": 60.7,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "was.",
+"n": "was",
+"file": "narrator_part3_v1.wav",
+"t0": 60.7,
+"t1": 61.14,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "\"Fine.\"",
+"n": "fine",
+"file": "narrator_part3_v1.wav",
+"t0": 62.09,
+"t1": 62.39,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "Everybody",
+"n": "everybody",
+"file": "narrator_part3_v1.wav",
+"t0": 63.21,
+"t1": 63.55,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "says",
+"n": "says",
+"file": "narrator_part3_v1.wav",
+"t0": 63.55,
+"t1": 63.82,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "fine.",
+"n": "fine",
+"file": "narrator_part3_v1.wav",
+"t0": 63.82,
+"t1": 64.21,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "Mum's",
+"n": "mum's",
+"file": "narrator_part3_v1.wav",
+"t0": 65.21,
+"t1": 65.47,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_part3_v1.wav",
+"t0": 65.47,
+"t1": 65.59,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "do",
+"n": "do",
+"file": "narrator_part3_v1.wav",
+"t0": 65.59,
+"t1": 65.79,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "list",
+"n": "list",
+"file": "narrator_part3_v1.wav",
+"t0": 65.79,
+"t1": 66.1,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_part3_v1.wav",
+"t0": 66.1,
+"t1": 66.18,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "still",
+"n": "still",
+"file": "narrator_part3_v1.wav",
+"t0": 66.18,
+"t1": 66.45,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "going.",
+"n": "going",
+"file": "narrator_part3_v1.wav",
+"t0": 66.45,
+"t1": 66.83,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "But",
+"n": "but",
+"file": "narrator_part3_v1.wav",
+"t0": 67.48,
+"t1": 67.66,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_part3_v1.wav",
+"t0": 67.66,
+"t1": 67.81,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "thing",
+"n": "thing",
+"file": "narrator_part3_v1.wav",
+"t0": 67.81,
+"t1": 68.01,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_part3_v1.wav",
+"t0": 68.01,
+"t1": 68.22,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "moves",
+"n": "moves",
+"file": "narrator_part3_v1.wav",
+"t0": 68.22,
+"t1": 68.52,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "off",
+"n": "off",
+"file": "narrator_part3_v1.wav",
+"t0": 68.52,
+"t1": 68.62,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 68.62,
+"t1": 68.71,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "top.",
+"n": "top",
+"file": "narrator_part3_v1.wav",
+"t0": 68.71,
+"t1": 69.24,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "You.",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 70.1,
+"t1": 70.35,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_part3_v1.wav",
+"t0": 71.791,
+"t1": 71.892,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 71.892,
+"t1": 71.982,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "realise,",
+"n": "realise",
+"file": "narrator_part3_v1.wav",
+"t0": 71.982,
+"t1": 72.431,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "Mum",
+"n": "mum",
+"file": "narrator_part3_v1.wav",
+"t0": 73.072,
+"t1": 73.302,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "can't",
+"n": "can't",
+"file": "narrator_part3_v1.wav",
+"t0": 73.302,
+"t1": 73.522,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "read",
+"n": "read",
+"file": "narrator_part3_v1.wav",
+"t0": 73.522,
+"t1": 73.651,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "minds",
+"n": "minds",
+"file": "narrator_part3_v1.wav",
+"t0": 73.651,
+"t1": 73.982,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "either.",
+"n": "either",
+"file": "narrator_part3_v1.wav",
+"t0": 73.982,
+"t1": 74.322,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_part3_v1.wav",
+"t0": 75.19,
+"t1": 75.31,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "she",
+"n": "she",
+"file": "narrator_part3_v1.wav",
+"t0": 75.31,
+"t1": 75.42,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "does",
+"n": "does",
+"file": "narrator_part3_v1.wav",
+"t0": 75.42,
+"t1": 75.6,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 75.6,
+"t1": 75.67,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "next",
+"n": "next",
+"file": "narrator_part3_v1.wav",
+"t0": 75.67,
+"t1": 75.85,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "best",
+"n": "best",
+"file": "narrator_part3_v1.wav",
+"t0": 75.85,
+"t1": 76.08,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "thing.",
+"n": "thing",
+"file": "narrator_part3_v1.wav",
+"t0": 76.08,
+"t1": 76.35,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "She",
+"n": "she",
+"file": "narrator_part3_v1.wav",
+"t0": 77.34,
+"t1": 77.5,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "asks.",
+"n": "asks",
+"file": "narrator_part3_v1.wav",
+"t0": 77.5,
+"t1": 77.87,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_part3_v1.wav",
+"t0": 78.78,
+"t1": 79.32,
+"sent": 29,
+"src": "align"
+},
+{
+"w": "single",
+"n": "single",
+"file": "narrator_part3_v1.wav",
+"t0": 79.32,
+"t1": 79.83,
+"sent": 29,
+"src": "align"
+},
+{
+"w": "day.",
+"n": "day",
+"file": "narrator_part3_v1.wav",
+"t0": 79.83,
+"t1": 80.11,
+"sent": 29,
+"src": "align"
+},
+{
+"w": "At",
+"n": "at",
+"file": "narrator_part3_v1.wav",
+"t0": 81.13,
+"t1": 81.22,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "eleven",
+"n": "eleven",
+"file": "narrator_part3_v1.wav",
+"t0": 81.22,
+"t1": 81.74,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "fifty",
+"n": "fifty",
+"file": "narrator_part3_v1.wav",
+"t0": 81.74,
+"t1": 82.13,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "nine,",
+"n": "nine",
+"file": "narrator_part3_v1.wav",
+"t0": 82.13,
+"t1": 82.56,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "you're",
+"n": "you're",
+"file": "narrator_part3_v1.wav",
+"t0": 82.87,
+"t1": 82.96,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "lying",
+"n": "lying",
+"file": "narrator_part3_v1.wav",
+"t0": 82.96,
+"t1": 83.27,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_part3_v1.wav",
+"t0": 83.27,
+"t1": 83.38,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "bed.",
+"n": "bed",
+"file": "narrator_part3_v1.wav",
+"t0": 83.38,
+"t1": 84.03,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_part3_v1.wav",
+"t0": 84.03,
+"t1": 84.14,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "head",
+"n": "head",
+"file": "narrator_part3_v1.wav",
+"t0": 84.14,
+"t1": 84.35,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_part3_v1.wav",
+"t0": 84.35,
+"t1": 84.49,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "full",
+"n": "full",
+"file": "narrator_part3_v1.wav",
+"t0": 84.49,
+"t1": 84.84,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_part3_v1.wav",
+"t0": 84.84,
+"t1": 84.93,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "everyone.",
+"n": "everyone",
+"file": "narrator_part3_v1.wav",
+"t0": 84.93,
+"t1": 85.47,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 85.85,
+"t1": 85.95,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "man",
+"n": "man",
+"file": "narrator_part3_v1.wav",
+"t0": 85.95,
+"t1": 86.22,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "with",
+"n": "with",
+"file": "narrator_part3_v1.wav",
+"t0": 86.22,
+"t1": 86.37,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 86.37,
+"t1": 86.44,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "sandwich.",
+"n": "sandwich",
+"file": "narrator_part3_v1.wav",
+"t0": 86.44,
+"t1": 87.25,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 87.25,
+"t1": 87.52,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "dinner",
+"n": "dinner",
+"file": "narrator_part3_v1.wav",
+"t0": 87.52,
+"t1": 87.76,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "lady's",
+"n": "lady's",
+"file": "narrator_part3_v1.wav",
+"t0": 87.76,
+"t1": 88.2,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "beach.",
+"n": "beach",
+"file": "narrator_part3_v1.wav",
+"t0": 88.2,
+"t1": 88.94,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "Theo's",
+"n": "theo's",
+"file": "narrator_part3_v1.wav",
+"t0": 88.94,
+"t1": 89.38,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "quiet.",
+"n": "quiet",
+"file": "narrator_part3_v1.wav",
+"t0": 89.38,
+"t1": 89.98,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "Then",
+"n": "then",
+"file": "narrator_part3_v1.wav",
+"t0": 90.65,
+"t1": 90.81,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_part3_v1.wav",
+"t0": 90.81,
+"t1": 90.88,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "clock",
+"n": "clock",
+"file": "narrator_part3_v1.wav",
+"t0": 90.88,
+"t1": 91.52,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "clicks",
+"n": "clicks",
+"file": "narrator_part3_v1.wav",
+"t0": 91.52,
+"t1": 91.85,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "over",
+"n": "over",
+"file": "narrator_part3_v1.wav",
+"t0": 91.85,
+"t1": 92.07,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_part3_v1.wav",
+"t0": 92.07,
+"t1": 92.18,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "midnight.",
+"n": "midnight",
+"file": "narrator_part3_v1.wav",
+"t0": 92.18,
+"t1": 92.62,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "Silence.",
+"n": "silence",
+"file": "narrator_part3_v1.wav",
+"t0": 93.47,
+"t1": 94.05,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "Just",
+"n": "just",
+"file": "narrator_part3_v1.wav",
+"t0": 94.72,
+"t1": 94.98,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_part3_v1.wav",
+"t0": 94.98,
+"t1": 95.16,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "own",
+"n": "own",
+"file": "narrator_part3_v1.wav",
+"t0": 95.16,
+"t1": 95.27,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "thoughts",
+"n": "thoughts",
+"file": "narrator_part3_v1.wav",
+"t0": 95.27,
+"t1": 95.58,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "again.",
+"n": "again",
+"file": "narrator_part3_v1.wav",
+"t0": 95.58,
+"t1": 95.88,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_part3_v1.wav",
+"t0": 97.082,
+"t1": 97.162,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "didn't",
+"n": "didn't",
+"file": "narrator_part3_v1.wav",
+"t0": 97.162,
+"t1": 97.332,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "know",
+"n": "know",
+"file": "narrator_part3_v1.wav",
+"t0": 97.332,
+"t1": 97.462,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "you'd",
+"n": "you'd",
+"file": "narrator_part3_v1.wav",
+"t0": 97.462,
+"t1": 97.642,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "missed",
+"n": "missed",
+"file": "narrator_part3_v1.wav",
+"t0": 97.642,
+"t1": 97.902,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "them.",
+"n": "them",
+"file": "narrator_part3_v1.wav",
+"t0": 97.902,
+"t1": 98.112,
+"sent": 38,
+"src": "align"
+}
+],
+"sentences": [
+"Later, you look it up.",
+"Can anyone really read minds?",
+"Here's the strange part.",
+"Scientists are already trying.",
+"In twenty twenty three, a team in Texas turned brain scans into sentences.",
+"It only got the gist.",
+"And each person had to lie in a giant scanner for sixteen hours first.",
+"When they watched silent films in the scanner, it could even describe what was happening.",
+"In twenty twenty five, a team at Stanford tested a brain implant that could pick up words people imagined saying.",
+"It was built for people who can't speak.",
+"And to keep their private thoughts private, it only switched on when they thought of a password.",
+"Chitty chitty bang bang.",
+"Even the machine needs a password.",
+"You didn't.",
+"All day, you've been walking around inside people's heads.",
+"Nobody invited you in.",
+"That evening, you're more tired than you've ever been.",
+"Nana beats you at cards.",
+"You let the cardigan win.",
+"Every time she shuffles, she thinks about Grandad.",
+"He's the one who taught her to cheat.",
+"At dinner, Mum asks how your day was.",
+"\"Fine.\" Everybody says fine.",
+"Mum's to do list is still going.",
+"But one thing never moves off the top.",
+"You.",
+"And you realise, Mum can't read minds either.",
+"So she does the next best thing.",
+"She asks.",
+"Every single day.",
+"At eleven fifty nine, you're lying in bed.",
+"Your head is full of everyone.",
+"The man with the sandwich.",
+"The dinner lady's beach.",
+"Theo's quiet.",
+"Then the clock clicks over to midnight.",
+"Silence.",
+"Just your own thoughts again.",
+"You didn't know you'd missed them."
+]
+}

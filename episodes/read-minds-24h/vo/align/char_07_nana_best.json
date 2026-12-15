@@ -1,0 +1,68 @@
+{
+"files": [
+{
+"file": "07_nana_best.wav",
+"dur": 2.76,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Best",
+"n": "best",
+"file": "07_nana_best.wav",
+"t0": 0.51,
+"t1": 0.85,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "part",
+"n": "part",
+"file": "07_nana_best.wav",
+"t0": 0.85,
+"t1": 1.22,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "07_nana_best.wav",
+"t0": 1.22,
+"t1": 1.32,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "my",
+"n": "my",
+"file": "07_nana_best.wav",
+"t0": 1.32,
+"t1": 1.53,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "week,",
+"n": "week",
+"file": "07_nana_best.wav",
+"t0": 1.53,
+"t1": 2.21,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "this.",
+"n": "this",
+"file": "07_nana_best.wav",
+"t0": 2.21,
+"t1": 2.76,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"Best part of my week, this."
+]
+}

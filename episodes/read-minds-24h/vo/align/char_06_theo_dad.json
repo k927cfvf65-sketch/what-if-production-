@@ -1,0 +1,133 @@
+{
+"files": [
+{
+"file": "06_theo_dad.wav",
+"dur": 5.65,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Dad",
+"n": "dad",
+"file": "06_theo_dad.wav",
+"t0": 0.09,
+"t1": 0.41,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "moved",
+"n": "moved",
+"file": "06_theo_dad.wav",
+"t0": 0.41,
+"t1": 0.73,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "out",
+"n": "out",
+"file": "06_theo_dad.wav",
+"t0": 0.73,
+"t1": 0.91,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "06_theo_dad.wav",
+"t0": 0.91,
+"t1": 1.04,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Saturday.",
+"n": "saturday",
+"file": "06_theo_dad.wav",
+"t0": 1.04,
+"t1": 1.98,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Don't",
+"n": "don't",
+"file": "06_theo_dad.wav",
+"t0": 2.55,
+"t1": 2.76,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "tell",
+"n": "tell",
+"file": "06_theo_dad.wav",
+"t0": 2.76,
+"t1": 3.05,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "anyone.",
+"n": "anyone",
+"file": "06_theo_dad.wav",
+"t0": 3.05,
+"t1": 3.73,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "Not",
+"n": "not",
+"file": "06_theo_dad.wav",
+"t0": 4.35,
+"t1": 4.51,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "even",
+"n": "even",
+"file": "06_theo_dad.wav",
+"t0": 4.51,
+"t1": 4.7,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "my",
+"n": "my",
+"file": "06_theo_dad.wav",
+"t0": 4.7,
+"t1": 4.84,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "best",
+"n": "best",
+"file": "06_theo_dad.wav",
+"t0": 4.84,
+"t1": 5.12,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "mate.",
+"n": "mate",
+"file": "06_theo_dad.wav",
+"t0": 5.12,
+"t1": 5.38,
+"sent": 2,
+"src": "align"
+}
+],
+"sentences": [
+"Dad moved out on Saturday.",
+"Don't tell anyone.",
+"Not even my best mate."
+]
+}

@@ -1,0 +1,132 @@
+{
+"files": [
+{
+"file": "01_mum_bread.wav",
+"dur": 4.74,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Is",
+"n": "is",
+"file": "01_mum_bread.wav",
+"t0": 0.0,
+"t1": 0.08,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "01_mum_bread.wav",
+"t0": 0.08,
+"t1": 0.65,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "01_mum_bread.wav",
+"t0": 0.65,
+"t1": 0.75,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "last",
+"n": "last",
+"file": "01_mum_bread.wav",
+"t0": 0.75,
+"t1": 1.06,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "01_mum_bread.wav",
+"t0": 1.06,
+"t1": 1.13,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "01_mum_bread.wav",
+"t0": 1.13,
+"t1": 1.2,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "bread?",
+"n": "bread",
+"file": "01_mum_bread.wav",
+"t0": 1.2,
+"t1": 1.75,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "That's",
+"n": "that's",
+"file": "01_mum_bread.wav",
+"t0": 2.86,
+"t1": 3.35,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "01_mum_bread.wav",
+"t0": 3.35,
+"t1": 3.43,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "last",
+"n": "last",
+"file": "01_mum_bread.wav",
+"t0": 3.43,
+"t1": 3.69,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "01_mum_bread.wav",
+"t0": 3.69,
+"t1": 3.75,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "01_mum_bread.wav",
+"t0": 3.75,
+"t1": 3.82,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "bread.",
+"n": "bread",
+"file": "01_mum_bread.wav",
+"t0": 3.82,
+"t1": 4.3,
+"sent": 1,
+"src": "align"
+}
+],
+"sentences": [
+"Is that the last of the bread?",
+"That's the last of the bread."
+]
+}

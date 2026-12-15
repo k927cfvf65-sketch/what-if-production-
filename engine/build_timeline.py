@@ -32,8 +32,9 @@ TOK = re.compile(r'\[(\w+)\]|<(\w+)>|\|([\d.]+)\||\{([^|}]*)\|([^}]*)\}(\S*)|(\S
 
 
 def parse(path):
-    """-> list of events: ('shot', id) ('cue', name) ('pause', s) ('say', who) ('word', shown, spoken_norm_list, who)"""
-    ev, who, open_q = [], None, False
+    """-> list of events: ('shot', id) ('cue', name) ('pause', s) ('say', who, kind) ('word', shown, spoken_norm_list, who, kind)
+    kind is 'say' (a line said out loud, <say_x>) or 'think' (a thought, <think_x>); None for narration"""
+    ev, who, open_q, kind = [], None, False, None
     for line in open(path):
         if line.lstrip().startswith('#') or not line.strip():
             continue
@@ -42,25 +43,25 @@ def parse(path):
             if shot:
                 ev.append(('shot', shot))
                 if who and not open_q:
-                    who = None
-            elif cue and cue.startswith('say_'):
-                who = cue[4:]
+                    who, kind = None, None
+            elif cue and (cue.startswith('say_') or cue.startswith('think_')):
+                kind, who = cue.split('_', 1)
                 open_q = False
-                ev.append(('say', who))
+                ev.append(('say', who, kind))
             elif cue:
                 ev.append(('cue', cue))
             elif pause:
                 ev.append(('pause', float(pause)))
             elif shown is not None:
                 sp = norm(spoken)
-                ev.append(('word', shown + (tail or ''), sp, who))
+                ev.append(('word', shown + (tail or ''), sp, who, kind))
             else:
                 if who and word.startswith('"'):
                     open_q = True
-                ev.append(('word', word, norm(word), who))
+                ev.append(('word', word, norm(word), who, kind))
                 if who and re.search(r'"\W*$', word) and not (word.startswith('"') and len(word) <= 1):
                     if word.count('"') >= (2 if word.startswith('"') else 1):
-                        who, open_q = None, False
+                        who, open_q, kind = None, False, None
     return ev
 
 
@@ -91,7 +92,7 @@ def main(ep):
     covered = True
     for e in ev:
         if e[0] == 'word':
-            _, shown, sp, who = e
+            _, shown, sp, who, kind = e
             if who in (None, 'you'):
                 n = len(sp)
                 got = [w['n'] for w in NW[ni:ni + n]]
@@ -100,7 +101,7 @@ def main(ep):
                         covered = False
                         break
                     sys.exit(f'script/take mismatch at narrator word {ni}: script {sp} vs take {got} (shot {cur_shot})')
-                items.append({'k': 'n', 'shown': shown, 'src': NW[ni:ni + n], 'who': who, 'shot': cur_shot})
+                items.append({'k': 'n', 'shown': shown, 'src': NW[ni:ni + n], 'who': who, 'kind': kind, 'shot': cur_shot})
                 ni += n
             else:
                 if cur_char is None or char_wi >= len(lines[li]['words']):
@@ -113,7 +114,7 @@ def main(ep):
                 cw = cur_char['words'][char_wi:char_wi + n]
                 if [w['n'] for w in cw] != sp:
                     sys.exit(f'character words mismatch in line {li}: {sp} vs {[w["n"] for w in cw]}')
-                items.append({'k': 'c', 'shown': shown, 'src': cw, 'who': who, 'line': li, 'shot': cur_shot})
+                items.append({'k': 'c', 'shown': shown, 'src': cw, 'who': who, 'kind': kind, 'line': li, 'shot': cur_shot})
                 char_wi += n
         elif e[0] == 'shot':
             cur_shot = e[1]
@@ -123,7 +124,7 @@ def main(ep):
         elif e[0] == 'pause':
             items.append({'k': 'pause', 'dur': e[1], 'shot': cur_shot})
         elif e[0] == 'say':
-            items.append({'k': 'cue', 'id': 'say_' + e[1], 'shot': cur_shot})
+            items.append({'k': 'cue', 'id': e[2] + '_' + e[1], 'shot': cur_shot})
             if e[1] != 'you':
                 cur_char = None
     if ni < len(NW):
@@ -195,7 +196,7 @@ def main(ep):
                 l = lines[it['line']]
                 c0 = max(0.0, l['words'][0]['t0'] - CLIP_PRE)
                 c1 = min(l['dur_file'], l['words'][-1]['t1'] + CLIP_POST)
-                edl['chars'].append({'file': l['file'], 'speaker': l['speaker'], 'src0': round(c0, 3), 'src1': round(c1, 3), 'at': round(E_t, 3)})
+                edl['chars'].append({'file': l['file'], 'speaker': l['speaker'], 'kind': l.get('kind', 'say'), 'src0': round(c0, 3), 'src1': round(c1, 3), 'at': round(E_t, 3)})
                 it['at'], it['c0'] = E_t, c0
                 E_t += (c1 - c0) + AFTER_CLIP
         elif it['k'] == 'c':
@@ -230,14 +231,16 @@ def main(ep):
         elif it['k'] in ('n', 'c'):
             parts = it['shown'].split()
             if len(parts) == 1:
-                words.append({'w': it['shown'], 's': round(it['E0'], 3), 'e': round(it['E1'], 3), 'shot': it['shot'], 'sp': it['who']})
+                words.append({'w': it['shown'], 's': round(it['E0'], 3), 'e': round(it['E1'], 3), 'shot': it['shot'], 'sp': it['who'],
+                              **({'th': 1} if it.get('kind') == 'think' else {})})
             else:
                 span = it['E1'] - it['E0']
                 tot = sum(len(p) for p in parts)
                 acc = it['E0']
                 for p in parts:
                     d = span * len(p) / tot
-                    words.append({'w': p, 's': round(acc, 3), 'e': round(acc + d * 0.92, 3), 'shot': it['shot'], 'sp': it['who']})
+                    words.append({'w': p, 's': round(acc, 3), 'e': round(acc + d * 0.92, 3), 'shot': it['shot'], 'sp': it['who'],
+                                  **({'th': 1} if it.get('kind') == 'think' else {})})
                     acc += d
 
     # ---- captions: one per sentence when it fits (<= 42 characters, <= 8 words); longer sentences are split into
@@ -248,7 +251,8 @@ def main(ep):
     def emit(ws):
         caps.append({'s': round(ws[0]['s'] - 0.05, 3), 'e': round(ws[-1]['e'] + 0.3, 3),
                      'words': [{'w': x['w'], 's': x['s'], 'e': x['e']} for x in ws],
-                     **({'speaker': ws[0]['sp']} if ws[0]['sp'] is not None else {})})
+                     **({'speaker': ws[0]['sp']} if ws[0]['sp'] is not None else {}),
+                     **({'think': 1} if ws[0].get('th') else {})})
     def L(ws):
         return len(' '.join(x['w'] for x in ws))
     def split_balanced(ws):
@@ -280,7 +284,7 @@ def main(ep):
         return [ws[i:j] for i, j in best[n][1]] if n in best else [ws]
     groups, cur = [], []
     for w in words:
-        if cur and (w['sp'] != cur[-1]['sp'] or w['s'] - cur[-1]['e'] > 0.7 or re.search(r'[.!?]["”]?$', cur[-1]['w'])):
+        if cur and (w['sp'] != cur[-1]['sp'] or w.get('th') != cur[-1].get('th') or w['s'] - cur[-1]['e'] > 0.7 or re.search(r'[.!?]["”]?$', cur[-1]['w'])):
             groups.append(cur); cur = []
         cur.append(w)
     if cur:
@@ -297,7 +301,7 @@ def main(ep):
     os.makedirs(os.path.join(E, 'audio'), exist_ok=True)
     edl['duration'] = duration
     edl['lead_in'] = LEAD_IN
-    edl['words'] = [{'w': w['w'], 's': w['s'], 'e': w['e'], 'sp': w['sp']} for w in words]
+    edl['words'] = [{'w': w['w'], 's': w['s'], 'e': w['e'], 'sp': w['sp'], **({'th': 1} if w.get('th') else {})} for w in words]
     json.dump(edl, open(os.path.join(E, 'audio', 'edl.json'), 'w'), indent=1)
     voiced = sum(p['src1'] - p['src0'] for p in edl['narr'])
     print(f'{ep}: {len(shots)} shots, {len(words)} caption words, {len(caps)} captions, {len(cues)} cues; '

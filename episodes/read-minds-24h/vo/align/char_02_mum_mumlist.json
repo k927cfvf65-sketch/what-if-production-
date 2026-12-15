@@ -1,0 +1,206 @@
+{
+"files": [
+{
+"file": "02_mum_mumlist.wav",
+"dur": 5.99,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Is",
+"n": "is",
+"file": "02_mum_mumlist.wav",
+"t0": 0.13,
+"t1": 0.25,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "02_mum_mumlist.wav",
+"t0": 0.25,
+"t1": 0.37,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "bin",
+"n": "bin",
+"file": "02_mum_mumlist.wav",
+"t0": 0.37,
+"t1": 0.74,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "day?",
+"n": "day",
+"file": "02_mum_mumlist.wav",
+"t0": 0.74,
+"t1": 1.09,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Did",
+"n": "did",
+"file": "02_mum_mumlist.wav",
+"t0": 1.45,
+"t1": 1.63,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "I",
+"n": "i",
+"file": "02_mum_mumlist.wav",
+"t0": 1.63,
+"t1": 1.68,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "lock",
+"n": "lock",
+"file": "02_mum_mumlist.wav",
+"t0": 1.68,
+"t1": 1.83,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "02_mum_mumlist.wav",
+"t0": 1.83,
+"t1": 1.91,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "car?",
+"n": "car",
+"file": "02_mum_mumlist.wav",
+"t0": 1.91,
+"t1": 2.51,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "Why",
+"n": "why",
+"file": "02_mum_mumlist.wav",
+"t0": 2.33,
+"t1": 2.5,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "did",
+"n": "did",
+"file": "02_mum_mumlist.wav",
+"t0": 3.17,
+"t1": 3.36,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "I",
+"n": "i",
+"file": "02_mum_mumlist.wav",
+"t0": 3.36,
+"t1": 3.42,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "wave",
+"n": "wave",
+"file": "02_mum_mumlist.wav",
+"t0": 3.42,
+"t1": 3.61,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "02_mum_mumlist.wav",
+"t0": 3.61,
+"t1": 3.68,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "02_mum_mumlist.wav",
+"t0": 3.68,
+"t1": 3.82,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "man?",
+"n": "man",
+"file": "02_mum_mumlist.wav",
+"t0": 3.82,
+"t1": 4.52,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "He",
+"n": "he",
+"file": "02_mum_mumlist.wav",
+"t0": 4.53,
+"t1": 4.62,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "wasn't",
+"n": "wasn't",
+"file": "02_mum_mumlist.wav",
+"t0": 4.62,
+"t1": 4.92,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "waving",
+"n": "waving",
+"file": "02_mum_mumlist.wav",
+"t0": 4.92,
+"t1": 5.18,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "02_mum_mumlist.wav",
+"t0": 5.18,
+"t1": 5.3,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "me.",
+"n": "me",
+"file": "02_mum_mumlist.wav",
+"t0": 5.3,
+"t1": 5.73,
+"sent": 3,
+"src": "align"
+}
+],
+"sentences": [
+"Is it bin day?",
+"Did I lock the car?",
+"Why did I wave at that man?",
+"He wasn't waving at me."
+]
+}

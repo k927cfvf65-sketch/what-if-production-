@@ -1,0 +1,77 @@
+{
+"files": [
+{
+"file": "04_teacher_four.wav",
+"dur": 2.63,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Please,",
+"n": "please",
+"file": "04_teacher_four.wav",
+"t0": 0.0,
+"t1": 0.77,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "nobody",
+"n": "nobody",
+"file": "04_teacher_four.wav",
+"t0": 0.77,
+"t1": 1.23,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "ask",
+"n": "ask",
+"file": "04_teacher_four.wav",
+"t0": 1.23,
+"t1": 1.55,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "me",
+"n": "me",
+"file": "04_teacher_four.wav",
+"t0": 1.55,
+"t1": 1.68,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "about",
+"n": "about",
+"file": "04_teacher_four.wav",
+"t0": 1.68,
+"t1": 1.89,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "question",
+"n": "question",
+"file": "04_teacher_four.wav",
+"t0": 1.89,
+"t1": 2.21,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "four.",
+"n": "four",
+"file": "04_teacher_four.wav",
+"t0": 2.21,
+"t1": 2.63,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"Please, nobody ask me about question four."
+]
+}

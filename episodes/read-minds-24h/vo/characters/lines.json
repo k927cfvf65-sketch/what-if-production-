@@ -1,68 +1,113 @@
 {
- "source": "to come: the owner's Gemini character generations (voiceover_CHARACTERS_GEMINI.txt), cut into one clip per line",
+ "source": "the owner's Gemini character recordings raw_<speaker>_v1.wav (Mum=Aoede, Nana=Gacrux, Theo=Leda, teacher=Algenib)",
  "lines": [
   {
    "file": "01_mum_bread.wav",
    "speaker": "mum",
    "kind": "think",
    "shot": "o_bread",
-   "text": "Is that the last of the bread? That's the last of the bread."
+   "text": "Is that the last of the bread? That's the last of the bread.",
+   "dur": 4.74,
+   "src": [
+    0.03,
+    4.49
+   ]
   },
   {
    "file": "02_mum_mumlist.wav",
    "speaker": "mum",
    "kind": "think",
    "shot": "h_mumlist",
-   "text": "Is it bin day? Did I lock the car? Why did I wave at that man? He wasn't waving at me."
+   "text": "Is it bin day? Did I lock the car? Why did I wave at that man? He wasn't waving at me.",
+   "dur": 5.99,
+   "src": [
+    6.57,
+    12.19
+   ]
   },
   {
    "file": "03_nana_ace.wav",
    "speaker": "nana",
    "kind": "think",
    "shot": "h_ace",
-   "text": "I'll hide the ace in my cardigan again. They never notice."
+   "text": "I'll hide the ace in my cardigan again. They never notice.",
+   "dur": 5.71,
+   "src": [
+    0.0,
+    5.46
+   ]
   },
   {
    "file": "04_teacher_four.wav",
    "speaker": "teacher",
    "kind": "think",
    "shot": "c_four",
-   "text": "Please, nobody ask me about question four."
+   "text": "Please, nobody ask me about question four.",
+   "dur": 2.63,
+   "src": [
+    0.0,
+    2.61
+   ]
   },
   {
    "file": "05_theo_keep.wav",
    "speaker": "theo",
    "kind": "think",
    "shot": "l_keep",
-   "text": "Just keep them laughing. Then nobody asks."
+   "text": "Just keep them laughing. Then nobody asks.",
+   "dur": 3.5,
+   "src": [
+    0.0,
+    3.25
+   ]
   },
   {
    "file": "06_theo_dad.wav",
    "speaker": "theo",
    "kind": "think",
    "shot": "l_dad",
-   "text": "Dad moved out on Saturday. Don't tell anyone. Not even my best mate."
+   "text": "Dad moved out on Saturday. Don't tell anyone. Not even my best mate.",
+   "dur": 5.65,
+   "src": [
+    5.32,
+    10.6
+   ]
   },
   {
    "file": "07_nana_best.wav",
    "speaker": "nana",
    "kind": "think",
    "shot": "v_best",
-   "text": "Best part of my week, this."
+   "text": "Best part of my week, this.",
+   "dur": 2.76,
+   "src": [
+    7.49,
+    10.09
+   ]
   },
   {
    "file": "08_mum_quiet.wav",
    "speaker": "mum",
    "kind": "think",
    "shot": "v_quiet",
-   "text": "Quiet tonight. I hope everything's all right at school."
+   "text": "Quiet tonight. I hope everything's all right at school.",
+   "dur": 3.68,
+   "src": [
+    14.21,
+    17.7
+   ]
   },
   {
    "file": "09_theo_dad.wav",
    "speaker": "theo",
    "kind": "say",
    "shot": "f_dad",
-   "text": "My dad moved out. On Saturday."
+   "text": "My dad moved out. On Saturday.",
+   "dur": 2.73,
+   "src": [
+    12.6,
+    15.18
+   ]
   }
  ]
 }
