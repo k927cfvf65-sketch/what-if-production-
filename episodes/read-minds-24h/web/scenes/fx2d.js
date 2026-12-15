@@ -277,3 +277,32 @@ export function arrow(ctx, ax, ay, bx, by, p, col = '#fffdf7', w = 10) {
   ctx.beginPath(); ctx.moveTo(ex - Math.cos(an - 0.5) * 34, ey - Math.sin(an - 0.5) * 34); ctx.lineTo(ex, ey); ctx.lineTo(ex - Math.cos(an + 0.5) * 34, ey - Math.sin(an + 0.5) * 34); ctx.stroke();
   ctx.restore();
 }
+Object.assign(ICON, {
+  haircut: (c, s) => { c.fillStyle = '#1a1a1e'; c.beginPath(); c.arc(0, s * 0.05, s * 0.28, 0, TAU); c.fill(); c.fillStyle = '#5a3a22'; c.beginPath(); c.moveTo(-s * 0.3, s * 0.02); c.arc(0, s * 0.05, s * 0.3, Math.PI, 0); const z = [[0.3, 0.02], [0.2, -0.06], [0.12, 0.04], [0.02, -0.08], [-0.06, 0.03], [-0.16, -0.05], [-0.24, 0.05]]; z.forEach(([x, y]) => c.lineTo(x * s, y * s)); c.closePath(); c.fill(); c.fillStyle = '#fff'; for (const x of [-0.1, 0.1]) { c.beginPath(); c.arc(x * s, s * 0.14, s * 0.05, 0, TAU); c.fill(); } },
+  scissors: (c, s) => { c.strokeStyle = PAL.ink; c.lineWidth = 6; for (const k of [-1, 1]) { c.beginPath(); c.arc(-s * 0.2, k * s * 0.14, s * 0.09, 0, TAU); c.stroke(); c.beginPath(); c.moveTo(-s * 0.12, k * s * 0.1); c.lineTo(s * 0.32, -k * s * 0.08); c.stroke(); } },
+  me: (c, s) => { c.fillStyle = PAL.ink; c.font = `900 ${s * 0.42}px Montserrat`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('ME', 0, s * 0.02); },
+});
+// a theatre spotlight cone from above onto (x, y): w = width at the bottom, a = strength
+export function spot(ctx, x, y, w, a = 1, col = '255,244,214') {
+  if (a <= 0) return;
+  ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  const g = ctx.createLinearGradient(0, -40, 0, y + w * 0.2); g.addColorStop(0, `rgba(${col},${0.05 * a})`); g.addColorStop(1, `rgba(${col},${0.3 * a})`);
+  ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x - w * 0.12, -40); ctx.lineTo(x + w * 0.12, -40); ctx.lineTo(x + w * 0.5, y + w * 0.12); ctx.ellipse(x, y + w * 0.12, w * 0.5, w * 0.14, 0, 0, Math.PI); ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+// two hand-drawn test papers side by side: ticks on 1-3, a red cross on 4. p: 0..1 slide-in
+export function testPapers(ctx, x, y, p, names = ['YOU', 'HER']) {
+  if (p <= 0) return;
+  names.forEach((nm, i) => {
+    const e = E.outBack(clamp(p * 1.4 - i * 0.2)); if (e <= 0) return;
+    ctx.save(); ctx.translate(x + (i ? 190 : -190), y + (1 - e) * 500); ctx.rotate(i ? 0.06 : -0.05);
+    ctx.shadowColor = 'rgba(30,15,5,0.45)'; ctx.shadowBlur = 20; ctx.shadowOffsetY = 10; ctx.fillStyle = '#fbf8f1'; ctx.fillRect(-160, -210, 320, 420); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = PAL.ink; ctx.font = '800 30px Montserrat'; ctx.textAlign = 'left'; ctx.fillText('MATHS TEST', -130, -160); ctx.font = '700 26px Caveat'; ctx.fillText(nm, 70, -160);
+    for (let k = 0; k < 4; k++) {
+      const yy = -90 + k * 75; ctx.fillStyle = PAL.ink; ctx.font = '700 28px Inter'; ctx.fillText((k + 1) + '.', -130, yy); ctx.fillStyle = 'rgba(80,120,190,0.5)'; ctx.fillRect(-90, yy + 6, 200, 2);
+      ctx.strokeStyle = '#C9473A'; ctx.lineWidth = 7; ctx.lineCap = 'round'; const q = clamp(p * 3 - 1.2 - k * 0.25);
+      if (q > 0) { ctx.beginPath(); if (k < 3) { ctx.moveTo(110, yy - 8); ctx.lineTo(120 + 8 * q, yy + 4 * q); ctx.lineTo(120 + 30 * q, yy - 26 * q); } else { ctx.moveTo(95, yy - 30); ctx.lineTo(95 + 45 * q, yy - 30 + 45 * q); ctx.moveTo(140, yy - 30); ctx.lineTo(140 - 45 * q, yy - 30 + 45 * q); } ctx.stroke(); }
+    }
+    ctx.restore();
+  });
+}

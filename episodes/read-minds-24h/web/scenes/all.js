@@ -57,4 +57,6 @@ function battery2(ctx, x, y, level, p, T) {
 }
 const mods = ['s1_open', 's2_walk', 's3_school', 's4_canteen', 's5_lab', 's6_evening', 's7_end'];
 for (const m of mods) { try { await import('./' + m + '.js'); } catch (e) { if (!/Failed to fetch|Importing a module script failed|404/.test(String(e))) throw e; console.warn('missing scene module', m); } }
+// every shot records the frame time first (sets use it, e.g. the toothpaste blob is gone by the evening)
+for (const d of Object.values(SHOTS)) { const f = d.draw; d.draw = (ctx, S) => { window.__T = S.T; f(ctx, S); }; }
 window.__scenesResolve();
