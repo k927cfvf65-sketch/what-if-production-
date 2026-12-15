@@ -7,13 +7,13 @@ const { mat, box, cyl, sph } = W3;
 
 // ---------------------------------------------------------------- crowd staging
 const YOUC = CANTEEN_SEAT(-0.35), THEOC = CANTEEN_SEAT(0.3), THEO_END = [1.55, 0, 0.2];
-const SEATS = [
+export const SEATS = [
   ['k1', [-0.95, 0.06, -0.42], 0], ['k2', [0.25, 0.06, -0.42], 0], ['k3', [0.85, 0.06, -0.42], 0],
   ['k4', [-0.8, 0.06, 0.82], Math.PI], ['k5', [-0.2, 0.06, 0.82], Math.PI], ['k6', [0.4, 0.06, 0.82], Math.PI], ['k7', [0.95, 0.06, 0.82], Math.PI],
   ['k8', [-1.2, 0.06, -2.52], 0], ['k9', [-0.6, 0.06, -2.52], 0], ['k10', [0.0, 0.06, -2.52], 0], ['k11', [0.6, 0.06, -2.52], 0],
   ['k12', [-0.9, 0.06, -1.28], Math.PI], ['k13', [-0.1, 0.06, -1.28], Math.PI], ['k14', [2.0, 0.06, -1.78], -0.08], ['k15', [2.6, 0.06, -1.82], -0.08], ['k16', [3.2, 0.06, -1.86], -0.08]];
 // everyone seated and chatting; o.face / o.lookAt (world point all heads turn to) / o.laugh
-function crowd(S, o = {}) {
+export function crowd(S, o = {}) {
   SEATS.forEach(([k, p, ry], i) => {
     const P = CA[k]; if (o.skip && o.skip.includes(k)) return; if (o.close && ['k2', 'k4', 'k5', 'k6', 'k7'].includes(k)) return; P.root.visible = true;
     const yaw = o.lookAt ? yawTo(p, ry, o.lookAt, 1.4) : Math.sin(S.T * 0.7 + i) * 0.3;
@@ -22,9 +22,9 @@ function crowd(S, o = {}) {
       talk: !o.laugh && !o.still && i % 2 === 0, headYaw: yaw, headPitch: o.laugh ? -0.15 * lg : 0, bob: lg * 0.025, sq: 1 + lg * 0.03 });
   });
 }
-const youSit = (S, o = {}) => { CA.you.root.visible = true; CA.you.set({ pos: YOUC, ry: 0, seated: true, T: S.T, pose: 'table', face: 'neutral', ...o }); };
+export const youSit = (S, o = {}) => { CA.you.root.visible = true; CA.you.set({ pos: YOUC, ry: 0, seated: true, T: S.T, pose: 'table', face: 'neutral', ...o }); };
 const theoSit = (S, o = {}) => { CA.theo.root.visible = true; CA.theo.set({ pos: THEOC, ry: -0.15, seated: true, T: S.T, pose: 'table', face: 'happy', ...o }); };
-const theoEnd = (S, o = {}) => { CA.theo.root.visible = true; CA.theo.set({ pos: THEO_END, ry: -Math.PI / 2 + 0.55, T: S.T, pose: 'down', face: 'laugh', ...o }); };
+export const theoEnd = (S, o = {}) => { CA.theo.root.visible = true; CA.theo.set({ pos: THEO_END, ry: -Math.PI / 2 + 0.55, T: S.T, pose: 'down', face: 'laugh', ...o }); };
 const theoHead = () => headAt(CA.theo);
 // grey thought cloud (Theo's)
 const grey = { fill: '#d5d9de', ink: '#5a6470' };
@@ -132,7 +132,7 @@ shot('l_theo', CA, (S, t) => {
 
 shot('l_laugh', CA, (S, t) => {
   const im = S.c('imp', 2.79);
-  crowd(S, { laugh: t > 0.6, lookAt: [1.55, 1.1, 0.2] }); youSit(S, { face: 'happy', headYaw: 0.6, look: { x: 0.7, y: 0 } });
+  crowd(S, { laugh: t > 0.6, close: true, lookAt: [1.55, 1.1, 0.2] }); youSit(S, { face: 'happy', headYaw: 0.6, look: { x: 0.7, y: 0 } });
   theoEnd(S, { face: t < im ? 'laugh' : 'determined', talk: true, pose: t < im ? (Math.floor(t * 2.4) % 2 ? 'wave' : 'shrug') : 'hips', lids: t > im ? 0.45 : undefined, lean: t > im ? -0.08 : 0, headPitch: t > im ? -0.15 : 0, headYaw: 0.3 });
   return C(S, { p: [0.25, 2.15, 2.75], p2: [0.35, 2.05, 2.55], l: [1.0, 1.0, 0.0], f: 38 });
 }, { trans: WHIP(-1), over: (ctx, S, t) => tag(ctx, 1440, 260, 'Famous impression', 'fact', tagIn(t, S.c('imp', 2.79) + 0.2), { rot: 0.05 }) });
@@ -168,7 +168,7 @@ shot('l_dad', CA, (S, t) => {
 
 shot('l_week', CA, (S, t) => {
   const ws = S.c('worst', 2.57);
-  crowd(S, { laugh: t < ws, still: t > ws, lookAt: [1.55, 1.1, 0.2] }); youSit(S, { face: t < ws ? 'happy' : 'sad', headYaw: 0.6 });
+  crowd(S, { laugh: t < ws, still: t > ws, close: true, lookAt: [1.55, 1.1, 0.2] }); youSit(S, { face: t < ws ? 'happy' : 'sad', headYaw: 0.6 });
   theoEnd(S, { face: t < ws ? 'laugh' : 'happy', talk: t < ws, pose: t < ws ? (Math.floor(t * 2.4) % 2 ? 'wave' : 'shrug') : 'down', headYaw: 0.3 });
   return C(S, { p: [0.1, 2.2, 2.9], p2: [0.3, 1.9, 2.4], l: [1.1, 1.05, 0.1], f: 38, f2: 34 });
 }, { trans: WHIP(-1), vig: 0.5, over: (ctx, S, t) => {

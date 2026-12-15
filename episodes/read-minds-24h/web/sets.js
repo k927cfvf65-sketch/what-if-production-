@@ -10,7 +10,7 @@ const { mat, glossBlack, tex, T2, box, cyl, sph, plane, at, shadowy, roomShell, 
 const basic = (col, k = 1) => new THREE.MeshBasicMaterial({ color: new THREE.Color(col).multiplyScalar(k), toneMapped: k <= 1 });
 const C3 = (c) => new THREE.Color(c);
 function swapSky(scene, from, to) { scene.traverse(m => { if (m.isMesh && m.material && m.material.map && (m.material.map === from || m.material.map === to)) m.material.map = to; }); }
-function chair(col = '#a3714c', legCol = '#7c5034') {
+export function chair(col = '#a3714c', legCol = '#7c5034') {
   const c = new THREE.Group();
   c.add(at(box(0.44, 0.05, 0.42, mat(col, 0.6), 0.015), 0, 0.46, 0));
   for (const [dx, dz] of [[-0.18, -0.17], [0.18, -0.17], [-0.18, 0.17], [0.18, 0.17]]) c.add(at(cyl(0.02, 0.018, 0.46, mat(legCol, 0.6), 10), dx, 0.23, dz));
@@ -41,7 +41,7 @@ export function bedroomSet() {
   o.modernPhone = box(0.075, 0.008, 0.15, glossBlack, 0.006); o.modernPhone.position.set(0.17, 0.555, -1.76); o.modernPhone.rotation.y = 0.3; scene.add(o.modernPhone);
   o.phoneGlow = new THREE.Mesh(new THREE.PlaneGeometry(0.064, 0.135), basic('#9fc4ff', 2.0)); o.phoneGlow.rotation.x = -Math.PI / 2; o.phoneGlow.position.set(0.17, 0.5605, -1.76); o.phoneGlow.rotation.z = -0.3; scene.add(o.phoneGlow);
   o.clock26 = digitalClock('23:59'); o.clock26.position.set(0.15, 0.55, -1.87); o.clock26.rotation.y = -0.3; scene.add(o.clock26);
-  o.clocks = {}; for (const s of ['6:59', '7:00', '23:59', '0:00']) { const c = digitalClock(s); c.position.copy(o.clock.position); c.rotation.copy(o.clock.rotation); o.clock.parent.add(c); c.visible = false; o.clocks[s] = c; }
+  o.clocks = {}; for (const s of ['6:59', '7:00', '5:30', '23:59', '0:00']) { const c = digitalClock(s); c.position.copy(o.clock.position); c.rotation.copy(o.clock.rotation); o.clock.parent.add(c); c.visible = false; o.clocks[s] = c; }
   o.laptop = PR.laptop(); scene.add(o.laptop);
   o.people = { you: o.you, adult: o.adult, mum: o.mum };
   const rig = o.rig;
