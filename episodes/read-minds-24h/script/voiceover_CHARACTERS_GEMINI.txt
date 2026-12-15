@@ -1,0 +1,54 @@
+CHARACTER LINES FOR GEMINI — What If You Could Read Minds for 24 Hours?
+One generation per character, Single speaker, in AI Studio. Paste the style prompt into the style box and the lines into the text box.
+Mum, Nana and Theo use the same voices as last episode, so they sound like the same people.
+The kid's own words ("Pancakes", "Fine", "Are you okay?") are read by the narrator and are already in the NARRATOR PART files.
+Most of these lines are THOUGHTS. Record them plainly, with no echo or effects; I add the "inside your head" sound in the mix.
+One file per character is fine. I cut the lines apart myself.
+
+=== MUM ===  voice: Aoede (backup: Kore)
+Style prompt:
+Speak as Mum, a cheerful, busy British mum in her forties. These are her private thoughts, not things she says out loud: close to the microphone, a little quieter and quicker than normal speech, like muttering to herself. The first two lines are scatty and funny. The last line is soft and caring, a quiet worry about her child. Leave a two-second pause between lines.
+Lines:
+Is that the last of the bread? That's the last of the bread.
+Is it bin day? Did I lock the car? Why did I wave at that man? He wasn't waving at me.
+Quiet tonight. I hope everything's all right at school.
+
+=== NANA ===  voice: Gacrux (backup: Sulafat)
+Style prompt:
+Speak as Nana June, a warm, funny British grandmother in her seventies. These are her private thoughts: soft, a little croaky, close to the microphone. The first line is sly and mischievous, very pleased with herself. The second line is content and full of love, almost a contented sigh. Leave a two-second pause between lines.
+Lines:
+I'll hide the ace in my cardigan again. They never notice.
+Best part of my week, this.
+
+=== THEO ===  voice: Leda (backup: Fenrir)
+Style prompt:
+Speak as Theo, a twelve-year-old British boy. On the outside he's the class clown, but these lines are different. The first two are his private thoughts while everyone is laughing at his jokes: quiet, flat and tired, close to the microphone, holding something in. The last line is said out loud to his best friend, after a long breath: small, honest and a little shaky, not crying. Leave a two-second pause between lines.
+Lines:
+Just keep them laughing. Then nobody asks.
+Dad moved out on Saturday. Don't tell anyone. Not even my best mate.
+My dad moved out. On Saturday.
+
+=== THE MATHS TEACHER ===  voice: Algenib (backup: Iapetus)
+Style prompt:
+Speak as a British secondary-school maths teacher in his fifties. This is his private thought while he hands out a test and smiles at the class: a quick, worried, slightly desperate mutter, close to the microphone. Funny because he is panicking behind the smile.
+Line:
+Please, nobody ask me about question four.
+
+=== OPTIONAL: CANTEEN CROWD (two generations) ===
+Only if you have time. I layer these very quietly under the narrator to build the "three hundred heads" noise. If you skip them, I build it from the other clips.
+Generation 1, voice: Puck. Generation 2, voice: Zephyr.
+Style prompt (same for both):
+Read these as the scattered private thoughts of different British school kids at lunchtime: quick, mumbled, close to the microphone, each line a slightly different mood. Leave one second between lines.
+Lines (same for both):
+Did I bring my PE kit?
+Chips or pasta? Chips.
+Don't trip. Don't trip.
+Three more lessons.
+I should have revised.
+Is it Friday yet? It's Monday.
+What rhymes with orange?
+I hope nobody sits here.
+My shoe's untied.
+I wonder what's for tea.
+She looked at me. Did she look at me?
+Why is it so loud in here?

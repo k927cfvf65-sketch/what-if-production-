@@ -1,0 +1,21 @@
+HOW TO RECORD — What If You Could Read Minds for 24 Hours?
+Same setup as last time: Gemini speech in AI Studio, Single speaker.
+
+1. NARRATOR (voice: Charon, the same as last episode)
+   Easiest: three generations, one per part. Each is about three minutes.
+     gemini_prompts/NARRATOR_PART_1_full_prompt.txt
+     gemini_prompts/NARRATOR_PART_2_full_prompt.txt
+     gemini_prompts/NARRATOR_PART_3_full_prompt.txt
+   Paste the whole file into the text box. The notes at the top tell Gemini how to read it; only the TRANSCRIPT is spoken.
+   If you'd rather do it in one go: gemini_prompts/NARRATOR_ALL_PARTS_one_prompt.txt (about eight and a half minutes).
+   Last time the one-go version stopped before the end, so the three parts are safer.
+
+2. CHARACTERS (Mum, Nana, Theo, the maths teacher)
+   voiceover_CHARACTERS_GEMINI.txt: one generation per character. Nine short lines in total.
+   The canteen crowd at the bottom is optional.
+
+3. Send me the files (WAV is best, MP3 is fine). Tell me which is which, or just send them in order.
+   I'll check every word against the script before I time anything.
+
+The words must stay exactly as written, because I line the pictures up with them. If Gemini skips or changes a sentence,
+regenerate that part. If one part keeps failing, tell me which sentence it stops on and I'll split it smaller, like last time.

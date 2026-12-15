@@ -1,0 +1,141 @@
+# Marked narration script — words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence (dead-air beats 0.4–0.8 s, end card only longer)
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# <say_x> starts a line said out loud by character x; <think_x> starts a THOUGHT by character x (drawn as a thought bubble,
+#   mixed as an inner voice). Both end at the next shot or cue.
+# VOICES (same plan as back-20-years): the owner's narrator take reads everything EXCEPT the quoted <say_x>/<think_x> lines of
+#   mum, nana, theo and teacher (paste files voiceover_NARRATOR_PART_N). Those 9 lines are separate clips in vo/characters/,
+#   in script order, placed right after the narrator words before them. YOU's quoted lines stay in the narrator take.
+# Cast: YOU (red hoodie, 12) · MUM (terracotta jumper, ponytail) · NANA JUNE (sage cardigan, round glasses, white bun) ·
+#   THEO (blue hoodie, backwards cap) · the maths teacher (new: tweed jacket, tie) · classmates, dinner lady, street people (extras).
+# Counter plate: TIME LEFT as a flip clock (HH:MM), running down to 00:00 at midnight.
+# Recurring props: Mum's to-do list (sticky notes), Nana's cardigan and the hidden ace, the toothpaste blob, thought bubbles.
+# == COLD OPEN
+[o_alarm] It's Monday morning. <alarm> Your alarm hasn't even gone off yet.
+[o_loud] But something's wrong. <quiet> The house is quiet. <head> And your head is loud.
+[o_stairs] You go downstairs.
+[o_mum] Mum is making toast. <mouth> Her mouth isn't moving. <hear> But you can hear her.
+[o_bread] <think_mum> "Is that the last of the bread? That's the last of the bread."
+[o_every] You can hear her thoughts. <single> Every single one.
+[o_lawn] And not just Mum's. <next> The man next door is deciding whether to mow the lawn. <not> He decides not to.
+[o_battery] You can feel it in your head, <like> like a battery running down. <midnight> It'll run out at midnight.
+[o_24] For the next twenty four hours, <everyone> you can hear what everyone is thinking.
+[o_q] So would you really want to know <what> what people think of you?
+# == HOME
+[h_list] Mum's head is a to do list <never> that never ends.
+[h_mumlist] <think_mum> "Is it bin day? Did I lock the car? Why did I wave at that man? He wasn't waving at me."
+[h_lots] Mum has a lot of thoughts. <every> Everybody does.
+[h_real] In {2020|twenty twenty}, scientists in Canada estimated <avg> that the average person has <six> over six thousand thoughts a day.
+[h_most] Mum has had most of hers <breakfast> before breakfast.
+[h_pancakes] You stare at her and think, very hard, <think_you> "Pancakes." <toast> She hands you toast. <oneway> It only works one way.
+[h_nana] Nana June is at the table, <cross> doing the crossword. <pen> In pen.
+[h_cards] She asks if you want to play cards later.
+[h_ace] <think_nana> "I'll hide the ace in my cardigan again. They never notice."
+[h_how] So that's how she does it. <six> You've been losing to that cardigan for six years.
+[h_best] This is brilliant. <day> This is going to be the best day of your life.
+[h_three] For about three hours.
+# == THE WALK TO SCHOOL
+[w_radios] On the way to school, <hundred> it's like walking past a hundred radios.
+[w_sandwich] A man at the bus stop is thinking about a sandwich. <steps> A woman is counting her steps.
+[w_bus] The bus driver is counting the days until he retires. <612> Six hundred and twelve.
+[w_hands] Two people holding hands are both thinking, <same> at exactly the same moment, <chips> about chips.
+[w_argue] Someone is replaying an argument from three years ago. <wins> This time, he wins.
+[w_song] And everybody, <abs> absolutely everybody, <stuck> has the same song stuck in their head.
+[w_good] It's not even a good song.
+# == THE MATHS TEST
+[c_test] First lesson is a maths test.
+[c_papers] Your teacher hands out the papers, <smiling> smiling.
+[c_four] <think_teacher> "Please, nobody ask me about question four."
+[c_either] He doesn't know question four either.
+[c_sneaky] So you try something sneaky. <smart> You listen in on the smartest kid in the class.
+[c_copy] She's thinking every answer. <lot> You copy the lot.
+[c_wrong] You both get question four wrong. |0.5|
+# == THE TOOTHPASTE
+[t_look] Then you look down. <blob> There's a huge blob of toothpaste on your hoodie.
+[t_morning] It's been there all morning. <seen> Everyone must have seen it. <laugh> Everyone must be laughing.
+[t_arm] You hold your arm across it for a whole lesson. <numb> Your arm goes numb.
+[t_breath] Then you take a deep breath, <listen> and you listen.
+[t_nobody] Nobody is thinking about it. <you> Nobody is thinking about you at all.
+[t_fringe] The girl next to you is worried about her fringe. <crack> The boy behind you is worried his voice will crack.
+[t_main] Everyone is the main character <own> in their own head.
+[t_crush] Even the kid you secretly like. <hold> You hold your breath.
+[t_nuggets] They're thinking about chicken nuggets.
+[t_real] That part is real. <study> In a famous study from the year {2000|two thousand}, <shirt> students walked into a room wearing an embarrassing T shirt.
+[t_half] They guessed about half the room would notice. <quarter> Only about a quarter did.
+[t_spot] It's called the spotlight effect. <watch> We think everyone is watching us. <them> Mostly, they're watching themselves.
+# == THE NICE PART
+[n_hear] Then you hear something you didn't expect.
+[n_pencil] A boy you lent a pencil to in September <nicest> thinks you're the nicest person in your year.
+[n_novel] The quiet kid at the back is writing a whole fantasy novel in his head. <good> It's actually really good.
+[n_funny] Your teacher thinks you're funny. <never> He'd never say it out loud.
+[n_hair] Not everything is nice. <weird> One kid thinks your haircut is weird. <fair> That's fair. <mum> Mum did it herself.
+[n_real] But mostly, it's kind. <2018> In {2018|twenty eighteen}, scientists found that after chatting with someone new, <less> most people think they were liked less <really> than they really were.
+[n_gap] They call it the liking gap.
+[n_less] So people think about you less than you fear. <kinder> And when they do, it's kinder than you think.
+# == THE CANTEEN
+[l_lunch] Then it's lunchtime.
+[l_room] Three hundred kids in one room. <heads> Three hundred heads, <once> all thinking at once.
+[l_lady] The dinner lady is thinking about a beach in Spain. <sept> She's been thinking about it since September.
+[l_radio] And everyone else is thinking at the same time. <stuck> It's like every radio in the world, stuck between stations.
+[l_ears] You cover your ears. <help> It doesn't help. <inside> The noise is inside. |0.5|
+[l_1953] Back in {1953|nineteen fifty three}, a scientist called this the cocktail party problem.
+[l_how] How does your brain pick out one voice <noisy> in a noisy room? <just> Somehow, it just does.
+[l_clear] Because through all the noise, <one> one voice comes through clear.
+[l_theo] It's Theo. <best> Your best friend.
+[l_laugh] He's at the end of the table, <every> making everyone laugh. <imp> He's doing his famous impression of the head teacher.
+[l_quiet] But inside his head, <very> it's very quiet.
+[l_keep] <think_theo> "Just keep them laughing. Then nobody asks."
+[l_asks] Asks what? <closer> You listen closer.
+[l_dad] <think_theo> "Dad moved out on Saturday. Don't tell anyone. Not even my best mate."
+[l_week] Theo is the funniest person you know. <worst> And he's having the worst week of his life.
+[l_word] He hasn't said a word. |0.6|
+# == THE AFTERNOON
+[a_secret] Now you know his biggest secret. <told> And he never told you.
+[a_help] You want to help. <explain> But how do you explain how you know?
+[a_start] Every sentence you think of <starts> starts with, <say_you> "So, I was in your head..."
+[a_hints] You try dropping hints. <say_you> "Families are, um, complicated, aren't they?"
+[a_look] Theo looks at you like you've grown a second head.
+[a_pud] You give him your pudding. <never> You never give anyone your pudding. <sus> Now he's suspicious.
+[a_long] After school, Theo walks home the long way. <park> Past the park. <shops> Past the shops.
+[a_door] Past his own front door. <twice> Twice.
+[a_ready] He's not ready to go in. |0.6|
+# == THE MACHINES
+[m_strange] Later, you look it up. <can> Can anyone really read minds? <strange> Here's the strange part. <trying> Scientists are already trying.
+[m_texas] In {2023|twenty twenty three}, a team in Texas <scans> turned brain scans into sentences.
+[m_gist] It only got the gist. <giant> And each person had to lie in a giant scanner <sixteen> for sixteen hours first.
+[m_films] When they watched silent films in the scanner, <describe> it could even describe what was happening.
+[m_2025] In {2025|twenty twenty five}, a team at Stanford tested a brain implant <imagined> that could pick up words people imagined saying.
+[m_speak] It was built for people who can't speak.
+[m_pass] And to keep their private thoughts private, <only> it only switched on <when> when they thought of a password.
+[m_chitty] {"Chitty chitty bang bang."|Chitty chitty bang bang.}
+[m_machine] Even the machine needs a password. <you> You didn't.
+[m_heads] All day, you've been walking around inside people's heads. <invited> Nobody invited you in. |0.6|
+# == THE EVENING
+[v_tired] That evening, you're more tired than you've ever been.
+[v_cards] Nana beats you at cards. <win> You let the cardigan win.
+[v_shuffle] Every time she shuffles, <grandad> she thinks about Grandad. <taught> He's the one who taught her to cheat.
+[v_best] <think_nana> "Best part of my week, this."
+[v_dinner] At dinner, Mum asks how your day was. <say_you> "Fine." <every> Everybody says fine.
+[v_list] Mum's to do list is still going. <top> But one thing never moves off the top. <you> You.
+[v_quiet] <think_mum> "Quiet tonight. I hope everything's all right at school."
+[v_either] And you realise, Mum can't read minds either. <next> So she does the next best thing.
+[v_asks] She asks. <day> Every single day. |0.6|
+# == MIDNIGHT
+[z_bed] At eleven fifty nine, you're lying in bed. <full> Your head is full of everyone.
+[z_list] The man with the sandwich. <beach> The dinner lady's beach. <quiet> Theo's quiet.
+[z_click] Then the clock clicks over to midnight. |0.6|
+[z_silence] Silence. <own> Just your own thoughts again. <missed> You didn't know you'd missed them.
+# == THE NEXT MORNING
+[f_gate] The next morning, Theo is at the school gate, <joking> joking like always.
+[f_cant] You can't hear his thoughts any more. <need> But you don't need to.
+[f_ask] So you do what Mum does. <say_you> "Are you okay? <actually> Like, actually okay?"
+[f_stops] Theo stops joking. |0.8|
+[f_dad] <say_theo> "My dad moved out. On Saturday."
+[f_listen] You don't say you already knew. <just> You just listen.
+[f_late] You're both late for registration. <det> You both get a detention. <worth> It's worth it.
+[f_knew] Later, he asks how you knew to ask. <feeling> You say you just had a feeling. <true> That's almost true.
+[f_day] For one day, you could hear what everyone was thinking.
+[f_most] Most people weren't thinking about you at all. <ones> The ones who were thinking about you <liked> liked you more than you knew.
+[f_hurt] And the person hurting the most <laugh> was the one making everyone laugh.
+[f_need] You don't need to read minds. <ask> You just need to ask.
+[f_q] So if you could hear one person's thoughts for a day, <whose> whose would you pick? <comments> Tell me in the comments. |6.0|

@@ -1,0 +1,68 @@
+{
+ "source": "to come: the owner's Gemini character generations (voiceover_CHARACTERS_GEMINI.txt), cut into one clip per line",
+ "lines": [
+  {
+   "file": "01_mum_bread.wav",
+   "speaker": "mum",
+   "kind": "think",
+   "shot": "o_bread",
+   "text": "Is that the last of the bread? That's the last of the bread."
+  },
+  {
+   "file": "02_mum_mumlist.wav",
+   "speaker": "mum",
+   "kind": "think",
+   "shot": "h_mumlist",
+   "text": "Is it bin day? Did I lock the car? Why did I wave at that man? He wasn't waving at me."
+  },
+  {
+   "file": "03_nana_ace.wav",
+   "speaker": "nana",
+   "kind": "think",
+   "shot": "h_ace",
+   "text": "I'll hide the ace in my cardigan again. They never notice."
+  },
+  {
+   "file": "04_teacher_four.wav",
+   "speaker": "teacher",
+   "kind": "think",
+   "shot": "c_four",
+   "text": "Please, nobody ask me about question four."
+  },
+  {
+   "file": "05_theo_keep.wav",
+   "speaker": "theo",
+   "kind": "think",
+   "shot": "l_keep",
+   "text": "Just keep them laughing. Then nobody asks."
+  },
+  {
+   "file": "06_theo_dad.wav",
+   "speaker": "theo",
+   "kind": "think",
+   "shot": "l_dad",
+   "text": "Dad moved out on Saturday. Don't tell anyone. Not even my best mate."
+  },
+  {
+   "file": "07_nana_best.wav",
+   "speaker": "nana",
+   "kind": "think",
+   "shot": "v_best",
+   "text": "Best part of my week, this."
+  },
+  {
+   "file": "08_mum_quiet.wav",
+   "speaker": "mum",
+   "kind": "think",
+   "shot": "v_quiet",
+   "text": "Quiet tonight. I hope everything's all right at school."
+  },
+  {
+   "file": "09_theo_dad.wav",
+   "speaker": "theo",
+   "kind": "say",
+   "shot": "f_dad",
+   "text": "My dad moved out. On Saturday."
+  }
+ ]
+}
