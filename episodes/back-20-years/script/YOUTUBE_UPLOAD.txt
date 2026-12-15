@@ -1,0 +1,68 @@
+YOUTUBE UPLOAD SHEET — What If You Went Back 20 Years? (prepared 15 Dec 2026)
+
+FILES
+- Video: build/back-20-years_final.mp4 (1920x1080, 60 fps, 9:47, 322 MiB)
+- Thumbnails (1280x720 JPG, under 200 KB each): build/thumbnails/thumbnail_1_back_to_2006.jpg, thumbnail_2_one_billion_by_17.jpg, thumbnail_3_save_nana.jpg
+- Captions: build/thumbnails/back-20-years_captions_en.srt (from the exact word timings)
+
+TITLE OPTIONS (pick one, or A/B test all three with the thumbnails)
+1. What If You Went Back 20 Years With Everything You Know?    -> pairs with thumbnail 1 (BACK TO 2006)
+2. What If You Woke Up in 2006 Knowing the Future?              -> pairs with thumbnail 2 ($1 BILLION BY 17?)
+3. What If You Could Redo the Last 20 Years?                    -> pairs with thumbnail 3 (SAVE NANA)
+
+DESCRIPTION (copy from the next line to the hashtags)
+You fall asleep in December 2026 and wake up in December 2006, twelve years old again, with twenty years of the future in your head. You know about the phone, the crash, the digital coins and the video that hits a billion views. So what do you actually do with it?
+
+The story is fiction. The dates and numbers are real, and the sources are below.
+
+What's the first thing you'd change? Tell me in the comments.
+
+Chapters
+0:00 Back in 2006
+0:46 Nana and the crossword
+1:32 School again
+2:15 The Future Book
+2:48 The phone nobody believes
+3:31 The chicken fund
+4:11 Big ideas
+4:43 The spoiler
+5:07 The 2008 crash
+5:59 Digital coins
+6:52 The channel
+7:04 The clear-out
+7:52 Page one
+8:53 Catching up
+
+Sources (checked December 2026)
+- Time Person of the Year 2006 was "You", issue dated 25 December 2006.
+- Google agreed to buy YouTube for $1.65 billion, announced 9 October 2006.
+- The iPhone was announced on 9 January 2007.
+- Apple shares were about $3 in January 2007 (adjusted for later splits) and closed at $341.43 on 10 December 2026. $500 then would be worth over $50,000 now, before dividends (our estimate).
+- Harry Potter and the Deathly Hallows was released on 21 July 2007.
+- Lehman Brothers filed for bankruptcy on 15 September 2008. The S&P 500 fell about 57% from October 2007 to March 2009.
+- Bitcoin's first block was mined on 3 January 2009. The first published exchange rate (5 October 2009) was $1 = 1,309 coins. Two pizzas were bought for 10,000 coins on 22 May 2010. One coin first reached $1 on 9 February 2011.
+- Coin values in the video use a price of about $46,800 on 11 December 2026 (our estimates; they move with the price).
+- The first YouTube video to pass one billion views did so on 21 December 2012.
+- A hard drive holding about 8,000 coins was thrown out in Wales in 2013. As far as is known, it has never been recovered.
+- WHO fact sheet "Hypertension", 25 September 2025: about 44% of adults with high blood pressure don't know they have it.
+
+Nana's story is fiction and is not medical advice. If you're worried about your blood pressure, a check-up is quick and easy to get.
+
+#WhatIf #Animation #TimeTravel
+
+TAGS (under 500 characters; paste as one line)
+what if, what if you went back 20 years, back to 2006, time travel story, what if animation, going back in time, if you knew the future, 2006 nostalgia, animated story, alternate history, 2008 crash, bitcoin 2009, life advice
+
+SETTINGS IN YOUTUBE STUDIO
+- Audience: "No, it's not made for kids" (general audience: shares, the 2008 crash, money and health). Your call legally; cartoon characters are one factor YouTube weighs.
+- Age restriction: No.
+- Altered or synthetic content: No. It's clearly animated and the narrator isn't a real person's voice. Answer Yes only if a voice is cloned from a real, identifiable person.
+- Paid promotion: No.
+- Category: Entertainment.
+- Video language and caption language: English. Caption certification: "This content has never aired on television in the US."
+- Captions: optional upload of the .srt. The captions are already burned into the picture, so viewers who switch CC on will see both.
+- Licence: Standard YouTube Licence. Shorts remixing: allow.
+- Comments: on. Pin a comment: "What's the first thing you'd change if you went back 20 years?"
+- End screen: 9:37 to 9:47 (the final question card). Put a Subscribe element and one video element on the left half, so they don't cover the question on the right.
+- Chapters: the list in the description switches them on (first at 0:00, at least three, each at least 10 seconds).
+- Thumbnail test: after the video is public, open it in YouTube Studio on a computer and use "A/B testing" (Test & compare). Add all three thumbnails, or title + thumbnail pairs. Needs advanced features enabled; it doesn't work on made-for-kids videos or while it's a Premiere.
