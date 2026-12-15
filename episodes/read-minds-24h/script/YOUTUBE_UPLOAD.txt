@@ -1,0 +1,61 @@
+YOUTUBE UPLOAD SHEET — What If You Could Read Minds for 24 Hours? (prepared 15 Dec 2026)
+
+FILES
+- Video: build/read-minds-24h_final.mp4 (1920x1080, 60 fps, 8:33)
+- Captions: build/read-minds-24h_captions_en.srt (from the exact word timings; thought lines are labelled, e.g. "MUM THINKS:")
+
+TITLE OPTIONS (pick one, or A/B test them)
+1. What If You Could Read Minds for 24 Hours?
+2. What If You Could Hear Everyone's Thoughts for a Day?
+3. What If You Could Read Minds, But Only for One Day?
+
+DESCRIPTION (copy from the next line to the hashtags)
+At 6:59 on a Monday, you wake up and hear what everyone is thinking. Mum, Nana June, the man at the bus stop, your whole maths class and three hundred kids in the canteen. For 24 hours, every head is open. And your best friend Theo turns out to be the quietest one inside.
+
+The story is fiction. The science is real, and the sources are below.
+
+Whose thoughts would you pick? Tell me in the comments.
+
+Chapters
+0:00 Monday, 6:59
+0:41 Mum's head
+1:31 The walk to school
+2:02 The maths test
+2:24 Nobody's looking at you
+3:16 They like you more than you think
+3:55 Three hundred heads
+5:01 The afternoon
+5:39 Can anyone really read minds?
+6:25 The evening
+7:07 Midnight
+7:25 The next morning
+8:02 What the day taught you
+
+Sources (checked December 2026)
+- Over 6,000 thoughts a day: Tseng and Poppenk, Queen's University, Nature Communications, 13 July 2020. It's an estimate (about 6,200) from one brain-scan method.
+- The spotlight effect: Gilovich, Medvec and Savitsky, Journal of Personality and Social Psychology, February 2000. Students guessed about half the room would notice their embarrassing T-shirt. About a quarter did.
+- The liking gap: Boothby, Cooney, Sandstrom and Clark, Psychological Science, 2018. People underestimated how much new conversation partners liked them.
+- The cocktail party problem: E. Colin Cherry, Journal of the Acoustical Society of America, 1953.
+- Brain scans into sentences: Tang, LeBel, Jain and Huth, University of Texas at Austin, Nature Neuroscience, 1 May 2023. Each volunteer spent 16 hours in the scanner first, and it recovered the gist, not the exact words.
+- Inner speech and the password: Kunz, Willett and colleagues, Stanford University, Cell, 14 August 2025. Decoding could be set to start only when the person imagined the password "chitty chitty bang bang".
+
+Theo's story is fiction. If something at home is weighing on you, talk to someone you trust.
+
+#WhatIf #Animation #MindReading
+
+TAGS (under 500 characters; paste as one line)
+what if, what if you could read minds, read minds for 24 hours, mind reading, reading minds, what if animation, animated story, spotlight effect, liking gap, cocktail party effect, brain computer interface, mind reading technology, inner speech
+
+SETTINGS IN YOUTUBE STUDIO
+- Audience: "No, it's not made for kids" (general audience: a family break-up is part of the story). Your call legally; cartoon characters are one factor YouTube weighs.
+- Age restriction: No.
+- Altered or synthetic content: No. It's clearly animated and the voices aren't cloned from real, identifiable people. Answer Yes only if a voice is cloned from a real person.
+- Paid promotion: No.
+- Category: Entertainment.
+- Video language and caption language: English. Caption certification: "This content has never aired on television in the US."
+- Captions: optional upload of the .srt. The captions are already burned into the picture, so viewers who switch CC on will see both.
+- Licence: Standard YouTube Licence. Shorts remixing: allow.
+- Comments: on. Pin a comment: "If you could hear one person's thoughts for a day, whose would you pick?"
+- End screen: 8:21 to 8:33 (the final question card). Put a Subscribe element and one video element on the left half, so they don't cover the question on the right.
+- Chapters: the list in the description switches them on (first at 0:00, at least three, each at least 10 seconds).
+- Thumbnail test: after the video is public, open it in YouTube Studio on a computer and use "A/B testing" (Test & compare). It doesn't work on made-for-kids videos or while it's a Premiere.
