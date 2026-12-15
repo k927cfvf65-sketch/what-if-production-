@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What If — read minds for 24 hours</title>
+<link rel="stylesheet" href="/engine/web/fonts.css">
+<script>
+  window.W3D_LOADED = new Promise(r => (window.__w3dResolve = r));
+  window.SCENES_READY = new Promise(r => (window.__scenesResolve = r));
+  window.PRELOAD = () => window.SCENES_READY;
+</script>
+<script type="importmap">{"imports":{"three":"/engine/web/vendor/three/build/three.module.js","three/addons/":"/engine/web/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <div id="ui"><button id="play">Play</button><input id="scrub" type="range" min="0" max="1000" value="0"><span id="tc">0:00.00</span><span id="shot"></span></div>
+</div>
+<audio id="aud" src="../build/mix.wav" preload="auto"></audio>
+<script src="timeline.js"></script>
+<script src="/engine/web/engine.js"></script>
+<script src="/engine/web/lib_v2.js"></script>
+<script src="/engine/web/main.js"></script>
+<script type="module" src="/engine/web/world3d.js"></script>
+<script type="module" src="scenes/all.js"></script>
+</body>
+</html>

@@ -193,7 +193,7 @@ function drawCaption(ctx, T, opt = {}) {
   if (c.speaker && SPEAKERS[c.speaker] && window.speakerTag) {
     const sp = SPEAKERS[c.speaker];
     const lw = Math.max(...lines.map(l => l.reduce((s, w) => s + ctx.measureText(w.w).width, 0) + space * (l.length - 1)));
-    window.speakerTag(ctx, CX - lw / 2 + 10, baseY - CAP.size - 18, sp.label, sp.col, clamp(age / 0.25));
+    window.speakerTag(ctx, CX - lw / 2 + 10, baseY - CAP.size - 18, c.think ? (sp.thinkLabel || sp.label + ' THINKS') : sp.label, sp.col, clamp(age / 0.25));
     ctx.font = `${CAP.weight} ${CAP.size}px ${CAP.font}`;
   }
   lines.forEach((line, li) => {
