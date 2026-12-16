@@ -334,18 +334,20 @@ export function banknote() {
   const m = mat('#ffffff', 0.8, { side: THREE.DoubleSide, map: L.tex });
   const pl = shadowy(new THREE.Mesh(new THREE.PlaneGeometry(1, 1), m), false, true); g.add(pl);
   g.len = 0.14;
-  g.setZeros = (n) => {
+  // o.lead: the first digit, o.sym: the currency mark, o.col / o.ink: the note's colours (a generic foreign note for the history part)
+  g.setZeros = (n, o = {}) => {
+    const lead = o.lead || '5', sym = o.sym || '£', col = o.col || '#9b7fc6', ink = o.ink || '#4b2f78';
     const len = 0.14 + n * 0.042; g.len = len; pl.scale.set(len, H, 1);
-    L.draw('z' + n, (x, w, h) => {
+    L.draw('z' + n + lead + sym + col, (x, w, h) => {
       const Wv = len / (H / h);                                       // draw in unstretched units: Wv x h, squeezed into the canvas
       x.save(); x.scale(w / Wv, 1);
-      x.fillStyle = '#9b7fc6'; x.fillRect(0, 0, Wv, h);
+      x.fillStyle = col; x.fillRect(0, 0, Wv, h);
       x.strokeStyle = 'rgba(70,40,110,0.3)'; x.lineWidth = 2; for (let i = -h; i < Wv; i += 16) { x.beginPath(); x.moveTo(i, h); x.lineTo(i + h, 0); x.stroke(); }
       x.fillStyle = 'rgba(255,255,255,0.16)'; x.fillRect(0, h * 0.12, Wv, h * 0.18);
-      x.strokeStyle = '#4b2f78'; x.lineWidth = 7; x.strokeRect(7, 7, Wv - 14, h - 14);
-      x.fillStyle = '#4b2f78'; x.beginPath(); x.arc(70, h / 2, 46, 0, TAU); x.fill();
-      x.fillStyle = '#efe6fb'; x.font = FONT(900, 70); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('£', 70, h / 2 + 4);
-      x.fillStyle = '#2c1a4a'; x.textAlign = 'left'; x.font = FONT(900, 112); x.fillText('5' + '0'.repeat(n), 132, h / 2 + 8);
+      x.strokeStyle = ink; x.lineWidth = 7; x.strokeRect(7, 7, Wv - 14, h - 14);
+      x.fillStyle = ink; x.beginPath(); x.arc(70, h / 2, 46, 0, TAU); x.fill();
+      x.fillStyle = '#efe6fb'; x.font = FONT(900, 70); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(sym, 70, h / 2 + 4);
+      x.fillStyle = o.text || '#2c1a4a'; x.textAlign = 'left'; x.font = FONT(900, 112); x.fillText(lead + '0'.repeat(n), 132, h / 2 + 8);
       x.restore();
     });
   };
