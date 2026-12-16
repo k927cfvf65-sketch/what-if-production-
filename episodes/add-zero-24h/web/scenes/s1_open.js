@@ -364,11 +364,11 @@ for (let i = 0; i < 10; i++) sfx('footstep', at('h_nana', null, 0.2 + i * 0.6), 
 shot('h_add', KI, (S, t) => {
   const z = 0.5, sn = S.c('say_nana', 1.6), tk = talking(S, 'nana');
   const kt = S.w('kettle', 0, sn + 1.9);
-  const P0 = [1.1, 0, -0.55], ry0 = angTo(P0, [0.0, 0, 1.0]);
+  const P0 = [1.1, 0, -0.55], ry0 = angTo(P0, [1.7, 0, 1.0]) - 0.45;   // mostly towards camera, so her face reads
   KI.nana.root.visible = true;
   KI.nana.set({ pos: P0, ry: ry0, T: S.T, pose: t < sn ? 'phone' : t < kt - 0.3 ? 'cheer' : 'point', pose2: 'phone', mix: t < sn ? 0 : 1 - E.outBack(clamp((t - sn) / 0.35)),
     face: t < z + 0.2 ? 'determined' : t < sn ? 'shocked' : t < kt - 0.3 ? 'laugh' : 'smug', talk: tk, headPitch: t < sn ? 0.3 : -0.05, look: { x: 0, y: t < sn ? 0.4 : 0 },
-    headYaw: t > kt - 0.3 ? -0.6 : 0, sq: KF(t, [[z + 0.15, 1], [z + 0.25, 0.92], [z + 0.45, 1.05], [z + 0.65, 1]]), bob: t > sn && t < kt ? Math.abs(Math.sin(t * 7)) * 0.025 : 0 });
+    headYaw: -0.3 * E.io2(clamp((t - kt + 0.3) / 0.35)), sq: KF(t, [[z + 0.15, 1], [z + 0.25, 0.92], [z + 0.45, 1.05], [z + 0.65, 1]]), bob: t > sn && t < kt ? Math.abs(Math.sin(t * 7)) * 0.025 : 0 });
   STEPS.setText(t < z ? '1000' : '10000', 'STEPS'); if (t < sn + 0.2) stepsIn(KI.nana); else STEPS.visible = false;
   return C(S, { p: [1.7, 1.5, 1.0], p2: [1.6, 1.47, 0.85], l: [1.0, 1.15, -0.6], f: 36, dof: [0.006, 0.008] });
 }, { trans: WHIP(1), over: (ctx, S, t) => {

@@ -118,7 +118,8 @@ const THEO_D = [0.62, 0, 0.05];
 const theoDesk = (S, o = {}) => { theoC.root.visible = true; theoC.set({ pos: THEO_D, ry: angTo(THEO_D, YS), T: S.T, pose: 'hips', face: 'happy', ...o }); };
 shot('c_break', CL, (S, t) => {
   const sy = S.c('say_theo', 1.5), tk = talking(S, 'theo');
-  theoDesk(S, { pose: t < sy ? 'hips' : 'point', face: tk ? 'laugh' : 'smug', talk: tk, headYaw: t > sy + 0.8 ? 0.9 : 0 });
+  const tu = E.io2(clamp((t - sy + 0.35) / 0.5));         // turns half towards camera as he speaks, so we see his face
+  theoDesk(S, { ry: lerp(angTo(THEO_D, YS), angTo(THEO_D, [1.75, 0, 1.35]) - 0.35, tu), pose: t < sy ? 'hips' : 'point', face: tk ? 'laugh' : 'smug', talk: tk, headYaw: 0 });
   sit('you', S, { pose: 'table', face: 'neutral', headYaw: 0.5, headPitch: -0.1, look: { x: 0.5, y: -0.2 } });
   for (const k of ['k1', 'k5', 'k7']) sit(k, S, { pose: 'table', face: 'talk', talk: true, headYaw: 0.6 });
   return C(S, { p: [1.75, 1.4, 1.35], p2: [1.65, 1.38, 1.2], l: [0.3, 1.05, 0.25], f: 36, dof: [0.006, 0.008] });

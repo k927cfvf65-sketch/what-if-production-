@@ -280,7 +280,8 @@ mix[:, n - dsp.secs(1.5):] *= np.linspace(1, 0, dsp.secs(1.5)) ** 1.5
 
 # ---------------------------------------------------------------- master: gentle high shelf, -14 LUFS integrated, true peak <= -1 dBTP
 lr = lambda fn, x, fc: fn(fn(x, fc, 2), fc, 2)         # Linkwitz-Riley split: low + high sums flat
-mix = lr(dsp.lp, mix, 6000) + 0.64 * lr(dsp.hp, mix, 6000)   # about -4 dB above 6 kHz: tames the take's crisp top
+mix = lr(dsp.lp, mix, 6000) + 0.42 * lr(dsp.hp, mix, 6000)   # about -7.5 dB above 6 kHz: tames the take's crisp top
+mix = 0.86 * lr(dsp.lp, mix, 120) + lr(dsp.hp, mix, 120)     # about -1.3 dB below 120 Hz: this take sits a little heavy in the low end
 lufs = meter.integrated_loudness(mix.T)
 mix = mix * dsp.db(-14.0 - lufs)
 for _ in range(5):

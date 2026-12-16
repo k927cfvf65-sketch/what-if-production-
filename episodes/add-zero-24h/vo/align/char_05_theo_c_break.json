@@ -1,0 +1,95 @@
+{
+"files": [
+{
+"file": "05_theo_c_break.wav",
+"dur": 2.26,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Add",
+"n": "add",
+"file": "05_theo_c_break.wav",
+"t0": 0.08,
+"t1": 0.29,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "05_theo_c_break.wav",
+"t0": 0.29,
+"t1": 0.32,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "zero",
+"n": "zero",
+"file": "05_theo_c_break.wav",
+"t0": 0.32,
+"t1": 0.7,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "05_theo_c_break.wav",
+"t0": 0.7,
+"t1": 0.82,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "05_theo_c_break.wav",
+"t0": 0.82,
+"t1": 0.91,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "days",
+"n": "days",
+"file": "05_theo_c_break.wav",
+"t0": 0.91,
+"t1": 1.2,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "until",
+"n": "until",
+"file": "05_theo_c_break.wav",
+"t0": 1.2,
+"t1": 1.4,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "05_theo_c_break.wav",
+"t0": 1.4,
+"t1": 1.48,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "holidays.",
+"n": "holidays",
+"file": "05_theo_c_break.wav",
+"t0": 1.48,
+"t1": 2.03,
+"sent": 0,
+"src": "align"
+}
+],
+"sentences": [
+"Add a zero to the days until the holidays."
+]
+}

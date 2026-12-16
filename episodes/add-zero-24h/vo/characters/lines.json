@@ -1,0 +1,90 @@
+{
+ "source": "the owner's Gemini character recordings of 16 Dec (2:51 PM Nana, 2:51 PM-2 Theo, 2:52 PM teacher)",
+ "lines": [
+  {
+   "file": "01_mum_h_stare.wav",
+   "speaker": "mum",
+   "kind": "say",
+   "shot": "h_stare",
+   "text": "\"Did I make thirty pancakes?\"",
+   "dur": 2.79,
+   "src": null,
+   "missing": true
+  },
+  {
+   "file": "02_nana_h_add.wav",
+   "speaker": "nana",
+   "kind": "say",
+   "shot": "h_add",
+   "text": "\"Ten thousand steps! And I've only been to the kettle.\"",
+   "dur": 5.41,
+   "src": [
+    "raw_1451_v1.wav",
+    0.1,
+    5.14
+   ]
+  },
+  {
+   "file": "03_theo_w_ok.wav",
+   "speaker": "theo",
+   "kind": "say",
+   "shot": "w_ok",
+   "text": "\"Okay. I believe you.\"",
+   "dur": 1.92,
+   "src": [
+    "raw_1451b_v1.wav",
+    10.9,
+    12.45
+   ]
+  },
+  {
+   "file": "04_teacher_c_teacher.wav",
+   "speaker": "teacher",
+   "kind": "say",
+   "shot": "c_teacher",
+   "text": "\"Sixty... out of ten?\"",
+   "dur": 3.36,
+   "src": [
+    "raw_1452_v1.wav",
+    0.0,
+    2.99
+   ]
+  },
+  {
+   "file": "05_theo_c_break.wav",
+   "speaker": "theo",
+   "kind": "say",
+   "shot": "c_break",
+   "text": "\"Add a zero to the days until the holidays.\"",
+   "dur": 2.26,
+   "src": [
+    "raw_1451b_v1.wav",
+    13.31,
+    15.2
+   ]
+  },
+  {
+   "file": "06_mum_e_mum.wav",
+   "speaker": "mum",
+   "kind": "say",
+   "shot": "e_mum",
+   "text": "\"Who are you, and what have you done with my child?\"",
+   "dur": 4.733,
+   "src": null,
+   "missing": true
+  },
+  {
+   "file": "07_nana_n_where.wav",
+   "speaker": "nana",
+   "kind": "say",
+   "shot": "n_where",
+   "text": "\"Where did the time go?\"",
+   "dur": 1.68,
+   "src": [
+    "raw_1451_v1.wav",
+    6.64,
+    7.95
+   ]
+  }
+ ]
+}

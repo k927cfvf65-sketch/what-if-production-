@@ -1,0 +1,59 @@
+{
+ "files": [
+  {
+   "file": "07_nana_n_where.wav",
+   "dur": 1.68,
+   "offset": 0.0
+  }
+ ],
+ "words": [
+  {
+   "w": "Where",
+   "n": "where",
+   "file": "07_nana_n_where.wav",
+   "t0": 0.12,
+   "t1": 0.3,
+   "sent": 0,
+   "src": "runs"
+  },
+  {
+   "w": "did",
+   "n": "did",
+   "file": "07_nana_n_where.wav",
+   "t0": 0.33,
+   "t1": 0.41,
+   "sent": 0,
+   "src": "runs"
+  },
+  {
+   "w": "the",
+   "n": "the",
+   "file": "07_nana_n_where.wav",
+   "t0": 0.45,
+   "t1": 0.54,
+   "sent": 0,
+   "src": "runs"
+  },
+  {
+   "w": "time",
+   "n": "time",
+   "file": "07_nana_n_where.wav",
+   "t0": 0.6,
+   "t1": 1.03,
+   "sent": 0,
+   "src": "runs"
+  },
+  {
+   "w": "go?",
+   "n": "go",
+   "file": "07_nana_n_where.wav",
+   "t0": 1.05,
+   "t1": 1.37,
+   "sent": 0,
+   "src": "runs"
+  }
+ ],
+ "sentences": [
+  "Where did the time go?"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+"files": [
+{
+"file": "04_teacher_c_teacher.wav",
+"dur": 3.36,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Sixty...",
+"n": "sixty",
+"file": "04_teacher_c_teacher.wav",
+"t0": 0.13,
+"t1": 1.13,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "out",
+"n": "out",
+"file": "04_teacher_c_teacher.wav",
+"t0": 2.32,
+"t1": 2.48,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "04_teacher_c_teacher.wav",
+"t0": 2.48,
+"t1": 2.58,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "ten?",
+"n": "ten",
+"file": "04_teacher_c_teacher.wav",
+"t0": 2.58,
+"t1": 2.99,
+"sent": 1,
+"src": "align"
+}
+],
+"sentences": [
+"Sixty...",
+"out of ten?"
+]
+}
