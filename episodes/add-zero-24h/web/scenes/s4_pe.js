@@ -109,9 +109,9 @@ shot('p_whistle', FI, (S, t) => {
   you(S, 10, { face: 'surprised', pose: 'relax', headPitch: 0.45, look: { x: 0, y: 0.5 } });
   pe(S, { pose: 'cheeks', pose2: 'down', mix: 1 - clamp(t / 0.3), face: 'shocked', headPitch: -0.65, look: { x: 0, y: -0.6 } });
   FI.pe.root.updateMatrixWorld(true); const m = worldOf(FI.pe.headG, [0, -0.12, 0.2]);
-  const k = clamp((t - 0.35) / 0.55); place(FI.scene, FI.whistle, [m.x + k * 0.1, Math.max(0.02, m.y - 4.9 * Math.pow(k * 0.55, 2) * 3), m.z + k * 0.15], [k * 8, 0, Math.PI / 2]);
-  return C(S, { p: [2.85, 1.0, 2.7], p2: [2.9, 0.98, 2.75], l: [4.05, 1.2, 3.65], f: 42 });
-}, { trans: WHIP(1), over: (ctx, S, t) => { if (t > 0.9) { const p = toScreen(worldOf(FI.whistle)); ctx.save(); ctx.font = '900 46px Nunito'; ctx.fillStyle = '#fffdf7'; ctx.strokeStyle = '#2A1D14'; ctx.lineWidth = 7; ctx.textAlign = 'center'; ctx.globalAlpha = clamp((t - 0.9) / 0.2) * clamp(1 - (t - 1.9) / 0.3); ctx.strokeText('tink', p.x + 40, p.y - 50); ctx.fillText('tink', p.x + 40, p.y - 50); ctx.restore(); } } });
+  const k = clamp((t - 0.35) / 0.55); place(FI.scene, FI.whistle, [m.x - k * 0.3, Math.max(0.03, m.y - 4.9 * Math.pow(k * 0.55, 2) * 3), m.z - k * 0.24], [k * 8, 0, Math.PI / 2], 1.6);
+  return C(S, { p: [2.75, 0.95, 2.6], p2: [2.8, 0.93, 2.65], l: [4.05, 1.0, 3.65], f: 50 });
+}, { trans: WHIP(1), over: (ctx, S, t) => { if (t > 0.9) { const p = toScreen(worldOf(FI.whistle)); ctx.save(); ctx.font = '900 46px Nunito'; ctx.fillStyle = '#fffdf7'; ctx.strokeStyle = '#2A1D14'; ctx.lineWidth = 7; ctx.textAlign = 'center'; ctx.globalAlpha = clamp((t - 0.9) / 0.2) * clamp(1 - (t - 1.9) / 0.3); const ty = Math.min(p.y - 50, 880); ctx.strokeText('tink', p.x + 40, ty); ctx.fillText('tink', p.x + 40, ty); ctx.restore(); } } });
 sfx('click', at('p_whistle', null, 0.95), -24, { a: { f: 3800, d: 0.03 } }); sfx('click', at('p_whistle', null, 1.1), -30, { a: { f: 3400, d: 0.02 } });
 
 shot('p_shake', FI, (S, t) => {
