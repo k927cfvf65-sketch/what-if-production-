@@ -1,0 +1,89 @@
+{
+ "source": "PROVISIONAL estimated timings (engine/provisional_vo.py), not a recording",
+ "lines": [
+  {
+   "file": "01_mum_h_stare.wav",
+   "speaker": "mum",
+   "kind": "say",
+   "shot": "h_stare",
+   "text": "\"Did I make thirty pancakes?\"",
+   "dur": 2.79,
+   "src": [
+    0.0,
+    2.79
+   ]
+  },
+  {
+   "file": "02_nana_h_add.wav",
+   "speaker": "nana",
+   "kind": "say",
+   "shot": "h_add",
+   "text": "\"Ten thousand steps! And I've only been to the kettle.\"",
+   "dur": 5.039,
+   "src": [
+    0.0,
+    5.039
+   ]
+  },
+  {
+   "file": "03_theo_w_ok.wav",
+   "speaker": "theo",
+   "kind": "say",
+   "shot": "w_ok",
+   "text": "\"Okay. I believe you.\"",
+   "dur": 2.762,
+   "src": [
+    0.0,
+    2.762
+   ]
+  },
+  {
+   "file": "04_teacher_c_teacher.wav",
+   "speaker": "teacher",
+   "kind": "say",
+   "shot": "c_teacher",
+   "text": "\"Sixty... out of ten?\"",
+   "dur": 2.671,
+   "src": [
+    0.0,
+    2.671
+   ]
+  },
+  {
+   "file": "05_theo_c_break.wav",
+   "speaker": "theo",
+   "kind": "say",
+   "shot": "c_break",
+   "text": "\"Add a zero to the days until the holidays.\"",
+   "dur": 3.99,
+   "src": [
+    0.0,
+    3.99
+   ]
+  },
+  {
+   "file": "06_mum_e_mum.wav",
+   "speaker": "mum",
+   "kind": "say",
+   "shot": "e_mum",
+   "text": "\"Who are you, and what have you done with my child?\"",
+   "dur": 4.733,
+   "src": [
+    0.0,
+    4.733
+   ]
+  },
+  {
+   "file": "07_nana_n_where.wav",
+   "speaker": "nana",
+   "kind": "say",
+   "shot": "n_where",
+   "text": "\"Where did the time go?\"",
+   "dur": 2.563,
+   "src": [
+    0.0,
+    2.563
+   ]
+  }
+ ]
+}

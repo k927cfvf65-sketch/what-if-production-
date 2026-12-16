@@ -34,7 +34,7 @@ Pronunciation: Nana = NAH-nuh. Brahmagupta = BRAH-muh-GOOP-tuh. Galileo = gal-ih
 
 NOTES = {
 1: ('Part 1 of 3: the power arrives', '''- Opening: bright and curious, pulling the listener in. "Fifty pounds." lands with quiet wonder after a beat. "Still fifty." is delighted disbelief.
-- The rules are clear and a little magical, like explaining a secret. "You've got twenty four hours." is a small dramatic beat.
+- The rules are clear and a little magical, like explaining a secret. "You slept through the first seven." is a small, dry beat.
 - The two teasers ("fifteen metres tall", "ten pounds") are playful and ominous. The question at the end is a friendly dare.
 - The history of zero: clear and slightly impressed, like sharing an amazing true fact. "That one's yours." is a cheeky smile.
 - Home: warm, fond comedy. "Twenty six go in the freezer." and "So far." are deadpan.

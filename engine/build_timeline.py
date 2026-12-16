@@ -69,21 +69,22 @@ def parse(path):
 def main(ep):
     E = os.path.join(ROOT, 'episodes', ep)
     ev = parse(os.path.join(E, 'script', 'script.txt'))
+    VO = os.environ.get('VO_DIR', 'vo')       # 'vo/provisional' = estimated timings (engine/provisional_vo.py) for building scenes before the take exists
 
     # narrator words in take order (several take files possible: main, ending, ...)
     takes = []
-    for p in sorted(glob.glob(os.path.join(E, 'vo', 'align', 'narrator_*_words.json'))):
+    for p in sorted(glob.glob(os.path.join(E, VO, 'align', 'narrator_*_words.json'))):
         takes.append(json.load(open(p)))
-    order = os.path.join(E, 'vo', 'align', 'take_order.json')       # optional explicit order of take files
+    order = os.path.join(E, VO, 'align', 'take_order.json')       # optional explicit order of take files
     if os.path.exists(order):
         names = json.load(open(order))
         takes.sort(key=lambda d: names.index(d['files'][0]['file']))
     NW = [dict(w) for d in takes for w in d['words']]
     nfile_dur = {f['file']: f['dur'] for d in takes for f in d['files']}
 
-    lines = json.load(open(os.path.join(E, 'vo', 'characters', 'lines.json')))['lines']
+    lines = json.load(open(os.path.join(E, VO, 'characters', 'lines.json')))['lines']
     for l in lines:
-        a = json.load(open(os.path.join(E, 'vo', 'align', 'char_' + l['file'].replace('.wav', '.json'))))
+        a = json.load(open(os.path.join(E, VO, 'align', 'char_' + l['file'].replace('.wav', '.json'))))
         l['words'] = a['words']
         l['dur_file'] = a['files'][0]['dur']
 
