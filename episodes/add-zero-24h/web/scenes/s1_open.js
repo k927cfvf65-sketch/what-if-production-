@@ -157,8 +157,8 @@ shot('o_24', BR, (S, t) => {
   kidBed(0, S.T, { face: 'asleep', lids: 1, look: { x: 0, y: 0 }, headYaw: 0.3 });
   return C(S, { p: [-0.25, 2.25, 0.2], p2: [-0.45, 2.15, -0.05], l: [-0.95, 0.6, -1.3], f: 40 });
 }, { trans: DISS(0.4), vig: 0.55, over: (ctx, S, t) => {
-  const mn = S.c('midnight', 1.6), sl = S.c('slept', 3.3);
-  const hand = t < mn ? 0 : t < sl ? 24 * E.io2(clamp((t - mn) / 1.4)) : 7;
+  const mn = 0.35, sl = Math.max(1.2, Math.min(S.dur - 1.3, 1.45));          // the line is just "You've got twenty four hours.": the ring tells the rest
+  const hand = t < mn ? 0 : t < sl ? 24 * E.io2(clamp((t - mn) / 1.0)) : 7;
   dayRing(ctx, 1360, 520, 230, (t - 0.1) / 1.0, 7, { grey: (t - sl) / 0.5, hand: t < sl ? hand % 24 : 7 * E.out2(clamp((t - sl) / 0.6)) });
   if (t > sl) tag(ctx, 470, 300, 'Slept: 7 hours', 'time', tagIn(t, sl + 0.2), { rot: -0.05 });
 } });
@@ -180,7 +180,7 @@ shot('o_tease', TEASE, (S, t) => {
   return C(S, { p: [0.3, 1.5, -1.0], p2: [0.45, 1.5, -0.95], l: [2.5, 1.5, -0.4], f: 40, dof: [0.006, 0.008], t0: sw });
 }, { trans: WHIP(1), over: (ctx, S, t) => {
   const sw = S.c('sweets', 3.6);
-  if (t < sw) { tag(ctx, 360, 260, 'This afternoon', 'time', tagIn(t, 0.2), { rot: -0.05 }); zNum(ctx, 1450, 300, '15', 0, (t - 1.2) / 0.4, { suffix: ' m', size: 96, under: 'TALL', rot: 0.04 }); }
+  if (t < sw) { tag(ctx, 360, 260, 'By lunchtime', 'time', tagIn(t, 0.2), { rot: -0.05 }); zNum(ctx, 1450, 300, '15', 0, (t - 1.2) / 0.4, { suffix: ' m', size: 96, under: 'TALL', rot: 0.04 }); }
   else { F.flash(ctx, 1 - (t - sw) / 0.15); tag(ctx, 360, 260, 'Teatime', 'time', tagIn(t, sw + 0.15), { rot: -0.05 }); zNum(ctx, 1450, 760, '1', 1, (t - sw - 0.4) / 0.4, { prefix: '£', size: 96, under: 'A BAG OF SWEETS', rot: -0.03 }); }
 } });
 sfx('thump', at('o_tease', null, 0.9), -22, { a: { f0: 70, f1: 40, d: 0.5 } }); sfx('whoosh', at('o_tease', 'sweets', -0.15), -25, { a: { d: 0.3, lo: 600, hi: 6000 } });
@@ -206,8 +206,8 @@ shot('r_new', CL, (S, t) => {
 }, { trans: FADE(0.5), grade: 'memory', gamt: 0.45, over: (ctx, S, t) => {
   const cn = S.c('counted', 1.6), bf = S.c('before', 4.6);
   tag(ctx, 360, 250, 'Zero', 'fact', tagIn(t, 0.2), { rot: -0.05 });
-  tag(ctx, 1450, 260, 'Counting: 1000s of years', 'time', tagIn(t, cn + 0.3), { rot: 0.04 });
-  if (t > bf) tag(ctx, 1450, 400, 'Sums with zero: later', 'problem', tagIn(t, bf + 0.4), { rot: -0.04 });
+  tag(ctx, 1330, 260, 'Counting: 1000s of years', 'time', tagIn(t, cn + 0.3), { rot: 0.04 });
+  if (t > bf) tag(ctx, 1330, 400, 'Sums with zero: later', 'problem', tagIn(t, bf + 0.4), { rot: -0.04 });
 } });
 for (let i = 0; i < 6; i++) sfx('scribble', at('r_new', 'counted', 0.2 + i * 0.25), -32, { seed: 300 + i, a: { d: 0.1 } });
 sfx('scribble', at('r_new', 'before', 0.1), -28, { seed: 307, a: { d: 0.4 } });

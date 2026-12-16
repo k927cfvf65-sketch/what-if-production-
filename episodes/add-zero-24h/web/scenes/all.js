@@ -7,7 +7,7 @@ SPEAKERS.you = { label: 'YOU', col: '#C23A28', thinkLabel: 'YOU THINK' };
 const S0 = (id, off = 0) => START(id) + off, CU = (id, c, off = 0) => CUE(id, c, START(id)) + off;
 
 // time left on the power (24:00 minus the clock) at story points
-const LEFT = [[CU('o_24', 'slept', 0.5), '17:00'], [S0('w_walk', 0.3), '15:40'], [S0('c_test', 0.3), '15:00'], [S0('c_break', 0.3), '13:20'],
+const LEFT = [[S0('o_24', 1.75), '17:00'], [S0('w_walk', 0.3), '15:40'], [S0('c_test', 0.3), '15:00'], [S0('c_break', 0.3), '13:20'],
   [S0('l_chips', 0.3), '11:30'], [S0('p_pe', 0.3), '10:45'], [S0('m_still', 0.3), '08:30'], [S0('e_home', 0.3), '05:00'], [S0('n_cards', 0.3), '03:40'],
   [S0('n_where', 0.1), '02:00'], [S0('z_bed', 0.3), '00:01'], [S0('z_click', 0.35), '00:00']];
 // every zero added (the tally only goes up; taking one off is not a new zero)
@@ -23,7 +23,7 @@ for (const e of ev) { if (e.left) left = e.left; if (e.z !== undefined) zs = e.z
 window.ZERO_COUNT = (T) => { let n = 0; for (const [t, v] of ZEROS) if (T >= t) n = v; return n; };
 
 // when the plate is up: each time-of-day change, and a moment round every new zero (merged so windows never overlap)
-let show = [[CU('o_24', 'slept', 0.2), S0('o_tease', 0.4)], [S0('w_walk', 0.1), S0('w_walk', 3.4)], [S0('c_test', 0.1), S0('c_test', 3.4)],
+let show = [[S0('o_24', 1.3), S0('o_tease', 0.4)], [S0('w_walk', 0.1), S0('w_walk', 3.4)], [S0('c_test', 0.1), S0('c_test', 3.4)],
   [S0('c_break', 0.1), S0('c_break', 2.6)], [S0('l_chips', 0.1), CU('l_slide', 'table', 0)], [S0('p_pe', 0.1), S0('p_pe', 3.4)], [S0('m_still', 0.1), S0('m_still', 3.2)],
   [S0('m_more', 0.0), CU('m_long', 'wallet', 0)], [S0('m_all', 0.1), S0('m_shop', 0.5)],
   [S0('e_home', 0.1), S0('e_home', 3.4)], [S0('n_cards', 0.1), S0('n_cards', 3.0)], [S0('n_clock', 0.6), S0('n_snow', 1.0)], [S0('n_where', 0.0), S0('n_keep', 0.6)],

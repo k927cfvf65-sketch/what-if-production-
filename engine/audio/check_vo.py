@@ -21,7 +21,7 @@ from pocketsphinx import Decoder, get_model_path
 
 MODEL = os.path.join(get_model_path(), 'en-us')
 HMM = os.path.join(MODEL, 'en-us')
-EXTRA_PRON = {'maths': 'M AE TH S', 'hoodie': 'HH UH D IY', "nana's": 'N AE N AH Z', 'nana': 'N AE N AH'}
+EXTRA_PRON = {'maths': 'M AE TH S', 'brahmagupta': 'B R AA M AH G UH P T AH', 'pe': 'P IY IY', 'teatime': 'T IY T AY M', 'hoodie': 'HH UH D IY', "nana's": 'N AE N AH Z', 'nana': 'N AE N AH'}
 
 
 def norm_words(text):

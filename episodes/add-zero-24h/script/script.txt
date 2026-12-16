@@ -17,8 +17,8 @@
 [o_again] You put it down. <pick> You pick it up again. <still> Still fifty.
 [o_rules] Here's how it works. <look> Look at anything with a number, <think> think "zero", <end> and it gets one more zero on the end.
 [o_off] You can take your zeros off again. <midnight> And at midnight, every zero you added disappears.
-[o_24] The power lasts twenty four hours, <midnight> from midnight to midnight. <slept> You slept through the first seven.
-[o_tease] By the afternoon, you'll be fifteen metres tall. <sweets> By teatime, a bag of sweets will cost ten pounds.
+[o_24] You've got twenty four hours. |0.5|
+[o_tease] By lunchtime, you'll be fifteen metres tall. <sweets> By teatime, a bag of sweets will cost ten pounds.
 [o_q] So what would you add a zero to first?
 # == THE ZERO
 [r_new] Zero is newer than you'd think. <counted> People were counting for thousands of years <before> before anyone wrote down how to do sums with it.
