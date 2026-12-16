@@ -355,10 +355,10 @@ export function streetSet() {
   bld(0, 4.4, 4.2, '#8a5a48'); bld(-5, 5.2, 5.0, '#a8765a'); bld(5.4, 4.2, 4.6, '#c9a27a'); bld(9.8, 4.4, 4.4, '#9a6e58'); bld(-10, 4.8, 4.8, '#b48a68');
   // shop window glow + sign
   o.shopWin = new THREE.Mesh(new THREE.PlaneGeometry(2.6, 1.6), new THREE.MeshBasicMaterial({ toneMapped: false, color: C3('#ffffff').multiplyScalar(1.6), map: tex('shopwin', 640, 400, (x, w, h) => {
-    x.fillStyle = '#f3c97a'; x.fillRect(0, 0, w, h); const r = mulberry(6);
-    for (let s = 0; s < 3; s++) for (let i = 0; i < 9; i++) { x.fillStyle = ['#7a3a5a', '#2E4A7A', '#3f6b4a', '#8a5a2a', '#5a2a3a'][Math.floor(r() * 5)]; x.fillRect(40 + i * 64, 90 + s * 110, 50, 80); x.fillStyle = 'rgba(255,230,150,0.6)'; x.fillRect(48 + i * 64, 110 + s * 110, 34, 8); }
-    x.fillStyle = '#fff'; x.beginPath(); x.arc(w - 70, 60, 42, 0, TAU); x.fill(); x.strokeStyle = '#222'; x.lineWidth = 6; x.beginPath(); x.moveTo(w - 70, 60); x.lineTo(w - 70, 26); x.moveTo(w - 70, 60); x.lineTo(w - 76, 28); x.stroke();
-    x.fillStyle = '#C9473A'; x.fillRect(30, 18, 360, 50); x.fillStyle = '#fff'; x.font = '900 34px Montserrat'; x.fillText('FRESH BREAD', 42, 56);
+    x.fillStyle = '#f6d9a0'; x.fillRect(0, 0, w, h); const r = mulberry(16), cols = ['#C9473A', '#E0A93A', '#4E9A62', '#4F86C6', '#b8506a', '#7a5aa8'];
+    for (let s = 0; s < 2; s++) for (let i = 0; i < 6; i++) { const cx = 70 + i * 100, cy = 170 + s * 140; x.fillStyle = 'rgba(255,255,255,0.55)'; x.fillRect(cx - 34, cy - 50, 68, 100);
+      for (let k = 0; k < 14; k++) { x.fillStyle = cols[Math.floor(r() * 6)]; x.beginPath(); x.arc(cx - 22 + r() * 44, cy - 30 + r() * 72, 9, 0, TAU); x.fill(); } x.fillStyle = '#8a6440'; x.fillRect(cx - 38, cy - 58, 76, 10); }
+    x.fillStyle = '#C9473A'; x.fillRect(30, 18, 230, 50); x.fillStyle = '#fff'; x.font = '900 34px Montserrat'; x.fillText('SWEETS', 42, 56);
   }) }));
   o.shopWin.position.set(0, 1.25, -2.99); scene.add(o.shopWin);
   const sign = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 0.45), new THREE.MeshBasicMaterial({ toneMapped: false, color: C3('#ffffff').multiplyScalar(1.3), map: tex('booksign', 512, 96, (x, w, h) => { x.fillStyle = '#2E4A7A'; x.fillRect(0, 0, w, h); x.fillStyle = '#F3E6CF'; x.font = '900 60px Montserrat'; x.textAlign = 'center'; x.fillText('CORNER SHOP', w / 2, 70); }) }));
