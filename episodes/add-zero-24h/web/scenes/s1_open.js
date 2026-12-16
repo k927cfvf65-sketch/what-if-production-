@@ -14,6 +14,8 @@ export function multi(first) {
 // ---------------------------------------------------------------- the kitchen for this episode
 // the teapot moves to the back of the table so the note, the pancakes and the phone have room in front of YOU
 KI.table.children.forEach(ch => { if (ch.isGroup && Math.abs(ch.position.x - 0.42) < 0.01 && Math.abs(ch.position.z - 0.18) < 0.01) ch.position.set(-0.32, 0.78, -0.38); });
+// the old dated wall calendar from another episode comes down
+KI.scene.children.forEach(ch => { if (Math.abs(ch.position.x - 1.55) < 0.01 && Math.abs(ch.position.y - 1.75) < 0.01 && Math.abs(ch.position.z + 2.19) < 0.01) ch.visible = false; });
 export const KSEAT = [0.95, 0.11, 0.35], KSEAT_RY = -Math.PI / 2 - 0.3;
 export const NANA = [0.15, 0.11, -0.66];
 export const MUMC = [-0.62, 0, -1.42];                     // Mum at the counter, facing it
