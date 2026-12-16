@@ -466,8 +466,8 @@ export function pigeon() {
   g.add(at(shadowy(sph(0.05, mat('#6f8a8f', 0.5), 14, 10)), 0, 0.07, 0.09));
   g.add(at(sph(0.012, mat('#f2a33a', 0.3), 8, 6), 0.03, 0.085, 0.125)); g.add(at(sph(0.012, mat('#f2a33a', 0.3), 8, 6), -0.03, 0.085, 0.125));
   const beak = at(cyl(0.004, 0.012, 0.035, mat('#3a3a40', 0.5), 8), 0, 0.065, 0.145); beak.rotation.x = Math.PI / 2; g.add(beak);
-  g.wings = [-1, 1].map(sd => { const w = new THREE.Group(); w.position.set(sd * 0.05, 0.02, 0); const m = shadowy(box(0.16, 0.012, 0.11, dark, 0.005)); m.position.x = sd * 0.08; w.add(m); g.add(w); return w; });
-  g.flap = (t) => g.wings.forEach((w, i) => (w.rotation.z = (i ? -1 : 1) * Math.sin(t * 14) * 0.7));
+  g.wings = [-1, 1].map(sd => { const w = new THREE.Group(); w.position.set(sd * 0.055, 0.03, -0.01); const m = shadowy(sph(0.1, dark, 14, 8)); m.scale.set(0.95, 0.08, 0.5); m.position.x = sd * 0.09; w.add(m); g.add(w); return w; });
+  g.flap = (t) => g.wings.forEach((w, i) => (w.rotation.z = (i ? -1 : 1) * (0.15 + Math.sin(t * 12) * 0.35)));
   return g;
 }
 export function duck(seed = 0) {

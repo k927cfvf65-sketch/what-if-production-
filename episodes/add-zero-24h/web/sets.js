@@ -751,9 +751,8 @@ export function fieldSet() {
     x.fillStyle = 'rgba(255,255,255,0.9)'; for (const [cx, cy, k] of [[0.12, 0.25, 1], [0.38, 0.14, 1.3], [0.66, 0.3, 0.9], [0.88, 0.18, 1.1]]) { const X = cx * w, Y = cy * h, R = 30 * k; x.beginPath(); x.arc(X, Y, R, 0, TAU); x.arc(X + R, Y + 8, R * 0.8, 0, TAU); x.arc(X - R, Y + 10, R * 0.7, 0, TAU); x.fill(); }
     const r2 = mulberry(8); x.fillStyle = '#8fae86'; for (let i = 0; i < 40; i++) { x.beginPath(); x.arc(i * 27 + r2() * 12, h - 6 + r2() * 4, 14 + r2() * 12, 0, TAU); x.fill(); }
   });
-  const sky = new THREE.Mesh(new THREE.PlaneGeometry(240, 80), new THREE.MeshBasicMaterial({ map: fsky })); sky.position.set(0, 39.5, -59); scene.add(sky);
-  const skyL = sky.clone(); skyL.rotation.y = Math.PI / 2; skyL.position.set(-59, 39.5, 0); scene.add(skyL);
-  const skyR = sky.clone(); skyR.rotation.y = -Math.PI / 2; skyR.position.set(59, 39.5, 0); scene.add(skyR);
+  fsky.wrapS = THREE.RepeatWrapping; fsky.repeat.set(4, 1);
+  const sky = new THREE.Mesh(new THREE.CylinderGeometry(52, 52, 80, 64, 1, true), new THREE.MeshBasicMaterial({ map: fsky, side: THREE.BackSide })); sky.position.set(0, 39.5, -4); scene.add(sky);
   // the growth chart on its stand (a 2 m board, 1 cm marks), by the PE teacher
   const L = PR.liveTex(256, 1024);
   o.chart = new THREE.Group(); o.chart.position.set(1.4, 0, 1.2); o.chart.rotation.y = -0.35; scene.add(o.chart);
@@ -812,10 +811,10 @@ export function shopSet() {
   const jarM = new THREE.MeshStandardMaterial({ color: '#e8f2f6', transparent: true, opacity: 0.35, roughness: 0.05 });
   // counter on the right with the till
   const counter = new THREE.Group(); counter.position.set(1.7, 0, -0.6); scene.add(counter); o.counter = counter;
-  counter.add(at(shadowy(box(0.8, 1.0, 2.6, mat('#7a4f34', 0.55), 0.02)), 0, 0.5, 0));
-  counter.add(at(shadowy(box(0.9, 0.05, 2.7, mat('#d9c9a8', 0.35), 0.01)), 0, 1.02, 0));
-  for (let i = 0; i < 4; i++) { const j = new THREE.Group(); j.position.set(-0.22, 1.05, 0.62 + i * 0.17); counter.add(j); j.add(at(new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.2, 18), jarM), 0, 0.1, 0)); for (let k = 0; k < 14; k++) j.add(at(sph(0.016, mat(['#C9473A', '#E0A93A', '#4E9A62', '#4F86C6', '#b8506a'][(k + i) % 5], 0.25), 8, 6), (r() - 0.5) * 0.1, 0.02 + r() * 0.1, (r() - 0.5) * 0.1)); j.add(at(cyl(0.08, 0.08, 0.025, mat('#C9473A', 0.5), 18), 0, 0.21, 0)); }
-  o.till = new THREE.Group(); o.till.position.set(-0.05, 1.045, -0.5); o.till.rotation.y = -Math.PI / 2; counter.add(o.till);
+  counter.add(at(shadowy(box(0.8, 0.82, 2.6, mat('#7a4f34', 0.55), 0.02)), 0, 0.41, 0));
+  counter.add(at(shadowy(box(0.9, 0.05, 2.7, mat('#d9c9a8', 0.35), 0.01)), 0, 0.845, 0));
+  for (let i = 0; i < 4; i++) { const j = new THREE.Group(); j.position.set(-0.22, 0.87, 0.62 + i * 0.17); counter.add(j); j.add(at(new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.2, 18), jarM), 0, 0.1, 0)); for (let k = 0; k < 14; k++) j.add(at(sph(0.016, mat(['#C9473A', '#E0A93A', '#4E9A62', '#4F86C6', '#b8506a'][(k + i) % 5], 0.25), 8, 6), (r() - 0.5) * 0.1, 0.02 + r() * 0.1, (r() - 0.5) * 0.1)); j.add(at(cyl(0.08, 0.08, 0.025, mat('#C9473A', 0.5), 18), 0, 0.21, 0)); }
+  o.till = new THREE.Group(); o.till.position.set(-0.05, 0.87, -0.5); o.till.rotation.y = -Math.PI / 2; counter.add(o.till);
   o.till.add(at(shadowy(box(0.36, 0.14, 0.3, mat('#3a3f48', 0.4), 0.02)), 0, 0.07, 0));
   o.till.add(at(shadowy(box(0.3, 0.04, 0.2, mat('#2a2d33', 0.5), 0.01)), 0, 0.16, 0.04));
   o.tillScreen = PR.readout({ w: 0.2, bg: '#0f2a1f', ink: '#7dff9a', body: '#2a2d33', text: '£1.00' }); o.tillScreen.position.set(0, 0.29, -0.08); o.tillScreen.rotation.x = -0.25; o.till.add(o.tillScreen);

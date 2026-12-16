@@ -45,8 +45,8 @@ shot('pv_shop', SH, (S) => {
 shot('pv_counter', SH, (S) => {
   SH.keeper.root.visible = true; SH.keeper.set({ pos: [2.35, 0, -0.5], ry: -Math.PI / 2 + 0.2, T: 3, pose: 'cross', face: 'smug' });
   SH.setPrice('£10'); SH.tillScreen.setText('£10.00');
-  SH.queue[0].root.visible = true; SH.queue[0].set({ pos: [0.85, 0, -0.35], ry: Math.PI / 2 + 0.2, T: 3, pose: 'hold', face: 'shocked' });
-  return C(S, { p: [0.15, 1.45, 1.2], l: [2.4, 1.45, -0.6], f: 40, dof: [0.006, 0.008] });
+  SH.queue[0].root.visible = true; SH.queue[0].set({ pos: [0.95, 0, -0.1], ry: Math.PI / 2 - 0.1, T: 3, pose: 'hold', face: 'shocked' });
+  return C(S, { p: [0.35, 1.5, -1.05], l: [2.4, 1.4, -0.4], f: 40, dof: [0.006, 0.008] });
 });
 
 // ---------------------------------------------------------------- props on the kitchen table
