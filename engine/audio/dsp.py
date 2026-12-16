@@ -232,6 +232,35 @@ def beep(f=2600, d=0.09):
     return np.sign(np.sin(2 * np.pi * f * t)) * 0.12 * fade(np.ones(len(t)), 0.003, 0.01)
 
 
+
+def twinkle(seed=13, down=0):
+    """Small sparkle: a quick run of soft bell pings, rising (or falling with down=1). The gold zero sound."""
+    r = rng(seed)
+    n_p = int(r.integers(5, 8))
+    base = np.geomspace(1700, 4200, n_p) * r.uniform(0.94, 1.06)
+    if down:
+        base = base[::-1]
+    gap = r.uniform(0.026, 0.038)
+    out = np.zeros(secs(gap * n_p + 0.3))
+    for i, f in enumerate(base):
+        t = t_(r.uniform(0.09, 0.16))
+        ping = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t / 0.02)) * np.exp(-t / 0.045)
+        a = secs(i * gap)
+        out[a:a + len(ping)] += ping * (0.55 + 0.45 * (i / max(1, n_p - 1) if not down else 1 - i / max(1, n_p - 1)))
+    return fade(out, 0.002, 0.03) * 0.22
+
+
+def deflate(d=1.2, seed=14):
+    """A balloon going down: a reedy squeal falling in pitch with a wobble, plus a breath of air."""
+    r = rng(seed)
+    t = t_(d)
+    f = np.interp(t, [0, d], [560, 170]) * (1 + 0.06 * np.sin(2 * np.pi * 7.5 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    reed = sum(np.sin(k * ph) / k for k in range(1, 7))
+    air = bp(r.standard_normal(len(t)), 800, 4000) * 0.25
+    e = np.interp(t, [0, 0.04, d * 0.75, d], [0, 1, 0.7, 0]) ** 1.2
+    return lp(reed * 0.6 + air, 3500) * e * 0.35
+
 # ---------------------------------------------------------------- music
 NOTE = {'C': 0, 'C#': 1, 'Db': 1, 'D': 2, 'D#': 3, 'Eb': 3, 'E': 4, 'F': 5, 'F#': 6, 'Gb': 6, 'G': 7, 'G#': 8, 'Ab': 8, 'A': 9, 'A#': 10, 'Bb': 10, 'B': 11}
 

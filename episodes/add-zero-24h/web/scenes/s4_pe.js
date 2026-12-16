@@ -187,4 +187,4 @@ shot('p_off', FI, (S, t) => {
   if (t > fs) tag(ctx, 380, 300, 'Fast', 'time', tagIn(t, fs), { rot: -0.05 });
   if (t > bs) tag(ctx, 1460, 470, 'Best PE lesson ever', 'fact', tagIn(t, bs + 0.3), { rot: -0.04 });
 } });
-zoffsfx(at('p_off', null, 0.35), -22, 870); sfx('whoosh', at('p_off', null, 0.3), -22, { a: { d: 0.6, lo: 1500, hi: 200 } });
+zoffsfx(at('p_off', null, 0.35), -22, 870); sfx('whoosh', at('p_off', null, 0.3), -22, { a: { d: 0.6, lo: 200, hi: 1500, peak: 0.2 } });
