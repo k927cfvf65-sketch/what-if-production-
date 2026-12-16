@@ -1,0 +1,21 @@
+HOW TO RECORD — What If You Could Add a Zero to Anything for 24 Hours?
+Same setup as last time: Gemini speech in AI Studio, Single speaker.
+
+1. NARRATOR (voice: Charon, the same as the last two episodes)
+   Easiest: three generations, one per part. Each is about two and a half to three minutes.
+     gemini_prompts/NARRATOR_PART_1_full_prompt.txt
+     gemini_prompts/NARRATOR_PART_2_full_prompt.txt
+     gemini_prompts/NARRATOR_PART_3_full_prompt.txt
+   Paste the whole file into the text box. The notes at the top tell Gemini how to read it; only the TRANSCRIPT is spoken.
+   If the prompt is too long for the box, put gemini_prompts/SHORT_STYLE_for_style_box.txt in the style box and paste only
+   the matching voiceover_NARRATOR_PART_N_PASTE_INTO_ELEVENLABS.txt file into the text box instead.
+   There is also a one-go version (gemini_prompts/NARRATOR_ALL_PARTS_one_prompt.txt, about eight minutes), but the three parts are safer.
+
+2. CHARACTERS (Mum, Nana, Theo, the maths teacher)
+   voiceover_CHARACTERS_GEMINI.txt: one generation per character. Seven short lines in total.
+
+3. Send me the files (WAV is best, MP3 is fine). Tell me which is which, or just send them in order.
+   I'll check every word against the script before I time anything.
+
+The words must stay exactly as written, because I line the pictures up with them. If Gemini skips or changes a sentence,
+regenerate that part. If one part keeps stopping early, tell me where and I'll split it smaller.

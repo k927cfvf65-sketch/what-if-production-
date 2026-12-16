@@ -1,0 +1,112 @@
+# Marked narration script — words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence (dead-air beats 0.4–0.8 s, end card only longer)
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# <say_x> starts a line said out loud by character x. It ends at the next shot or cue.
+# VOICES (same plan as read-minds-24h): the owner's narrator take reads everything EXCEPT the quoted <say_x> lines of
+#   mum, nana, theo and teacher (paste files voiceover_NARRATOR_PART_N). Those 7 lines are separate clips in vo/characters/,
+#   in script order, placed right after the narrator words before them.
+# Cast: YOU (red hoodie, 12) · MUM (terracotta jumper, ponytail) · NANA JUNE (sage cardigan, round glasses, white bun) ·
+#   THEO (blue hoodie, backwards cap) · the maths teacher (tweed jacket, tie) · the shopkeeper (new extra) · classmates (extras).
+# Counter plates: TIME LEFT flip clock (HH:MM) running down to 00:00 at midnight, and a ZEROS ADDED tally.
+# Recurring props: the five pound note, the pancake plate, Nana's step counter, the holiday countdown, the glowing zero.
+# Theme line: a zero doesn't make things better. It makes them bigger.
+# == COLD OPEN
+[o_wake] It's Friday morning. <pocket> Pocket money day.
+[o_note] There's a five pound note on the kitchen table. <pick> You pick it up, <zero> and a zero appears on the end.
+[o_fifty] Fifty pounds. |0.4|
+[o_again] You put it down. <pick> You pick it up again. <still> Still fifty.
+[o_rules] Here's how it works. <look> Look at anything with a number, <think> think "zero", <end> and it gets one more zero on the end.
+[o_off] You can take your zeros off again. <midnight> And at midnight, every zero you added disappears.
+[o_24] You've got twenty four hours.
+[o_tease] By lunchtime, you'll be fifteen metres tall. <sweets> By teatime, a bag of sweets will cost ten pounds.
+[o_q] So what would you add a zero to first?
+# == THE ZERO
+[r_new] Zero is newer than you'd think. <counted> People were counting for thousands of years <before> before anyone wrote down how to do sums with it.
+[r_628] That happened in India, in {628|six hundred and twenty eight}, <book> in a book by a mathematician called Brahmagupta.
+[r_rules] He wrote that a number plus zero stays the same, <times> and a number times zero is zero.
+[r_ten] Adding a zero is so powerful because we count in tens. <ten> Every zero on the end makes a number ten times bigger. <fingers> We probably count in tens because we've got ten fingers.
+[r_yours] Brahmagupta never wrote a rule for sticking a zero on the end of your pocket money. <that> That one's yours.
+# == HOME
+[h_mum] Mum is making pancakes. <three> Three of them, <every> like every Friday.
+[h_thirty] You look at the plate and think, zero. <now> Now there are thirty.
+[h_stare] Mum stares at the plate. <say_mum> "Did I make thirty pancakes?"
+[h_eat] You eat four. <freezer> Twenty six go in the freezer.
+[h_nana] Nana June is doing her morning walk. <round> Round the kitchen. <steps> Her step counter says one thousand.
+[h_add] You add a zero. <say_nana> "Ten thousand steps! And I've only been to the kettle."
+[h_phone] Your phone is on ten percent. <not> Not any more. <hundred> One hundred percent.
+[h_best] This is the best power in the world. <so> So far.
+# == THE WALK TO SCHOOL
+[w_walk] School is a twenty minute walk, <late> and you're late.
+[w_cold] Your phone says it's two degrees outside. <twenty> You make it twenty. <coats> The whole street takes its coats off. <ducks> The ducks look very confused.
+[w_watch] Your watch says you're walking at five kilometres an hour. <fifty> You make it fifty.
+[w_fast] You get to school in two minutes. <hair> Your hair gets there a bit later.
+[w_real] That's faster than any human has ever run. <sprinter> The fastest sprinter ever measured hit about forty four kilometres an hour, <berlin> in Berlin, in {2009|two thousand and nine}.
+[w_theo] Theo is at the gate. <tell> You tell him everything. <believe> He doesn't believe you.
+[w_sweets] So you look at the two sweets in his hand. <twenty> Now there are twenty.
+[w_ok] <say_theo> "Okay. I believe you."
+[w_ideas] Theo has ideas. <bad> They're all bad.
+[w_age] He wants you to add a zero to your age, <drive> so you can drive. <120> You'd be a hundred and twenty. <oldest> That's only two years younger than the oldest person ever recorded.
+[w_goals] Then he wants you to add a zero to the goals he's scored this season. <zero> He's scored zero. <still> Zero with a zero on the end is still zero.
+# == THE MATHS TEST
+[c_test] First lesson is a maths test. <six> You get six out of ten.
+[c_sixty] You add a zero. <sixty> Sixty out of ten.
+[c_teacher] Your teacher holds it up to the light. <say_teacher> "Sixty... out of ten?"
+[c_marks] He marks it three times. <head> Then he takes it to the head teacher.
+[c_mystery] Sixty out of ten isn't a good score. <mystery> It's a mystery.
+[c_off] You take the zero off. <never> Six out of ten has never looked so good.
+[c_break] At break, Theo has another idea. <say_theo> "Add a zero to the days until the holidays."
+[c_board] There's a countdown on the classroom wall. <forty> Forty days to go. <add> You add a zero.
+[c_400] Four hundred days to go. |0.5| <balloon> Theo makes a noise like a balloon going down.
+[c_lesson] A zero doesn't make things better. <bigger> It just makes them bigger.
+# == LUNCH
+[l_chips] At lunch, you get ten chips. <hundred> Obviously, you make it a hundred. <thousand> Then a thousand.
+[l_slide] The chips slide off your plate, <table> across the table, <floor> and onto the floor. <sighs> The dinner lady sighs. <worse> She's seen worse.
+[l_sick] You eat about sixty. <after> You feel sick all afternoon.
+# == PE
+[p_pe] After lunch, it's PE, out on the field. <measure> Everyone gets measured for the growth chart.
+[p_150] You're one metre fifty. <dare> Theo dares you.
+[p_15] So you add a zero. <fifteen> Fifteen metres.
+[p_tall] You're as tall as a five storey building. <house> You can see your house from here. <roof> You can see the school roof, <balls> and three footballs nobody ever got back. <pigeon> A pigeon flies past at eye level. <impressed> It doesn't look impressed.
+[p_whistle] The PE teacher drops his whistle.
+[p_shake] Then your knees start to shake.
+[p_1638] Galileo worked out why, in {1638|sixteen thirty eight}. <ten> Make something ten times taller, <hundred> and its bones get about a hundred times stronger. <thousand> But it gets a thousand times heavier.
+[p_legs] Your legs can't hold you. <giants> It's why real giants don't exist.
+[p_1940] The tallest person ever measured was two point seven two metres, <back> back in {1940|nineteen forty}. <braces> Even he needed leg braces to walk.
+[p_off] You take the zero off. <fast> Fast. <best> Theo says it's the best PE lesson ever.
+# == THE MONEY
+[m_still] After school, you've still got your fifty pounds. <more> You want more.
+[m_more] Five hundred. <thousand> Five thousand. <fifty> Fifty thousand.
+[m_long] Every zero makes the note a little bit longer. <wallet> At fifty thousand, it doesn't fit in your wallet.
+[m_idea] Then you have an even bigger idea. <why> Why stop at you?
+[m_all] You add a zero to everyone's pocket money. <whole> The whole school.
+[m_shop] Three hundred kids run to the corner shop. <want> They all want sweets. <queue> The queue goes round the corner.
+[m_prices] The shopkeeper looks at all that money, <changes> and changes the prices. <one> A bag of sweets used to cost one pound. <ten> Now it costs ten.
+[m_same] Everyone has ten times more money. <exactly> And they can buy exactly the same amount of sweets.
+[m_name] When there's lots more money but the same amount of stuff, <up> prices go up. <inflation> It's called inflation.
+[m_1923] It really happened. <germany> In Germany, in {1923|nineteen twenty three}, prices rose and rose. <bread> By the end of the year, a loaf of bread cost two hundred billion marks.
+[m_2009] And in {2009|two thousand and nine}, Zimbabwe brought out a one hundred trillion dollar note. <fourteen> That's a one with fourteen zeros.
+[m_bigger] More zeros didn't make anyone richer. <numbers> They just made the numbers bigger.
+[m_back] So you take every zero back off. <yours> Even yours. <grumble> The shopkeeper puts the prices back. <happy> He is not happy about it.
+[m_walk] You walk home with five pounds. <feels> It feels like a lot more.
+# == THE EVENING
+[e_home] Mum gets home from work at seven. <since> She's been up since six. <eyes> She sits down and closes her eyes for a second.
+[e_pay] You think about adding a zero to her pay. <remember> Then you remember the sweets.
+[e_wash] So you do the washing up instead. <no> No zeros needed.
+[e_mum] <say_mum> "Who are you, and what have you done with my child?"
+# == NANA'S MINUTES
+[n_cards] Nana wants a game of cards before bed. <ten> Mum says ten more minutes.
+[n_clock] You look at the clock, <think> and you think, zero. <hundred> A hundred minutes.
+[n_snow] Nana tells you about the first time she saw snow. <grandad> About Grandad, and the dance where they met. <feet> He stood on her feet all night. <glasses> She laughs so much she has to take her glasses off. <stories> Stories you've never heard before.
+[n_where] <say_nana> "Where did the time go?"
+[n_keep] Of all the zeros you added today, <only> it's the only one you'd keep. |0.6|
+# == MIDNIGHT
+[z_bed] At eleven fifty nine, you're lying in bed.
+[z_click] Then the clock clicks over to midnight. |0.6|
+[z_gone] Every zero disappears. <pancakes> Twenty six pancakes vanish from the freezer. <steps> Nana's ten thousand steps go back to one thousand. <phone> Your phone goes back to ten percent. <cold> Outside, it's two degrees again.
+[z_but] But the hundred minutes with Nana? <happened> Those already happened. <nobody> Nobody can take those back. |0.6|
+# == THE ENDING
+[f_day] For one day, you could make anything bigger.
+[f_list] Bigger money just made bigger prices. <taller> A bigger you just made wobbly knees. <score> A bigger score was just a bigger mystery. <chips> And a thousand chips just made you feel sick.
+[f_notice] Most things don't need a zero. <someone> They just need someone to notice.
+[f_time] The only zero that really mattered <added> was the one you added to time with someone you love.
+[f_q] So if you could add a zero to one thing in your life, <what> what would it be? <tell> Tell me in the comments. |1.5|

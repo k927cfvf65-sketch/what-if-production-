@@ -1,0 +1,25 @@
+SOURCES — What If You Could Add a Zero to Anything for 24 Hours? (checked 16 Dec 2026; figures rounded)
+
+The story (you, Mum, Nana June, Theo, the maths teacher, the shopkeeper, the power and everything it touches) is fiction. Everything below is real.
+
+Zero as a number, 628: Brahmagupta, Brahmasphutasiddhanta ("The Opening of the Universe"), written in India in 628 CE. It is the earliest known text to treat zero as a number in its own right, with rules for sums: a number plus or minus zero is unchanged, and a number times zero is zero (MacTutor History of Mathematics, University of St Andrews, "Brahmagupta"; Encyclopaedia Britannica, "Brahmagupta"). Zero as a placeholder (Babylonian) and the circle symbol are older, so the script says "before anyone wrote down how to do sums with it", not that he invented zero. His rules for dividing by zero were wrong; the script does not use them.
+
+Counting in tens and ten fingers: the decimal system is generally thought to come from counting on ten fingers; it is a likely explanation, not a proven one, so the script says "probably" (Wikipedia, "Decimal" and "10"; other cultures used base 20, such as the Maya, and base 60, such as the Babylonians).
+
+The fastest sprinter ever measured: 44.72 km/h, reached between 60 m and 80 m of the 100 m world record (9.58 s) at the World Championships in Berlin, 16 August 2009 (World Athletics / IAAF biomechanics report; Wikipedia, "Footspeed"; Guinness World Records). The script says "about forty four kilometres an hour" and does not name the runner; nothing about him is drawn. A normal walk is about 5 km/h.
+
+The oldest person ever recorded: 122 years and 164 days (born 21 February 1875 in Arles, France; died 4 August 1997), the greatest fully authenticated human age (Guinness World Records, "Oldest person ever"; Wikipedia, "List of the verified oldest people"). The script says "the oldest person ever recorded" and does not name her.
+
+Why giants can't exist, 1638: Galileo Galilei, Two New Sciences (Discorsi e dimostrazioni matematiche intorno a due nuove scienze), Leiden, 1638. A bone's strength depends on its cross-section (which grows with the square of its size) while its weight grows with its volume (the cube): ten times taller means about a hundred times stronger but a thousand times heavier. Galileo concluded that a giant's bones would break unless they were made of something stronger or were much thicker (the square-cube law; Scientific American, "388 Years Ago Galileo Worked Out Why Human Giants Can't Exist"; The MIT Press Reader, "Why Human Giants Defy the Laws of Physics").
+
+The tallest person ever measured: 2.72 m (8 ft 11.1 in), measured on 27 June 1940. He wore leg braces and used a walking stick to walk (Guinness World Records, "Tallest man ever"). The script does not name him and nothing about him is drawn.
+
+Germany, 1923: during the hyperinflation in the Weimar Republic, a loaf of bread in Berlin that cost about 160 marks at the end of 1922 cost about 200,000,000,000 (two hundred billion) marks by late 1923; in November 1923 one US dollar was worth about 4.2 trillion marks (Wikipedia, "Hyperinflation in the Weimar Republic"; German Bundestag, "Hyperinflation" in its 100 years of Weimar series; Historisches Lexikon Bayerns, "Inflation, 1914-1923"). Sources give different bread prices for different weeks and cities; the script uses the widely cited 200 billion.
+
+Zimbabwe, 2009: the Reserve Bank of Zimbabwe issued a 100 trillion Zimbabwe dollar note (100,000,000,000,000: a one with fourteen zeros) on 16 January 2009, alongside 10, 20 and 50 trillion notes. The notes are dated 2008 (Wikipedia, "Zimbabwean one hundred trillion dollar note"; Smithsonian National Museum of American History, object nmah_1694052; RNZ, 17 January 2009). The script says "brought out".
+
+Inflation: when there is much more money but the same amount of goods, prices rise. The corner-shop scene is a simplified story of this, not a real event.
+
+Things the script makes up for the story and does not claim as fact: the power, the pancakes, Nana's step counter, the weather, the 40-day countdown, the chips, the five storey kid, three hundred kids at the shop, and the sweet prices.
+
+No real person is shown. Brahmagupta and Galileo are named as historical figures and appear only as names on fact cards (no portraits). The sprinter and the tallest and oldest people are not named or drawn.

@@ -1,0 +1,32 @@
+CHARACTER LINES FOR GEMINI — What If You Could Add a Zero to Anything for 24 Hours?
+One generation per character, Single speaker, in AI Studio. Paste the style prompt into the style box and the lines into the text box.
+Mum, Nana, Theo and the teacher use the same voices as last episode, so they sound like the same people.
+This time every line is said OUT LOUD (no thoughts), so record them as normal speech, a natural distance from the microphone.
+One file per character is fine. I cut the lines apart myself.
+
+=== MUM ===  voice: Aoede (backup: Kore)
+Style prompt:
+Speak as Mum, a cheerful, busy British mum in her forties. The first line is baffled, staring at a plate of pancakes she doesn't remember making: slow and puzzled. The second line is tired but delighted, after a long day at work, when her child has done the washing up without being asked: warm, teasing and surprised, with a smile you can hear. Leave a two-second pause between lines.
+Lines:
+Did I make thirty pancakes?
+Who are you, and what have you done with my child?
+
+=== NANA ===  voice: Gacrux (backup: Sulafat)
+Style prompt:
+Speak as Nana June, a warm, funny British grandmother in her seventies. The first line is thrilled and proud, looking at her step counter, then dry and cheeky on the second half. The second line is soft and content, almost a sigh, at the end of a long, happy evening of cards and old stories with her grandchild. Leave a two-second pause between lines.
+Lines:
+Ten thousand steps! And I've only been to the kettle.
+Where did the time go?
+
+=== THEO ===  voice: Leda (backup: Fenrir)
+Style prompt:
+Speak as Theo, a cheeky, funny twelve-year-old British boy, the class clown. The first line is said slowly, staring at a handful of sweets that just multiplied: stunned, then convinced. The second line is a whispered, excited, terrible idea at break time, very pleased with himself. Leave a two-second pause between lines.
+Lines:
+Okay. I believe you.
+Add a zero to the days until the holidays.
+
+=== THE MATHS TEACHER ===  voice: Algenib (backup: Iapetus)
+Style prompt:
+Speak as a British secondary-school maths teacher in his fifties, holding a test paper up to the light. Completely baffled, slow, with a long pause in the middle, as if he can't believe his own eyes.
+Line:
+Sixty... out of ten?
