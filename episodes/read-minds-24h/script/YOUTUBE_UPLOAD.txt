@@ -2,6 +2,8 @@ YOUTUBE UPLOAD SHEET — What If You Could Read Minds for 24 Hours? (prepared 15
 
 FILES
 - Video: build/read-minds-24h_final.mp4 (1920x1080, 60 fps, 8:33, 289 MiB; -14.1 LUFS, true peak -1.1 dBTP)
+- Thumbnails (1280x720): build/thumbnails/thumbnail_1_i_hear_everything.jpg, thumbnail_2_nana_cheats.jpg, thumbnail_3_his_secret.jpg
+  Use 1 as the main one; put all three in YouTube's "Test and compare" if it is offered on your channel.
 - Captions: build/read-minds-24h_captions_en.srt (from the exact word timings; thought lines are labelled, e.g. "MUM THINKS:")
 
 TITLE OPTIONS (pick one, or A/B test them)
