@@ -212,7 +212,7 @@ const FIN = {
     inkLines(ctx, SN.scene, { width: 5, crease: 2 });                // ink last, so no glow washes it out
     for (const P of [SN.you, SN.theo, SN.q[0]]) shine(ctx, P);
     goldZero(ctx, Math.min(z.x + 40, 1920 - 230), Math.max(z.y - 190, 240), 230, 9);
-    bigWords(ctx, 64, 70, [{ t: 'ADD A', size: 165, col: '#ffffff' }, { t: 'ZERO', size: 245, col: 'gold' }], { rot: -0.06 });
+    if (!window.NOTEXT) bigWords(ctx, 64, 70, [{ t: 'ADD A', size: 165, col: '#ffffff' }, { t: 'ZERO', size: 245, col: 'gold' }], { rot: -0.06 });
   },
   thumb_a: (ctx) => {
     punch(ctx, 1.35, 1.12, 1.0);
