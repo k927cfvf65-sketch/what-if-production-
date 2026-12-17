@@ -5,8 +5,8 @@ Mum's two lines appear as on-screen speech bubbles (no recording); everyone else
 
 FILES
 - Video: build/add-zero-24h_final.mp4 (1920x1080, 60 fps, H.264 + AAC 48 kHz, 7:47, 255 MiB)
-- Thumbnails (1280x720): build/thumbnails/thumbnail_1_15_metres_tall.jpg, thumbnail_2_50000_pocket_money.jpg, thumbnail_3_30_pancakes.jpg
-  Use 1 as the main one; put all three in YouTube's "Test and compare" if it is offered on your channel.
+- Thumbnails (1280x720): build/thumbnails/thumbnail_4_add_a_zero.jpg (bold outlined style), thumbnail_1_15_metres_tall.jpg, thumbnail_2_50000_pocket_money.jpg, thumbnail_3_30_pancakes.jpg
+  Use 4 as the main one; put up to three in YouTube's "Test and compare" if it is offered on your channel.
 - Captions: build/add-zero-24h_captions_en.srt (made from the exact word timings)
 
 TITLE OPTIONS (pick one, or A/B test them)

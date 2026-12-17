@@ -79,8 +79,61 @@ shot('thumb_c', KI, (S) => {
   return C(S, { p: [-0.35, 1.0, 1.45], l: [0.55, 1.05, 0.3], f: 38, dof: [0.006, 0.01] });
 }, { vig: 0 });
 
+// ---------------------------------------------------------------- D: ADD A ZERO (bold outlined style: night street, smug you with a
+// glowing gold zero, Theo and a classmate shocked and knee-deep in money). Ink outlines are inverted hulls on the cast.
+const INK = new THREE.MeshBasicMaterial({ color: '#07060a', side: THREE.BackSide });
+INK.onBeforeCompile = (sh) => { sh.vertexShader = sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  transformed += normalize(normal) * 0.022;'); };
+const inked = new Set();
+function inkOn(P, on) {
+  if (!inked.has(P)) {
+    const ms = []; P.root.traverse(o => { if (o.isMesh && !o.userData.ink && o.geometry && o.geometry.attributes.normal) ms.push(o); });
+    for (const o of ms) { const h = new THREE.Mesh(o.geometry, INK); h.userData.ink = true; h.castShadow = h.receiveShadow = false; h.visible = false; o.add(h); }
+    inked.add(P);
+  }
+  P.root.traverse(o => { if (o.userData.ink) o.visible = on; });
+}
+const LD = lightsFor(SN);
+pt(LD, '#ff4fd8', 9.0, [13.3, 1.7, -0.1], 5); pt(LD, '#4fc8ff', 7.0, [9.9, 1.9, -1.0], 6); pt(LD, '#ffd9a0', 5.0, [12.0, 1.6, 1.8], 5); pt(LD, '#ffb04f', 4.0, [10.9, 1.4, 0.7], 4);
+const NOTES = new THREE.Group(); SN.scene.add(NOTES); NOTES.visible = false;
+{
+  const proto = PR.banknote(); proto.setZeros(1, { lead: '5' });
+  const rnd = mulberry(4242);
+  for (let i = 0; i < 70; i++) {                                     // a heap of notes round the two kids' legs
+    const a = rnd() * TAU, r = Math.sqrt(rnd()) * 0.85, h = 0.14 + (1 - r / 0.85) * 0.42 * rnd();
+    const n = proto.clone(); n.position.set(11.0 + Math.cos(a) * r * 1.3, h, -0.4 + Math.sin(a) * r * 0.7);
+    n.rotation.set(-Math.PI / 2 + (rnd() - 0.5) * 1.2, (rnd() - 0.5) * 0.8, rnd() * TAU, 'YXZ'); n.scale.setScalar(2.2); NOTES.add(n);
+  }
+  for (let i = 0; i < 26; i++) {                                     // notes flying through the air
+    const n = proto.clone(); n.position.set(9.9 + rnd() * 3.2, 0.75 + rnd() * 1.5, -1.0 + rnd() * 1.5);
+    n.rotation.set(rnd() * TAU, rnd() * TAU, rnd() * TAU); n.scale.setScalar(2.0 + rnd() * 0.8); NOTES.add(n);
+  }
+}
+const DP = [12.15, 0.14, 0.55];
+shot('thumb_d', SN, (S) => {
+  SN.mood('night'); LD.visible = true; NOTES.visible = true; SN.winM.color.set('#ffa640').multiplyScalar(2.2);
+  SN.you.root.visible = true;
+  SN.you.set({ pos: DP, ry: angTo(DP, [12.1, 0, 2.2]) + 0.2, T: S.T, pose: { l: [0.65, 0.25, -1.7], r: [0.35, -2.35, -0.35] }, face: 'smug', headPitch: 0.08, headRoll: 0.08, headYaw: -0.15, look: { x: -0.25, y: 0.05 } });
+  const kids = [[SN.theo, [11.42, 0.14, -0.62], 'cheeks'], [SN.q[0], [10.9, 0.14, -1.1], 'cheeks']];
+  for (const [P, p, pose] of kids) { P.root.visible = true; P.set({ pos: p, ry: angTo(p, [11.85, 0, 3.2]) + 0.2, T: S.T, pose, face: 'shocked', headPitch: -0.1, look: { x: 0.2, y: 0 } }); }
+  for (const P of [SN.you, SN.theo, SN.q[0]]) inkOn(P, true);
+  return C(S, window.DBGCAM || { p: [11.85, 1.75, 3.2], l: [11.15, 0.8, -0.5], f: 30 });
+}, { vig: 0 });
 // ---------------------------------------------------------------- finishing per thumbnail
 const FIN = {
+  thumb_d: (ctx) => {
+    punch(ctx, 1.5, 1.14, 1.1);
+    // purple night glow at the top, pink rim haze behind you
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    let g = ctx.createLinearGradient(0, 0, 0, 620); g.addColorStop(0, 'rgba(120,40,190,0.55)'); g.addColorStop(1, 'rgba(120,40,190,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 620);
+    ctx.restore();
+    const h = headAt(SN.you); glow(ctx, h.x + 120, h.y - 40, 560, 'rgba(255,70,200,0.45)', 0.5);
+    // coloured light pools on the ground: pink under you, cyan by the money
+    glow(ctx, 1480, 1020, 620, 'rgba(255,60,190,0.8)', 0.75); glow(ctx, 760, 920, 620, 'rgba(60,190,255,0.7)', 0.65);
+    const hd = handsAt(SN.you, 1, [0, 0.0, 0.05]); const z = toScreen(hd);
+    vignette(ctx, 0.5);
+    goldZero(ctx, Math.min(z.x + 40, 1920 - 230), Math.max(z.y - 190, 240), 230, 9);
+    bigWords(ctx, 64, 70, [{ t: 'ADD A', size: 165, col: '#ffffff' }, { t: 'ZERO', size: 245, col: 'gold' }], { rot: -0.06 });
+  },
   thumb_a: (ctx) => {
     punch(ctx, 1.35, 1.12, 1.0);
     const h = headAt(FI.you); glow(ctx, h.x, h.y, 520, 'rgba(255,170,80,0.35)', 0.45);
@@ -105,8 +158,9 @@ const FIN = {
   },
 };
 window.renderThumb = (id) => {
-  for (const g of [LA, LB, LC]) g.visible = false;
-  BNOTE.visible = false;
+  for (const g of [LA, LB, LC, LD]) g.visible = false;
+  BNOTE.visible = false; NOTES.visible = false; SN.winM.color.set('#ffd27a').multiplyScalar(1.4);
+  for (const P of inked) inkOn(P, false);
   const ctx = document.getElementById('c').getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1920, 1080);
   SHOTS[id].draw(ctx, S0(id)); ctx.setTransform(1, 0, 0, 1, 0, 0);
