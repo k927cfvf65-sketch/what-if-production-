@@ -3,7 +3,7 @@ import { W3, THREE, V, C, CK, shot, WHIP, DISS, FADE, sfx, at, atW, place, tagIn
 import { BR, KI } from './world.js';
 import * as PR from '../props.js';
 import * as F from './fx2d.js';
-import { GOLD, headTop, headAt, think, thinkZero, zero, zNum, zsfx, zoffsfx, sparkles, DOODLE, doodle } from './zfx.js';
+import { GOLD, headTop, headAt, think, thinkZero, zero, zNum, zsfx, zoffsfx, sparkles, DOODLE, doodle, sayBubble } from './zfx.js';
 import { KSEAT, KSEAT_RY, NANA, TIMER, handsAt, youSeat, nanaSit, kidBed, BED } from './s1_open.js';
 const { mat, box, cyl } = W3;
 const grey = { fill: '#d5d9de', ink: '#5a6470' };
@@ -90,13 +90,14 @@ shot('e_mum', KI, (S, t) => {
   const sm = S.c('say_mum', 0.2), tk = talking(S, 'mum');
   eve();
   const MP = [-0.15, 0, -1.05];
-  KI.mum.root.visible = true; KI.mum.set({ pos: MP, ry: angTo(MP, SINK) - 0.15, T: S.T, pose: 'hips', face: 'confused', talk: tk, headPitch: -0.05, headRoll: -0.1, lids: 0.15 });
+  KI.mum.root.visible = true; KI.mum.set({ pos: MP, ry: angTo(MP, SINK) - 0.15, T: S.T, pose: 'hips', face: t < sm + 1.7 ? 'confused' : 'happy', talk: tk, headPitch: -0.05, headRoll: -0.1, lids: t < sm + 1.7 ? 0.15 : 0 });
   KI.you.root.visible = true; KI.you.set({ pos: SINK, ry: Math.PI - 1.9 * E.io2(clamp((t - 0.6) / 0.5)), T: S.T, pose: 'type', face: t < 1.0 ? 'surprised' : 'smug', headPitch: 0.0 });
   place(KI.scene, DISHES, [0.95, 0.91, -1.95], [0, 0, 0]);
   return C(S, { p: [1.65, 1.5, -0.25], p2: [1.6, 1.49, -0.32], l: [-0.15, 1.3, -1.05], f: 38, dof: [0.006, 0.008] });
 }, { trans: WHIP(-1), over: (ctx, S, t) => {
-  if (t > 0.3 && t < 1.4) think(ctx, KI.mum, '?', (t - 0.3) / 0.35, { dx: -170, dy: -80, r: 70, size: 80 });
+  sayBubble(ctx, S, t, KI.mum, { dx: -60, dy: -270, maxW: 640, size: 52 });  // Mum's line, shown as a speech bubble
 } });
+sfx('pop', at('e_mum', 'say_mum', -0.1), -27, { seed: 3702, a: { f0: 520, f1: 380, d: 0.06 } });
 
 // ======================================================================= CARDS WITH NANA
 shot('n_cards', KI, (S, t) => {

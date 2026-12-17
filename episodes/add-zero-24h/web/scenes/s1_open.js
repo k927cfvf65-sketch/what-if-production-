@@ -3,7 +3,7 @@ import { W3, THREE, V, C, CK, shot, WHIP, DISS, FADE, sfx, at, atW, place, tagIn
 import { BR, KI, CL, FI, SH } from './world.js';
 import * as PR from '../props.js';
 import * as F from './fx2d.js';
-import { GOLD, headTop, headAt, think, thinkZero, zero, zNum, dayRing, zsfx, zoffsfx, sparkles, DOODLE, doodle } from './zfx.js';
+import { GOLD, headTop, headAt, think, thinkZero, zero, zNum, dayRing, zsfx, zoffsfx, sparkles, DOODLE, doodle, sayBubble } from './zfx.js';
 const { mat, box, cyl } = W3;
 
 // ---------------------------------------------------------------- shared: a shot that cuts between two sets part-way
@@ -325,11 +325,14 @@ shot('h_stare', KI, (S, t) => {
     headPitch: t < sm ? 0.4 : 0.05, look: { x: 0, y: t < sm ? 0.5 : 0 }, headYaw: t > sm ? 0.45 : 0 });
   youSeat(S, { face: t < sm ? 'neutral' : 'smug', headYaw: 0.2, headPitch: 0.05, look: { x: -0.3, y: 0 } });
   place(KI.scene, PANCAKES, PAN_T, [0, 0, 0]); PANCAKES.setCount(30);
-  return C(S, { p: [0.45, 1.05, 1.75], p2: [0.4, 1.05, 1.6], l: [-0.15, 1.0, 0.4], f: 34, dof: [0.004, 0.006] });
+  // reverse angle from behind the pancake stack, so Mum faces us when her line comes up
+  return C(S, { p: [1.15, 1.4, -0.75], p2: [1.08, 1.37, -0.68], l: [-0.45, 1.1, 0.35], f: 34, dof: [0.004, 0.006] });
 }, { trans: DISS(0.25), over: (ctx, S, t) => {
-  if (t > 1.0 && t < S.c('say_mum', 1.9)) think(ctx, KI.mum, '?', (t - 1.0) / 0.4, { dx: -170, dy: -80, r: 70, size: 80 });
+  if (t > 1.0 && t < S.c('say_mum', 1.9) - 0.1) think(ctx, KI.mum, '?', (t - 1.0) / 0.4, { dx: -170, dy: -80, r: 70, size: 80 });
+  sayBubble(ctx, S, t, KI.mum, { dx: 300, dy: -150, size: 52 });    // Mum's line, shown as a speech bubble
 } });
 for (let i = 0; i < 3; i++) sfx('footstep', at('h_stare', null, 0.1 + i * 0.3), -30, { seed: 370 + i });
+sfx('pop', at('h_stare', 'say_mum', -0.1), -27, { seed: 3701, a: { f0: 520, f1: 380, d: 0.06 } });
 
 shot('h_eat', KI, (S, t) => {
   const fr = S.c('freezer', 1.7);

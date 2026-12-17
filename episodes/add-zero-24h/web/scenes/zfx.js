@@ -10,6 +10,15 @@ export const headTop = (P, up = 0.36) => toScreen(worldOf(P.headG, [0, up, 0]));
 export const headAt = (P, off = [0, 0, 0]) => toScreen(worldOf(P.headG, off));
 export const think = (ctx, P, content, p, o = {}) => F.bubbleAt(ctx, headTop(P, o.up ?? 0.36), content, p, o);
 // YOU thinking "zero": a thought bubble holding the gold zero
+// a line shown as a speech bubble (TIMELINE.bubbles: no recording). Draws the bubble of this shot from its start to the
+// end of the shot, tail at the speaker's head. Returns the bubble's local start time (or null).
+export function sayBubble(ctx, S, t, P, o = {}) {
+  const b = (window.TIMELINE.bubbles || []).find(x => x.shot === S.id);
+  if (!b) return null;
+  const s0 = b.s - S.start - 0.1, sp = (typeof SPEAKERS !== 'undefined' && SPEAKERS[b.sp]) || {};
+  F.speech(ctx, headAt(P, o.at || [0, 0.05, 0.3]), b.text, t - s0, { label: sp.label, col: sp.col, ...o });
+  return s0;
+}
 export const thinkZero = (ctx, P, p, o = {}) => think(ctx, P, (c, R) => zero(c, 0, 4, R * 0.95, 1, { glow: 0.5 }), p, { r: 92, dx: 170, dy: -120, ...o });
 
 // four-point sparkle

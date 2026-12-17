@@ -6,12 +6,15 @@
 Reads   episodes/<ep>/script/script.txt                     marked script ([shot] <cue> |pause| {SHOWN|spoken} <say_x>)
         episodes/<ep>/vo/align/narrator_*_words.json        narrator word timings (align_vo.py), in take order
         episodes/<ep>/vo/characters/lines.json + vo/align/char_*.json   character clips and their word timings
-Writes  episodes/<ep>/web/timeline.js                       window.TIMELINE = {duration, shots, cues, words, captions}
+Writes  episodes/<ep>/web/timeline.js                       window.TIMELINE = {duration, shots, cues, words, captions, bubbles}
         episodes/<ep>/audio/edl.json                        where every piece of voice audio goes, for the mix
 
 The narration is used whole, at its own speed and in its own order. It is only cut in the gaps between words, where a
 character's line or a scripted beat of silence (|n|) is inserted. If the narration stops before the end of the script,
 the timeline stops at the last shot it fully covers (and says so).
+A character line with kind 'bubble' in lines.json has no recording: it gets a silent slot of reading time (its char_*.json
+holds estimated word times), no captions and no mouth movement, and is listed in TIMELINE.bubbles {shot, sp, text, s, e}
+for the scene to draw as a speech bubble. The mix leaves its slot silent.
 """
 import glob, json, os, re, sys
 
@@ -115,7 +118,8 @@ def main(ep):
                 cw = cur_char['words'][char_wi:char_wi + n]
                 if [w['n'] for w in cw] != sp:
                     sys.exit(f'character words mismatch in line {li}: {sp} vs {[w["n"] for w in cw]}')
-                items.append({'k': 'c', 'shown': shown, 'src': cw, 'who': who, 'kind': kind, 'line': li, 'shot': cur_shot})
+                items.append({'k': 'c', 'shown': shown, 'src': cw, 'who': who, 'kind': kind, 'line': li, 'shot': cur_shot,
+                              **({'bub': 1} if cur_char.get('kind') == 'bubble' else {})})
                 char_wi += n
         elif e[0] == 'shot':
             cur_shot = e[1]
@@ -198,7 +202,7 @@ def main(ep):
                 c0 = max(0.0, l['words'][0]['t0'] - CLIP_PRE)
                 c1 = min(l['dur_file'], l['words'][-1]['t1'] + CLIP_POST)
                 edl['chars'].append({'file': l['file'], 'speaker': l['speaker'], 'kind': l.get('kind', 'say'), 'src0': round(c0, 3), 'src1': round(c1, 3), 'at': round(E_t, 3)})
-                it['at'], it['c0'] = E_t, c0
+                it['at'], it['c0'], it['end'] = E_t, c0, E_t + (c1 - c0)
                 E_t += (c1 - c0) + AFTER_CLIP
         elif it['k'] == 'c':
             clip = next(x for x in items[:i][::-1] if x['k'] == 'clip')
@@ -212,7 +216,7 @@ def main(ep):
     duration = round(E_t + max(trailing, 1.5), 2)
 
     # ---- shots, cues, words
-    shots, cues, words = [], [], []
+    shots, cues, words, bubbles = [], [], [], []
     spoken = [it for it in items if it['k'] in ('n', 'c')]
     prev_end = 0.0
     for i, it in enumerate(items):
@@ -229,6 +233,14 @@ def main(ep):
             nxt = next((x for x in items[i + 1:] if x['k'] in ('n', 'c')), None)
             if nxt is not None:
                 cues.append({'shot': it['shot'], 'id': it['id'], 't': round(nxt['E0'], 3)})
+        elif it['k'] == 'c' and it.get('bub'):
+            # a line shown as an on-screen speech bubble (no recording): no caption words, no mouth movement
+            clip = next(x for x in items[:i][::-1] if x['k'] == 'clip')
+            if bubbles and bubbles[-1]['line'] == it['line']:
+                bubbles[-1]['text'] += ' ' + it['shown']
+            else:
+                bubbles.append({'line': it['line'], 'shot': it['shot'], 'sp': it['who'], 'text': it['shown'],
+                                's': round(it['E0'], 3), 'e': round(clip['end'], 3)})
         elif it['k'] in ('n', 'c'):
             parts = it['shown'].split()
             if len(parts) == 1:
@@ -296,7 +308,10 @@ def main(ep):
     for a, b in zip(caps, caps[1:]):
         a['e'] = round(min(a['e'], b['s'] - 0.02), 3)
 
-    tl = {'duration': duration, 'shots': shots, 'cues': cues, 'words': words, 'captions': caps}
+    for b in bubbles:
+        b['text'] = b['text'].strip('"“”')
+        del b['line']
+    tl = {'duration': duration, 'shots': shots, 'cues': cues, 'words': words, 'captions': caps, 'bubbles': bubbles}
     os.makedirs(os.path.join(E, 'web'), exist_ok=True)
     open(os.path.join(E, 'web', 'timeline.js'), 'w').write('window.TIMELINE = ' + json.dumps(tl) + ';\n')
     os.makedirs(os.path.join(E, 'audio'), exist_ok=True)
@@ -307,7 +322,7 @@ def main(ep):
     voiced = sum(p['src1'] - p['src0'] for p in edl['narr'])
     print(f'{ep}: {len(shots)} shots, {len(words)} caption words, {len(caps)} captions, {len(cues)} cues; '
           f'duration {duration:.1f} s ({duration / 60:.2f} min); narration pieces {len(edl["narr"])} '
-          f'({voiced:.1f} s of take used), {len(edl["chars"])} character lines, {len(edl["pauses"])} beats of silence')
+          f'({voiced:.1f} s of take used), {len(edl["chars"])} character lines ({len(bubbles)} as speech bubbles), {len(edl["pauses"])} beats of silence')
 
 
 if __name__ == '__main__':

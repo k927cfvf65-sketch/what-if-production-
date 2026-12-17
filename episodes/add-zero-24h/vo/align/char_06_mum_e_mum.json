@@ -1,0 +1,113 @@
+{
+ "files": [
+  {
+   "file": "06_mum_e_mum.wav",
+   "dur": 3.703,
+   "offset": 0.0
+  }
+ ],
+ "words": [
+  {
+   "w": "Who",
+   "n": "who",
+   "file": "06_mum_e_mum.wav",
+   "t0": 0.12,
+   "t1": 0.35,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "are",
+   "n": "are",
+   "file": "06_mum_e_mum.wav",
+   "t0": 0.37,
+   "t1": 0.6,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "you,",
+   "n": "you",
+   "file": "06_mum_e_mum.wav",
+   "t0": 0.62,
+   "t1": 0.927,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "and",
+   "n": "and",
+   "file": "06_mum_e_mum.wav",
+   "t0": 0.953,
+   "t1": 1.183,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "what",
+   "n": "what",
+   "file": "06_mum_e_mum.wav",
+   "t0": 1.203,
+   "t1": 1.51,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "have",
+   "n": "have",
+   "file": "06_mum_e_mum.wav",
+   "t0": 1.537,
+   "t1": 1.843,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "you",
+   "n": "you",
+   "file": "06_mum_e_mum.wav",
+   "t0": 1.87,
+   "t1": 2.1,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "done",
+   "n": "done",
+   "file": "06_mum_e_mum.wav",
+   "t0": 2.12,
+   "t1": 2.427,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "with",
+   "n": "with",
+   "file": "06_mum_e_mum.wav",
+   "t0": 2.453,
+   "t1": 2.76,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "my",
+   "n": "my",
+   "file": "06_mum_e_mum.wav",
+   "t0": 2.787,
+   "t1": 2.94,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "child?",
+   "n": "child",
+   "file": "06_mum_e_mum.wav",
+   "t0": 2.953,
+   "t1": 3.413,
+   "sent": 0,
+   "src": "bubble"
+  }
+ ],
+ "sentences": [
+  "Who are you, and what have you done with my child?"
+ ]
+}

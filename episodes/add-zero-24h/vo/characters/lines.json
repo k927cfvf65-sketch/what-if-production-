@@ -1,15 +1,14 @@
 {
- "source": "the owner's Gemini character recordings of 16 Dec (2:51 PM Nana, 2:51 PM-2 Theo, 2:52 PM teacher)",
+ "source": "the owner's Gemini character recordings of 16 Dec (2:51 PM Nana, 2:51 PM-2 Theo, 2:52 PM teacher); Mum as speech bubbles",
  "lines": [
   {
    "file": "01_mum_h_stare.wav",
    "speaker": "mum",
-   "kind": "say",
+   "kind": "bubble",
    "shot": "h_stare",
    "text": "\"Did I make thirty pancakes?\"",
-   "dur": 2.79,
-   "src": null,
-   "missing": true
+   "dur": 2.57,
+   "src": "bubble"
   },
   {
    "file": "02_nana_h_add.wav",
@@ -66,12 +65,11 @@
   {
    "file": "06_mum_e_mum.wav",
    "speaker": "mum",
-   "kind": "say",
+   "kind": "bubble",
    "shot": "e_mum",
    "text": "\"Who are you, and what have you done with my child?\"",
-   "dur": 4.733,
-   "src": null,
-   "missing": true
+   "dur": 3.703,
+   "src": "bubble"
   },
   {
    "file": "07_nana_n_where.wav",

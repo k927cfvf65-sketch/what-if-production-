@@ -186,6 +186,36 @@ export function bubbleAt(ctx, head, content, p, o = {}) {
   }
   ctx.restore();
 }
+// speech bubble for a line said out loud but shown as text (no recording). head = screen point near the speaker's mouth
+// or head top; the box sits at head + (dx, dy) and its tail points back at head. p: seconds since it appeared.
+// o: { dx, dy, maxW, size, label, col (label colour), rot }
+export function speech(ctx, head, text, p, o = {}) {
+  if (p <= 0) return;
+  const sz = o.size || 46, maxW = o.maxW || 560, padX = 38, padY = 30, lh = sz * 1.12;
+  ctx.save(); ctx.font = `900 ${sz}px Nunito`;
+  const lines = []; let cur = '';
+  for (const w of String(text).split(/\s+/)) { const t = cur ? cur + ' ' + w : w; if (cur && ctx.measureText(t).width > maxW) { lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur);
+  const bw = Math.max(...lines.map(l => ctx.measureText(l).width)) + padX * 2, bh = lines.length * lh + padY * 2;
+  const x = clamp(head.x + (o.dx ?? 0), bw / 2 + 30, W - bw / 2 - 30), y = clamp(head.y + (o.dy ?? -170), bh / 2 + 30, H - bh / 2 - 240);
+  const sc = E.outBack(clamp(p / 0.32)), a = clamp(p / 0.12);
+  // tail: from the box edge nearest the speaker towards (but short of) the head point
+  const ang = Math.atan2(head.y - y, head.x - x), ex = x + Math.cos(ang) * bw * 0.32, ey = y + Math.sin(ang) * bh * 0.42;
+  const tx = lerp(ex, head.x, 0.62), ty = lerp(ey, head.y, 0.62), nx = -Math.sin(ang) * 26, ny = Math.cos(ang) * 26;
+  ctx.globalAlpha = a; ctx.translate(x, y); ctx.rotate(o.rot ?? -0.015); ctx.scale(sc, sc); ctx.translate(-x, -y);
+  ctx.fillStyle = '#fffdf7'; ctx.strokeStyle = '#2A1D14'; ctx.lineWidth = 5; ctx.lineJoin = 'round';
+  ctx.shadowColor = 'rgba(30,15,5,0.32)'; ctx.shadowBlur = 16; ctx.shadowOffsetY = 6;
+  rr(ctx, x - bw / 2, y - bh / 2, bw, bh, 34); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(ex + nx, ey + ny); ctx.lineTo(tx, ty); ctx.lineTo(ex - nx, ey - ny); ctx.closePath(); ctx.fill();
+  ctx.shadowColor = 'transparent';
+  rr(ctx, x - bw / 2, y - bh / 2, bw, bh, 34); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(ex + nx, ey + ny); ctx.lineTo(tx, ty); ctx.lineTo(ex - nx, ey - ny); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(ex + nx * 1.1, ey + ny * 1.1); ctx.lineTo(ex - nx * 1.1, ey - ny * 1.1); ctx.lineWidth = 9; ctx.strokeStyle = '#fffdf7'; ctx.stroke();
+  ctx.fillStyle = '#2A1D14'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  lines.forEach((l, i) => ctx.fillText(l, x, y + (i - (lines.length - 1) / 2) * lh + 3));
+  ctx.restore();
+  if (o.label && window.speakerTag) window.speakerTag(ctx, x - bw / 2 + 18, y - bh / 2 - 6, o.label, o.col || '#8FB39A', clamp((p - 0.1) / 0.25));
+}
 // sticky note that slaps on. p: appear 0..1
 export function sticky(ctx, x, y, text, p, o = {}) {
   if (p <= 0) return;

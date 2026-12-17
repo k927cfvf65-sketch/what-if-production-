@@ -1,0 +1,59 @@
+{
+ "files": [
+  {
+   "file": "01_mum_h_stare.wav",
+   "dur": 2.57,
+   "offset": 0.0
+  }
+ ],
+ "words": [
+  {
+   "w": "Did",
+   "n": "did",
+   "file": "01_mum_h_stare.wav",
+   "t0": 0.12,
+   "t1": 0.384,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "I",
+   "n": "i",
+   "file": "01_mum_h_stare.wav",
+   "t0": 0.407,
+   "t1": 0.495,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "make",
+   "n": "make",
+   "file": "01_mum_h_stare.wav",
+   "t0": 0.503,
+   "t1": 0.855,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "thirty",
+   "n": "thirty",
+   "file": "01_mum_h_stare.wav",
+   "t0": 0.885,
+   "t1": 1.413,
+   "sent": 0,
+   "src": "bubble"
+  },
+  {
+   "w": "pancakes?",
+   "n": "pancakes",
+   "file": "01_mum_h_stare.wav",
+   "t0": 1.459,
+   "t1": 2.251,
+   "sent": 0,
+   "src": "bubble"
+  }
+ ],
+ "sentences": [
+  "Did I make thirty pancakes?"
+ ]
+}

@@ -86,6 +86,8 @@ for p in edl['narr']:
     x = takes[p['file']][dsp.secs(p['src0']):dsp.secs(p['src1'])].copy()
     place(VOICE, dsp.fade(x, 0.008, 0.012), p['at'], 0, 0.0)
 for c in edl['chars']:
+    if c.get('kind') == 'bubble':                                      # shown as a speech bubble: no recording, silent slot
+        continue
     x = load48(os.path.join(E, VO, 'characters', c['file']))
     x = dsp.hp(x, 80)
     x = x * dsp.db(-18.5 - meter.integrated_loudness(x))
