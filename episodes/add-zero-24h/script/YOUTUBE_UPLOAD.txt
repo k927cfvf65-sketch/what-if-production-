@@ -56,7 +56,7 @@ what if, what if you could add a zero, add a zero to anything, what if animation
 SETTINGS IN YOUTUBE STUDIO
 - Audience: your call. The story is family-friendly with no dark themes, so "Yes, it's made for kids" is possible, but that turns off comments, the "Tell me in the comments" ending, end screens and A/B tests. The last two episodes were set to "No, it's not made for kids". Cartoon characters are one factor YouTube weighs.
 - Age restriction: No.
-- Altered or synthetic content: No. It's clearly animated and the voices aren't cloned from real, identifiable people. Answer Yes only if a voice is cloned from a real person.
+- Altered or synthetic content: Yes. The voices are made with Gemini text-to-speech, which puts an invisible Google watermark (SynthID) in the audio. YouTube detects it and adds an AI note under "How this content was made" anyway (it did on the mind-reading episode), so ticking Yes yourself keeps your record clean. YouTube says disclosing doesn't limit reach or monetisation. Because the video is animated, the note sits in the description, not over the player.
 - Paid promotion: No.
 - Category: Education or Entertainment (the last two used Entertainment).
 - Video language and caption language: English. Caption certification: "This content has never aired on television in the US."
