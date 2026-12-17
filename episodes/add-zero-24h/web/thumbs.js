@@ -92,11 +92,88 @@ function inkOn(P, on) {
   }
   P.root.traverse(o => { if (o.userData.ink) o.visible = on; });
 }
+// ---- cartoon finish: flat toon shading, unlit faces, ink lines from depth and normal edges, glossy head shine
+const R3 = window.W3D.renderer;
+const GRAD = (() => { const t = new THREE.DataTexture(new Uint8Array([90, 175, 255]), 3, 1, THREE.RedFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+const toonOf = new Map();
+function toonify(scene, on) {
+  scene.traverse(o => {
+    if (!o.isMesh || o.userData.ink || Array.isArray(o.material)) return;
+    if (!on) { if (o.userData.orig) { o.material = o.userData.orig; delete o.userData.orig; } return; }
+    const m = o.material;
+    if (!(m.isMeshStandardMaterial || m.isMeshPhysicalMaterial)) return;
+    let t = toonOf.get(m);
+    if (!t) {
+      t = (m.transparent && m.map && m.depthWrite === false)
+        ? new THREE.MeshBasicMaterial({ map: m.map, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 })   // painted faces: unlit, bright
+        : new THREE.MeshToonMaterial({ color: m.color, map: m.map, gradientMap: GRAD, emissive: m.emissive, emissiveMap: m.emissiveMap, emissiveIntensity: m.emissiveIntensity,
+            transparent: m.transparent, opacity: m.opacity, side: m.side, alphaTest: m.alphaTest, alphaMap: m.alphaMap });
+      toonOf.set(m, t);
+    }
+    o.userData.orig = m; o.material = t;
+  });
+}
+const RT = new THREE.WebGLRenderTarget(1920, 1080, { depthBuffer: true });
+const VS = 'varying float vz; varying vec3 vn; void main(){ vec4 mv = modelViewMatrix * vec4(position, 1.0); vz = -mv.z; vn = normalize(normalMatrix * normal); gl_Position = projectionMatrix * mv; }';
+const DEPTH = new THREE.ShaderMaterial({ vertexShader: VS, side: THREE.DoubleSide,
+  fragmentShader: 'varying float vz; varying vec3 vn; void main(){ float d = clamp(vz / 40.0, 0.0, 1.0) * 255.0; gl_FragColor = vec4(floor(d) / 255.0, fract(d), 0.0, 1.0); }' });
+const NORM = new THREE.ShaderMaterial({ vertexShader: VS, side: THREE.DoubleSide,
+  fragmentShader: 'varying float vz; varying vec3 vn; void main(){ vec3 n = normalize(vn) * (gl_FrontFacing ? 1.0 : -1.0); gl_FragColor = vec4(n * 0.5 + 0.5, 1.0); }' });
+function grab(scene, m) {
+  const bg = scene.background, hid = [];
+  scene.traverse(o => { if (o.userData.ink && o.visible) { o.visible = false; hid.push(o); } });
+  scene.background = null; scene.overrideMaterial = m;
+  R3.setRenderTarget(RT); R3.setClearColor(0x000000, 0); R3.clear(); R3.render(scene, window.W3D.cam);
+  const buf = new Uint8Array(1920 * 1080 * 4); R3.readRenderTargetPixels(RT, 0, 0, 1920, 1080, buf);
+  R3.setRenderTarget(null); scene.overrideMaterial = null; scene.background = bg; hid.forEach(o => (o.visible = true));
+  return buf;
+}
+function inkLines(ctx, scene, o = {}) {
+  const W = 1920, H = 1080, D = grab(scene, DEPTH), N = grab(scene, NORM);
+  const dep = new Float32Array(W * H), edge = new Uint8Array(W * H);
+  for (let i = 0; i < W * H; i++) dep[i] = D[i * 4 + 3] ? (D[i * 4] + D[i * 4 + 1] / 255) / 255 * 40 : 1e3;
+  const dr = o.depthRel ?? 0.035, nd = o.normDot ?? 0.72;
+  for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+    const i = y * W + x, d = dep[i];
+    for (const j of [i + 1, i + W]) {
+      const dj = dep[j], dd = Math.abs(d - dj) / Math.min(d, dj);
+      let e = dd > dr;
+      if (!e && d < 1e3 && dj < 1e3) {
+        const a = i * 4, b = j * 4;
+        const ax = N[a] / 127.5 - 1, ay = N[a + 1] / 127.5 - 1, az = N[a + 2] / 127.5 - 1, bx = N[b] / 127.5 - 1, by = N[b + 1] / 127.5 - 1, bz = N[b + 2] / 127.5 - 1;
+        e = ax * bx + ay * by + az * bz < nd;
+      }
+      if (e) { edge[i] = dd > dr ? 2 : 1; break; }                 // 2: outline against something behind, 1: a crease
+    }
+  }
+  // thicken (lines nearer the camera a little thicker) and paint; the buffers are bottom-up
+  const img = ctx.createImageData(W, H), px = img.data, r0 = o.width ?? 4, r1 = o.crease ?? 2;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const ek = edge[y * W + x]; if (!ek) continue;
+    const r = (ek === 2 ? r0 : r1) + (dep[y * W + x] < 3.2 ? 1 : 0);
+    for (let v = -r; v <= r; v++) for (let u = -r; u <= r; u++) {
+      if (u * u + v * v > r * r + 0.5) continue;
+      const xx = x + u, yy = H - 1 - (y + v); if (xx < 0 || xx >= W || yy < 0 || yy >= H) continue;
+      const k = (yy * W + xx) * 4; px[k] = 8; px[k + 1] = 6; px[k + 2] = 12; px[k + 3] = 255;
+    }
+  }
+  const c = document.createElement('canvas'); c.width = W; c.height = H; c.getContext('2d').putImageData(img, 0, 0);
+  ctx.save(); ctx.globalAlpha = o.alpha ?? 1; ctx.drawImage(c, 0, 0); ctx.restore();
+}
+function shine(ctx, P) {                                              // the glossy cartoon highlight on a black head
+  P.root.updateMatrixWorld(true);
+  const c = toScreen(worldOf(P.headG, [0, 0, 0])), e = toScreen(worldOf(P.headG, [P.R, 0, 0])), r = Math.hypot(e.x - c.x, e.y - c.y);
+  const h = toScreen(worldOf(P.headG, [-P.R * 0.5, P.R * 0.7, P.R * 0.35]));
+  ctx.save(); ctx.translate(h.x, h.y); ctx.rotate(-0.6);
+  const g = ctx.createRadialGradient(0, 0, 0, 0, 0, r * 0.32); g.addColorStop(0, 'rgba(255,255,255,0.85)'); g.addColorStop(0.6, 'rgba(255,255,255,0.35)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  ctx.scale(1, 0.55); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, r * 0.32, 0, TAU); ctx.fill(); ctx.restore();
+}
 const LD = lightsFor(SN);
 pt(LD, '#ff4fd8', 9.0, [13.3, 1.7, -0.1], 5); pt(LD, '#4fc8ff', 7.0, [9.9, 1.9, -1.0], 6); pt(LD, '#ffd9a0', 5.0, [12.0, 1.6, 1.8], 5); pt(LD, '#ffb04f', 4.0, [10.9, 1.4, 0.7], 4);
 const NOTES = new THREE.Group(); SN.scene.add(NOTES); NOTES.visible = false;
 {
-  const proto = PR.banknote(); proto.setZeros(1, { lead: '5' });
+  const proto = PR.banknote(); proto.setZeros(1, { lead: '5', col: '#5fd37a', ink: '#17663a', text: '#0e3b22' });   // bright green notes pop against the pink night
+  const nm = proto.children[0].material; nm.emissive.set('#ffffff'); nm.emissiveMap = nm.map; nm.emissiveIntensity = 0.3;
   const rnd = mulberry(4242);
   for (let i = 0; i < 70; i++) {                                     // a heap of notes round the two kids' legs
     const a = rnd() * TAU, r = Math.sqrt(rnd()) * 0.85, h = 0.14 + (1 - r / 0.85) * 0.42 * rnd();
@@ -116,12 +193,13 @@ shot('thumb_d', SN, (S) => {
   const kids = [[SN.theo, [11.42, 0.14, -0.62], 'cheeks'], [SN.q[0], [10.9, 0.14, -1.1], 'cheeks']];
   for (const [P, p, pose] of kids) { P.root.visible = true; P.set({ pos: p, ry: angTo(p, [11.85, 0, 3.2]) + 0.2, T: S.T, pose, face: 'shocked', headPitch: -0.1, look: { x: 0.2, y: 0 } }); }
   for (const P of [SN.you, SN.theo, SN.q[0]]) inkOn(P, true);
+  toonify(SN.scene, true); SN.rig.sun.intensity = 2.8; SN.rig.sun.color.set('#ffe9f4'); SN.rig.hemi.intensity = 1.7; SN.rig.hemi.color.set('#9a7be8');
   return C(S, window.DBGCAM || { p: [11.85, 1.75, 3.2], l: [11.15, 0.8, -0.5], f: 30 });
 }, { vig: 0 });
 // ---------------------------------------------------------------- finishing per thumbnail
 const FIN = {
   thumb_d: (ctx) => {
-    punch(ctx, 1.5, 1.14, 1.1);
+    punch(ctx, 1.6, 1.12, 1.16);
     // purple night glow at the top, pink rim haze behind you
     ctx.save(); ctx.globalCompositeOperation = 'screen';
     let g = ctx.createLinearGradient(0, 0, 0, 620); g.addColorStop(0, 'rgba(120,40,190,0.55)'); g.addColorStop(1, 'rgba(120,40,190,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 620);
@@ -130,7 +208,9 @@ const FIN = {
     // coloured light pools on the ground: pink under you, cyan by the money
     glow(ctx, 1480, 1020, 620, 'rgba(255,60,190,0.8)', 0.75); glow(ctx, 760, 920, 620, 'rgba(60,190,255,0.7)', 0.65);
     const hd = handsAt(SN.you, 1, [0, 0.0, 0.05]); const z = toScreen(hd);
-    vignette(ctx, 0.5);
+    vignette(ctx, 0.35);
+    inkLines(ctx, SN.scene, { width: 5, crease: 2 });                // ink last, so no glow washes it out
+    for (const P of [SN.you, SN.theo, SN.q[0]]) shine(ctx, P);
     goldZero(ctx, Math.min(z.x + 40, 1920 - 230), Math.max(z.y - 190, 240), 230, 9);
     bigWords(ctx, 64, 70, [{ t: 'ADD A', size: 165, col: '#ffffff' }, { t: 'ZERO', size: 245, col: 'gold' }], { rot: -0.06 });
   },
@@ -161,6 +241,7 @@ window.renderThumb = (id) => {
   for (const g of [LA, LB, LC, LD]) g.visible = false;
   BNOTE.visible = false; NOTES.visible = false; SN.winM.color.set('#ffd27a').multiplyScalar(1.4);
   for (const P of inked) inkOn(P, false);
+  toonify(SN.scene, false);
   const ctx = document.getElementById('c').getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1920, 1080);
   SHOTS[id].draw(ctx, S0(id)); ctx.setTransform(1, 0, 0, 1, 0, 0);
