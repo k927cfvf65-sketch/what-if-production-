@@ -47,7 +47,7 @@ sfx('beep', at('g_test', 'gene', 0.05), -28, { a: { f: 1300, d: 0.1 } }); sfx('b
 
 // ======================================================================= the gate: Nav1.7 lets a pain signal start
 // a stretch of nerve membrane with one gate in it; open 0..1; ions (dots) pass when open; a pulse heads off along the nerve
-function gateBoard(ctx, S, t, o = {}) {
+export function gateBoard(ctx, S, t, o = {}) {
   if (!board(ctx, 960, 540, 1500, 800, o.p ?? 1, { title: o.title ?? 'inside a nerve cell' })) return;
   const open = clamp(o.open ?? 0);
   // the membrane: two wavy bands

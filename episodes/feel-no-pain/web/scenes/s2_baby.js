@@ -211,7 +211,7 @@ sfx('crackle', at('d_fire', 'fire', 0), -26, { a: { dur: 0.5 } });
 
 // ======================================================================= the two lanes: fast (the sharp ow) and slow (the dull ache)
 const LANE = { x0: 270, x1: 1600, yF: 430, yS: 690 };
-function lanesBoard(ctx, S, t, o = {}) {
+export function lanesBoard(ctx, S, t, o = {}) {
   const p = o.p ?? 1; if (p <= 0) return;
   if (!board(ctx, 960, 560, 1700, 760, p, { title: o.title ?? 'from your toe to your brain' })) return;
   ctx.translate(-960, -560);
