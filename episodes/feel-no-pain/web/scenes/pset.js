@@ -124,7 +124,7 @@ export const OVEN = new THREE.Group(); OVEN.position.set(-1.18, 0, -1.69); KI.sc
   for (let i = 0; i < 4; i++) KI.scene.add(at(cyl(0.075, 0.075, 0.008, mat('#24262b', 0.4), 24), -1.32 + (i % 2) * 0.28, 0.913, -2.1 + Math.floor(i / 2) * 0.24));
 }
 // k 0 (cold) .. 1 (hot): the oven window glows orange and lights the floor
-export const ovenHeat = (k) => { const c = new THREE.Color('#1a1512').lerp(new THREE.Color('#ff7a2a'), clamp(k)).multiplyScalar(1 + 1.6 * clamp(k)); OVEN.glassM.color.copy(c); OVEN.light.intensity = 2.2 * clamp(k); };
+export const ovenHeat = (k) => { const c = new THREE.Color('#1a1512').lerp(new THREE.Color('#ff7a2a'), clamp(k)).multiplyScalar(1 + 1.6 * clamp(k)); OVEN.glassM.color.copy(c); OVEN.light.intensity = 0.7 * clamp(k); };
 export const KX = { toddler: KI.you };
 { const kr = KI.reset; KI.reset = () => { kr(); ovenHeat(0); for (const P of Object.values(KI.people)) { P.root.scale.setScalar(P.baseScale ?? (P.baseScale = P.root.scale.x)); shoeReset(P); } }; }
 
