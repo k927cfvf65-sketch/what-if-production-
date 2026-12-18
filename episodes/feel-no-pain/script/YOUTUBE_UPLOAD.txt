@@ -6,7 +6,10 @@ Narration: your own Fish Audio recording, used in full, at its original speed an
 
 FILES
 - Video: build/feel-no-pain_final.mp4 (1920x1080, 60 fps, H.264 + AAC 48 kHz, 8:35, 246 MiB)
-- Thumbnail (1280x720): thumbs/feel-no-pain_thumbnail.jpg (grinning in a red hoodie, thumbs up, standing on an ankle bent sideways, two friends gasping, warm orange park, "FEELS NOTHING")
+- Thumbnails (1280x720), all in thumbs/:
+  feel-no-pain_thumbnail.jpg (main): neon cartoon style, warm orange sunset city. A smug kid in a red hoodie gives a thumbs up; two horrified friends picture a buckled ankle and a snapped bone. "I FEEL NOTHING."
+  feel-no-pain_thumbnail_purple.jpg: the same picture on the purple neon night city, like the reference style.
+  feel-no-pain_thumbnail_v1_park.jpg: the first version, grinning on a bent ankle in a warm orange park, "FEELS NOTHING".
 - Captions: build/feel-no-pain_captions_en.srt (made from the exact word timings)
 
 TITLE OPTIONS (use 1; the plan picked it, and it says exactly what the video is)
@@ -74,7 +77,7 @@ SETTINGS IN YOUTUBE STUDIO
 - Playlist: add it to "What If You...".
 - End screen: 8:29 to the end, over the declined card machines and the "What breaks first if every card payment stopped on Christmas Eve?" banner. Put a Subscribe element and one video element in the top half, so they don't cover the banner along the bottom. Until Wednesday's video is out, use "Best for viewer". On Wednesday, after it goes public, edit this end screen to point to the Christmas Eve video, and add "Watch next:" with its link to the description.
 - Chapters: the list in the description switches them on (first at 0:00, at least three, each at least 10 seconds).
-- Thumbnail test: there is one thumbnail this time. If you want to test, make a second one later and use "Test & compare" in YouTube Studio on a computer.
+- Thumbnail test: after the video is public, open it in YouTube Studio on a computer and use "Test & compare" with the main thumbnail, the purple one and the park one. It does not work on made-for-kids videos or while it is a Premiere.
 
 ONE THING TO KNOW
 - The narration says "On Wednesday, it's Christmas Eve." This year Christmas Eve is a Thursday; Wednesday is the day the next video goes out. On screen the end reads "Next video: Wednesday" and then "Christmas Eve", and the final banner says "New video on Wednesday", so the picture stays accurate. If you'd like the spoken line to match exactly, you could re-record that one sentence as "On Wednesday: Christmas Eve." and send it over.

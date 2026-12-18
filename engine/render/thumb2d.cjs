@@ -6,6 +6,7 @@ const [ep, out, text] = process.argv.slice(2);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   p.on('pageerror', e => console.log('pageerror', e.message)); p.on('console', m => m.type() === 'error' && console.log('console', m.text()));
   if (text) await p.addInitScript(t => { window.T2D_TEXT = JSON.parse(t); }, text);
+  if (process.env.T2D_PAL) await p.addInitScript(v => { window.T2D_PAL = v; }, process.env.T2D_PAL);   // palette name, if the page has several
   await p.goto(`http://127.0.0.1:${process.env.WHATIF_PORT || 8767}/episodes/${ep}/web/thumb2d.html`);
   await p.waitForFunction('window.DONE === true || window.ERR', null, { timeout: 60000 });
   const err = await p.evaluate(() => window.ERR); if (err) { console.log('ERR', err); process.exit(1); }
