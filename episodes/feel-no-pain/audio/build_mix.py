@@ -1,9 +1,9 @@
 """Episode mix: the narrator take and character clips (placed by audio/edl.json), room sound per location,
 underscore per story beat, effects from the scenes (audio/sfx.json), ducking and mastering.
 
-Run from the repo root:  .venv/bin/python episodes/add-zero-24h/audio/build_mix.py
+Run from the repo root:  .venv/bin/python episodes/feel-no-pain/audio/build_mix.py
 (VO_DIR=<dir> runs it on test signals in another folder and writes build/mix_dryrun.wav instead.)
-Writes episodes/add-zero-24h/build/mix.wav (48 kHz, 24-bit stereo) and prints the QA numbers
+Writes episodes/feel-no-pain/build/mix.wav (48 kHz, 24-bit stereo) and prints the QA numbers
 (loudness, true peak, voice-over-bed margin per word, tonal balance).
 """
 import json
@@ -15,7 +15,7 @@ import pyloudnorm as pyln
 import soundfile as sf
 from scipy.signal import resample_poly
 
-EP = 'add-zero-24h'
+EP = 'feel-no-pain'
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 E = os.path.join(ROOT, 'episodes', EP)
 sys.path.insert(0, os.path.join(ROOT, 'engine', 'audio'))
@@ -77,6 +77,8 @@ for p in edl['narr']:
         x = load48(os.path.join(E, VO, p['file']))
         x = dsp.hp(x, 70)
         x = x - 0.5 * dsp.hp(x, 7000, 2)                                   # soften the take's crisp top a little
+        # this narrator's pitch sits near 95 Hz, so the chest is heavy: a gentle 3 dB shelf below 130 Hz (Linkwitz-Riley split, flat sum)
+        x = 0.71 * dsp.lp(dsp.lp(x, 130, 2), 130, 2) + dsp.hp(dsp.hp(x, 130, 2), 130, 2)
         if first_take is None:
             first_take = x
         else:                                                              # later takes: match the first take's tone
@@ -104,25 +106,22 @@ for c in edl['chars']:
 
 # ---------------------------------------------------------------- story beats: (first shot, music mood, key, location)
 BEATS = [
-    ('o_wake', 'wonder', 'F', ''), ('o_note', 'playful', 'F', ''), ('o_rules', 'sneaky', 'D', ''), ('o_24', 'wonder', 'F', ''),
-    ('o_tease', 'build', 'F', ''), ('o_q', 'stop', 'F', ''),
-    ('r_new', 'wonder', 'C', ''), ('r_ten', 'playful', 'C', ''), ('r_yours', 'build', 'C', ''),
-    ('h_mum', 'light', 'Bb', ''), ('h_thirty', 'playful', 'Bb', ''), ('h_nana', 'light', 'Bb', ''), ('h_add', 'playful', 'Bb', ''),
-    ('h_best', 'build', 'Bb', ''),
-    ('w_walk', 'light', 'G', ''), ('w_fast', 'playful', 'G', ''), ('w_real', 'wonder', 'G', ''), ('w_theo', 'light', 'G', ''),
-    ('w_ideas', 'sneaky', 'D', ''), ('w_age', 'wonder', 'D', ''), ('w_goals', 'light', 'G', ''),
-    ('c_test', 'sneaky', 'D', ''), ('c_teacher', 'tension', 'A', ''), ('c_off', 'stop', 'D', ''), ('c_break', 'playful', 'D', ''),
-    ('c_400', 'tension', 'A', ''), ('c_lesson', 'tender', 'D', ''),
-    ('l_chips', 'playful', 'E', ''), ('l_sick', 'tension', 'E', ''),
-    ('p_pe', 'light', 'C', ''), ('p_15', 'build', 'C', ''), ('p_tall', 'wonder', 'C', ''), ('p_whistle', 'stop', 'C', ''),
-    ('p_shake', 'tension', 'A', ''), ('p_1638', 'wonder', 'C', ''), ('p_legs', 'tension', 'A', ''), ('p_off', 'tender', 'C', ''),
-    ('m_still', 'playful', 'F', ''), ('m_long', 'sneaky', 'D', ''), ('m_all', 'build', 'F', ''), ('m_shop', 'playful', 'F', ''),
-    ('m_prices', 'sneaky', 'D', ''), ('m_name', 'tension', 'A', ''), ('m_1923', 'wonder', 'D', ''), ('m_bigger', 'tension', 'A', ''),
-    ('m_back', 'light', 'F', ''), ('m_walk', 'tender', 'F', ''),
-    ('e_home', 'tender', 'Bb', ''), ('e_wash', 'light', 'Bb', ''), ('e_mum', 'playful', 'Bb', ''),
-    ('n_cards', 'light', 'F', ''), ('n_clock', 'build', 'F', ''), ('n_snow', 'tender', 'F', ''), ('n_where', 'stop', 'F', ''), ('n_keep', 'tender', 'F', ''),
-    ('z_bed', 'wonder', 'Bb', ''), ('z_click', 'stop', 'Bb', ''), ('z_gone', 'tension', 'A', ''), ('z_but', 'tender', 'Bb', ''),
-    ('f_day', 'wonder', 'C', ''), ('f_list', 'light', 'C', ''), ('f_notice', 'tender', 'C', ''), ('f_time', 'tender', 'F', ''), ('f_q', 'playful', 'F', ''),
+    ('o_park', 'playful', 'D', ''), ('o_gasp', 'stop', 'D', ''), ('o_rule', 'build', 'D', ''), ('o_catch', 'tension', 'A', ''),
+    ('o_teens', 'tension', 'A', ''), ('o_start', 'stop', 'A', ''),
+    ('d_every', 'tender', 'F', ''), ('d_scream', 'tension', 'D', ''), ('d_lab', 'sneaky', 'D', ''), ('d_calm', 'tender', 'F', ''),
+    ('d_jabs', 'sneaky', 'D', ''), ('d_what', 'wonder', 'C', ''), ('d_toe', 'playful', 'C', ''), ('d_silent', 'stop', 'C', ''),
+    ('m_label', 'light', 'G', ''), ('m_fact', 'sneaky', 'E', ''), ('m_blood', 'tension', 'E', ''),
+    ('k_label', 'playful', 'Bb', ''), ('k_door', 'tension', 'G', ''), ('k_reflex', 'wonder', 'Bb', ''), ('k_never', 'tension', 'G', ''),
+    ('k_mum', 'tension', 'G', ''), ('k_answers', 'tender', 'Bb', ''),
+    ('g_label', 'wonder', 'F', ''), ('g_gate', 'wonder', 'F', ''), ('g_rare', 'build', 'F', ''), ('g_boy', 'tender', 'D', ''),
+    ('g_more', 'sneaky', 'D', ''), ('s_2011', 'wonder', 'F', ''), ('s_taste', 'light', 'F', ''), ('s_two', 'stop', 'F', ''), ('s_alarms', 'tender', 'F', ''),
+    ('c_label', 'playful', 'C', ''), ('c_study', 'wonder', 'C', ''), ('c_teacher', 'tension', 'A', ''), ('c_hard', 'tension', 'A', ''),
+    ('c_letter', 'tender', 'C', ''), ('c_routine', 'tender', 'F', ''), ('c_rules', 'build', 'F', ''),
+    ('e_label', 'sneaky', 'D', ''), ('e_cornea', 'tension', 'D', ''), ('e_inside', 'sneaky', 'D', ''), ('e_warn', 'stop', 'D', ''),
+    ('e_dash', 'light', 'G', ''), ('e_pe', 'playful', 'G', ''),
+    ('j_label', 'tension', 'A', ''), ('j_heal', 'tension', 'A', ''), ('j_park', 'tender', 'D', ''), ('f_what', 'stop', 'D', ''),
+    ('f_not', 'tension', 'A', ''), ('f_news', 'wonder', 'F', ''), ('f_toe', 'playful', 'F', ''), ('f_alarm', 'tender', 'F', ''),
+    ('n_xmas', 'build', 'Bb', ''), ('n_tap', 'tension', 'G', ''),
 ]
 BEATS = [b for b in BEATS if b[0] in SHOT]
 starts = [SHOT[b[0]] for b in BEATS] + [DUR]
@@ -172,6 +171,18 @@ def room(loc, d, seed):
         return [(dsp.wind(d, s + 19, 0.8), -33), (dsp.birds(d, s + 20, 0.7), -35), (dsp.murmur(d, s + 21, 0.5, 3000), -40)]
     if loc == 'shop':
         return [(dsp.room_tone(d, s, 480), -40), (dsp.fluoro(d, 0.012), -37), (dsp.murmur(d, s + 22, 1.0, 2600), -36)]
+    if loc == 'living_day':
+        return [(dsp.room_tone(d, s, 380), -40), (dsp.birds(d, s + 30, 0.35), -40)]
+    if loc == 'living_eve':
+        return [(dsp.room_tone(d, s, 340), -40), (dsp.traffic(d, s + 31), -46)]
+    if loc == 'living_night':
+        return [(dsp.room_tone(d, s, 300), -41), (dsp.traffic(d, s + 32), -47)]
+    if loc == 'dusk_town':
+        return [(dsp.wind(d, s + 33, 0.6), -36), (dsp.murmur(d, s + 34, 0.5, 2000), -42)]
+    if loc == 'field_wind':
+        return [(dsp.wind(d, s + 35, 1.3), -30), (dsp.birds(d, s + 36, 0.5), -37)]
+    if loc == 'shop_xmas':
+        return [(dsp.room_tone(d, s, 480), -40), (dsp.murmur(d, s + 37, 1.8, 2600), -31), (dsp.crackle(d, s + 38), -42)]
     if loc == 'midnight':
         return [(dsp.room_tone(d, s, 280), -44)]
     if loc == 'doctor':
@@ -181,11 +192,13 @@ def room(loc, d, seed):
 
 # room sound follows the set each shot is in (finer than the music beats)
 LOCS = [
-    ('o_wake', 'bed_day'), ('o_note', 'kitchen'), ('o_24', 'bed_night'), ('o_tease', 'field'), ('o_q', 'kitchen'),
-    ('r_new', 'class'), ('h_mum', 'kitchen'), ('w_walk', 'street_day'), ('c_test', 'class'), ('l_chips', 'canteen'),
-    ('p_pe', 'field'), ('m_still', 'street_day'), ('m_all', 'field'), ('m_shop', 'street_day'), ('m_prices', 'shop'), ('m_walk', 'street_day'),
-    ('e_home', 'kitchen_eve'), ('n_cards', 'kitchen_night'), ('z_bed', 'bed_night'), ('z_click', 'midnight'), ('z_gone', 'bed_night'),
-    ('z_but', 'kitchen_night'), ('f_day', 'bed_day'), ('f_notice', 'kitchen_eve'), ('f_time', 'kitchen_night'), ('f_q', 'kitchen_eve'),
+    ('o_park', 'field'), ('o_start', 'field'), ('d_every', 'living_day'), ('d_lab', 'lab'), ('d_calm', 'living_day'), ('d_jabs', 'doctor'),
+    ('d_what', 'living_day'), ('d_toe', 'living_eve'), ('d_silent', 'living_day'), ('m_blood', 'living_night'),
+    ('k_label', 'kitchen'), ('k_answers', 'doctor'), ('g_test', 'lab'), ('g_parents', 'doctor'), ('g_boy', 'dusk_town'), ('g_more', 'doctor'),
+    ('s_taste', 'kitchen_eve'), ('s_two', 'living_eve'), ('s_alarms', 'living_night'),
+    ('c_label', 'field'), ('c_first', 'doctor'), ('c_hard', 'living_night'), ('c_invest', 'living_day'), ('c_letter', 'doctor'),
+    ('c_routine', 'bed_night'), ('c_rules', 'bed_day'), ('e_label', 'field_wind'), ('e_inside', 'living_day'), ('e_dash', 'bed_day'),
+    ('e_pe', 'field'), ('j_label', 'field'), ('f_not', 'living_eve'), ('f_news', 'lab'), ('f_toe', 'living_eve'), ('n_xmas', 'shop_xmas'),
 ]
 LOCS = [l for l in LOCS if l[0] in SHOT]
 merged = []
@@ -209,8 +222,7 @@ def cue(shot, cid, fb):
 def shot_end(sid):
     i = [s['id'] for s in shots].index(sid)
     return shots[i + 1]['start'] if i + 1 < len(shots) else DUR
-SWELLS = [(SHOT['m_shop'] + 0.2, shot_end('m_shop'), -29), (SHOT['p_shake'] + 0.2, shot_end('p_shake'), -31),
-          (SHOT['l_chips'] + 0.3, shot_end('l_chips'), -31)]
+SWELLS = [(SHOT['o_gasp'] + 0.1, SHOT['o_gasp'] + 1.6, -31), (SHOT['n_tap'] + 0.2, cue('n_tap', 'declined', 6.0) - 0.2, -33)]
 SWELLS = [s for s in SWELLS if s[1] > s[0]]
 for i, (t0, t1, g) in enumerate(SWELLS):
     d = t1 - t0 + 0.4

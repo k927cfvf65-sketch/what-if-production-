@@ -149,7 +149,7 @@ def whoosh(d=0.4, lo=300, hi=4000, seed=3, peak=0.55):
     r = rng(seed)
     n = secs(d)
     x = pink(n, r)
-    bands = np.geomspace(lo, hi, 8)
+    bands = np.geomspace(min(lo, hi), max(lo, hi), 8)                 # lo > hi sweeps downwards
     tt = np.linspace(0, 1, n)
     centre = np.exp(np.interp(tt, [0, peak, 1], [np.log(lo * 1.5), np.log(hi), np.log(lo * 2)]))
     y = np.zeros(n)

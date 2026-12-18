@@ -166,7 +166,7 @@ shot('j_park', FI, (S, t) => {
   tag(ctx, 380, 260, 'That ankle in the park', 'time', tagIn(t, 0.7), { rot: -0.04 });
   if (t > nv - 0.2) burst(ctx, 1380, 320, '1 injury', (t - nv + 0.2) / 0.4, clamp((t - nv) / 0.4));
 } });
-sfx('whoosh', at('j_park', null, 0.0), -28, { a: { d: 0.5, lo: 1500, hi: 300, peak: 0.3 } }); sfx('scribble', at('j_park', 'never', 0.05), -28, { seed: 341 });
+sfx('whoosh', at('j_park', null, 0.0), -28, { a: { d: 0.5, lo: 300, hi: 1500, peak: 0.3 } }); sfx('scribble', at('j_park', 'never', 0.05), -28, { seed: 341 });
 
 // hundreds of small ones, stacked up over years
 shot('j_stack', FI, (S, t) => {
@@ -365,4 +365,4 @@ sfx('beep', at('n_tap', null, 0.9), -28, { a: { f: 1800, d: 0.09 } });
 for (let i = 0; i < 12; i++) sfx('beep', at('n_tap', 'every', 0.2 + i * 0.25), -36 + (i % 3), { a: { f: 1700 + (i % 4) * 90, d: 0.05 } });
 sfx('thump', at('n_tap', 'declined', 0.0), -21, { a: { f0: 70, f1: 32, d: 0.6, click_amt: 0.4 } });
 for (let i = 0; i < 3; i++) sfx('beep', at('n_tap', 'declined', 0.15 + i * 0.22), -27, { a: { f: 420, d: 0.16 } });
-sfx('whoosh', at('n_tap', 'declined', 2.0), -31, { a: { d: 1.4, lo: 900, hi: 200, peak: 0.4 } });
+sfx('whoosh', at('n_tap', 'declined', 2.0), -31, { a: { d: 1.4, lo: 200, hi: 900, peak: 0.4 } });
