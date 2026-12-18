@@ -1,0 +1,84 @@
+SOURCES — What If You Were Born Unable to Feel Pain? (checked 18 Dec 2026; figures rounded)
+
+The story (you, your mum and dad, the midwife, the nurse, the teacher, the consultant, the park, the oven, the smoke alarms) is fiction.
+The condition and every fact below is real. The condition the story follows is congenital insensitivity to pain caused by
+loss-of-function changes in the SCN9A gene (channelopathy-associated CIP). Other genes cause other forms; the script does not
+describe those (for example CIPA, the NTRK1 form, where people also cannot sweat).
+
+Heel prick at five days: NHS newborn blood spot screening. A midwife pricks the baby's heel and collects drops of blood on a card,
+normally when the baby is 5 days old (day of birth is day 0), to check for about 10 rare conditions; results usually arrive within
+six weeks (nhs.uk, "Newborn blood spot test"; gov.uk, "Newborn blood spot screening: programme overview"). CIP is not one of them.
+
+First jabs at eight weeks: the NHS routine schedule starts at 8 weeks with the 6-in-1, rotavirus and MenB vaccines
+(nhs.uk, "NHS vaccinations and when to have them"; UKHSA routine childhood immunisation schedule).
+
+Nociceptors and the two lanes: nociceptors are free nerve endings in skin, muscle, joints and organs that respond to damaging
+stimuli. Fast, myelinated A-delta fibres carry the sharp "first pain" at about 5-30 m/s (sources give 5-20 or 5-30); slow,
+unmyelinated C fibres carry the dull "second pain" at about 0.5-2 m/s (Purves et al., Neuroscience, NCBI Bookshelf NBK10965;
+University of Washington, "Conduction velocity" table). The script says "up to thirty metres a second" and "around a metre a second".
+The toe-to-brain distance (well over a metre in a child or adult) and the gap between the "ow" and the ache follow from those speeds.
+
+First teeth around six months: the first baby teeth usually appear at around 6 months, with a wide normal range (nhs.uk, "Baby teething symptoms").
+
+Biting the tongue, lips and fingers: self-injury in infancy and early childhood, often as teeth come in, is typical of CIP; injuries
+can go unnoticed (GeneReviews, "Congenital Insensitivity to Pain Overview", NCBI Bookshelf NBK481553; case report PMC7849913).
+
+Toddlers fall about seventeen times an hour: Adolph KE et al., "How Do You Learn to Walk? Thousands of Steps and Dozens of Falls
+per Day", Psychological Science 23(11):1387-1394, 2012. Infants aged 12-19 months averaged 2,368 steps and 17 falls per hour of free play.
+
+The withdrawal reflex: a spinal reflex. Signals from nociceptors reach the spinal cord, where interneurons trigger the muscles that pull
+the limb away, typically before the pain is consciously felt (StatPearls, "Physiology, Withdrawal Response"; Purves, Neuroscience).
+
+About twenty thousand genes: the human genome has roughly 20,000 protein-coding genes; catalogues give about 19,000-21,000
+(International Human Genome Sequencing Consortium, Nature, 21 Oct 2004; NHGRI; GENCODE / NCBI RefSeq / Ensembl counts).
+
+SCN9A, Nav1.7, a broken copy from each parent, 2006, northern Pakistan: Cox JJ et al., "An SCN9A channelopathy causes congenital
+inability to experience pain", Nature 444:894-898, 14 December 2006. SCN9A encodes the Nav1.7 sodium channel in pain-sensing
+neurons; affected people in three families from northern Pakistan carried two non-working copies (autosomal recessive) and had never
+felt pain in any part of the body, although touch was normal. Later work found more SCN9A mutations in other populations
+(Goldberg YP et al., Clinical Genetics, 2007). "A tiny gate" and "a doorbell with the wires cut" are the script's simplifications
+of an ion channel that lets a pain signal start.
+
+The boy who performed in the street: the index case in Cox et al. 2006 was a boy known to local doctors for "street theatre": he put
+knives through his arms and walked on burning coals without pain. He died before his fourteenth birthday after jumping off a house
+roof. The script does not name him and he is never drawn; the shot is a dusk street with no people.
+
+Acting hurt after football tackles: Cox et al. 2006 report that the older affected people knew what should hurt and acted as if in
+pain, including after football tackles.
+
+About one person in a million: CIP is very rare and its exact prevalence is unknown (MedlinePlus Genetics, "Congenital insensitivity
+to pain"). GeneReviews (NBK481553) gives an estimate of about one in a million based on known UK cases. The script says
+"It's thought to affect around one person in a million".
+
+No sense of smell, 2011: Weiss J et al., "Loss-of-function mutations in sodium channel Nav1.7 cause anosmia", Nature 472:186-190,
+2011. People with SCN9A loss-of-function CIP could not smell; Nav1.7 is needed in the olfactory sensory neurons to pass the signal on
+(MedlinePlus Genetics, "SCN9A gene").
+
+Smell and flavour: much of what people call flavour comes from smell (retronasal smell); taste on the tongue gives sweet, salty, sour,
+bitter and umami. The script says "much of", not a percentage, and lists four basic tastes for rhythm.
+
+Unnoticed fractures, mistaken for abuse, daily checks: in CIP, fractures and joint injuries often go unnoticed and old healed
+fractures turn up on X-rays; repeated unexplained injuries can be misdiagnosed as child abuse; care includes daily checks of the skin,
+mouth, eyes and joints for injuries that are not felt (GeneReviews NBK481553; case report PMC7849913; 2024 systematic review PMC11204641).
+
+Eyes: the corneal reflex (blinking and tearing when something touches the eye) depends on pain nerves and is absent in CIP, so all
+affected people are at risk of corneal injury (GeneReviews NBK481553).
+
+Hidden internal problems: with no pain at all, infections, dental problems and internal injuries give no pain warning
+(Cox et al. 2006: no pain "in any part of the body"; GeneReviews). The tooth, infection and appendix are examples of what pain normally warns about.
+
+Charcot joints by the mid-teens: a Charcot (neuropathic) joint is a joint destroyed by repeated injuries that are not felt, with bone
+breakdown at the joint edges, loosening and deformity. GeneReviews states that individuals with SCN9A and NTRK1 CIP will have at least
+one Charcot joint by their mid-teens (NBK481553). The paste file spells it "Sharko" so the voice says it correctly; captions show "Charcot".
+A broken bone heals in the position it is left in, which is why fractures are normally set and rested.
+
+Nav1.7 painkillers: since 2006, drug companies have tried to make selective Nav1.7 blockers as painkillers; none has yet worked well
+enough in clinical trials to be approved (Pain, 2025, "Discordance between preclinical and clinical testing of NaV1.7-selective
+inhibitors for pain", PubMed 39928833). A different sodium-channel drug that blocks Nav1.8 (suzetrigine) was approved in the US for
+acute pain on 30 January 2025; the script only says nobody has "fully cracked" Nav1.7.
+
+Things the script makes up for the story and does not claim as fact: the football match, the oven, the blister, the smell test jars,
+the three smoke alarms, the school X-ray, the consultant's letter, PE and the coach, and the Christmas Eve tease (the next episode's
+story).
+
+No real person is shown. The boy from the 2006 study is not named or drawn. The researchers are not named on screen.

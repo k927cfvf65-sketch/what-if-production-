@@ -41,6 +41,7 @@ def parse(path):
     for line in open(path):
         if line.lstrip().startswith('#') or not line.strip():
             continue
+        line = re.sub(r'\^[a-z-]+', ' ', line)          # Fish Audio delivery tags (^calm -> [calm] in the paste file) are not words
         for m in TOK.finditer(line):
             shot, cue, pause, shown, spoken, tail, word = m.groups()
             if shot:

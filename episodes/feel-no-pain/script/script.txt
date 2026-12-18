@@ -1,0 +1,173 @@
+# Marked narration script — What If You Were Born Unable to Feel Pain? (Mon 21 Dec 2026, Pillar A)
+# Words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# ^tag is a Fish Audio s3-pro delivery tag ([calm] [curious] [matter-of-fact] [thoughtful] [quietly] [pause] [emphasis]);
+#   make_paste.py turns it into [tag] for the paste file. It is not a word and is not aligned.
+# #/ marks a paragraph break in the paste file.
+# VOICE: one narrator for everything (Fish Audio, recorded by the owner). No character clips this episode.
+# Cast: YOU (same kid as Add a Zero: orange-red hoodie; shown as a baby, toddler, 7, 10 and 15) · MUM · DAD ·
+#   the midwife · the doctor / consultant · the teacher · Theo and classmates (extras).
+# Stage plates: DAY 5 · MONTH 6 · AGE 2 · AGE 3 · AGE 7 · AGE 10 · AGE 15.
+# Recurring motifs: the alarm (a red alarm light that never lights), the two nerve lanes, the gate, the ankle.
+# Theme line: pain isn't the problem. Pain is the alarm.
+# == COLD OPEN
+[o_park] Saturday morning. <foot> Football in the park.
+[o_jump] You jump for a header, <land> land badly... <bend> and your ankle bends the wrong way.
+#/
+[o_gasp] Everyone gasps. ^pause <smile> You just smile... <play> and keep playing.
+#/
+[o_rule] ^matter-of-fact You were born unable to feel pain. <super> It sounds like a superpower.
+[o_catch] ^quietly It's actually one of the most dangerous conditions a person can be born with.
+#/
+[o_alarm] Pain is your body's alarm system. <yours> Yours was never connected.
+[o_teens] ^thoughtful And by your teens, <joints> your joints will be wearing out like a pensioner's... <nothing> without you feeling a thing.
+#/
+[o_start] So let's go back to the very start. <day5> Day five. <heel> The heel prick.
+# == DAY 5
+#/
+[d_every] ^calm Every newborn in the UK gets one. <prick> A midwife pricks your heel <drops> and squeezes a few drops of blood onto a card, <screen> to screen for rare conditions.
+#/
+[d_scream] Most babies scream. <you> You don't. ^pause <watch> You just watch her, wide awake.
+#/
+[d_lab] ^matter-of-fact The card goes off to a lab, <ten> which checks it for about ten rare conditions.
+[d_list] Yours isn't on the list... <normal> so the results come back normal.
+[d_calm] Everyone agrees you're the calmest baby they've ever met.
+#/
+[d_jabs] At eight weeks, you get your first jabs. <howl> The baby before you howled the whole surgery down. ^pause <stare> You just stare at the nurse.
+#/
+[d_what] ^curious So what's missing? <skin> All through your skin, your muscles and your organs <noci> are tiny nerve endings called nociceptors. <damage> Damage detectors.
+[d_fire] When something cuts, crushes or burns you, <fire> they fire.
+#/
+[d_lanes] Normally, that signal travels on two lanes. <fast> A fast lane, at up to thirty metres a second... <ow> that's the sharp ow.
+[d_slow] And a slow lane, at around a metre a second... <ache> that's the dull ache that follows.
+#/
+[d_toe] From your toe to your brain is more than a metre. <stub> So when most people stub a toe, the sharp ow arrives first... <later> and the ache catches up a second or so later.
+[d_silent] ^pause In you, <both> both lanes are silent.
+# == MONTH 6
+#/
+[m_label] Month six. <teeth> First teeth.
+#/
+[m_push] ^calm Your first teeth start pushing through. <misery> Most babies are miserable. <curious> You're just... curious.
+[m_chew] You chew everything. <toys> Toys. <fingers> Fingers. ^pause <tongue> Your own tongue.
+#/
+[m_fact] ^matter-of-fact Babies born like you often bite their lips and tongues badly while their teeth come in, <stop> because nothing tells them to stop.
+[m_blood] Your parents find blood on your sleepsuit, <tears> but no tears.
+[m_teething] ^quietly They put it down to teething.
+# == AGE 2
+#/
+[k_label] Age two. <oven> The oven.
+#/
+[k_falls] ^matter-of-fact Toddlers learning to walk fall about seventeen times an hour. <teach> Every bump teaches them something. <corners> Where the corners are. <land> How to land.
+[k_you] You fall just as often. ^pause <nothing> But your falls teach you nothing.
+#/
+[k_walk] ^calm You're walking now, <kitchen> and the kitchen is the most interesting room in the house.
+[k_door] The oven door is warm. <hot> Then hot. <press> You press your hand flat against the glass... <leave> and leave it there.
+#/
+[k_reflex] ^curious For anyone else, this moment barely happens. <wait> When your skin touches something hot, the signal doesn't even wait for your brain.
+[k_spine] Your spinal cord yanks your hand back on its own. <name> It's called the withdrawal reflex, <before> and it fires before you've even noticed the pain.
+#/
+[k_never] ^quietly But that reflex runs on pain signals... <arrive> and yours never arrive.
+[k_mum] Your mum turns around to see a blister rising on your palm. <smiling> You're smiling at her.
+#/
+[k_answers] This time, the doctors want answers.
+# == AGE 3
+#/
+[g_label] Age three. <diag> The diagnosis.
+#/
+[g_test] ^matter-of-fact A genetic test finds it. <gene> One gene, out of about twenty thousand.
+[g_gate] It builds a tiny gate in your nerve cells, <nav> called {Nav1.7|Nav one point seven}... <start> and that gate is what lets a pain signal start.
+#/
+[g_parents] You inherited a broken copy from each parent. ^pause <never> So the gate never opens.
+[g_bell] It's like a doorbell with the wires cut. <press> Your body can press it all day long. ^pause <ring> Nothing rings.
+#/
+[g_rare] ^thoughtful It's thought to affect around one person in a million.
+[g_2006] And scientists only cracked it in {2006|two thousand and six}, <pak> by studying families in northern Pakistan <never> who had never felt pain at all.
+#/
+[g_boy] ^quietly It started with one boy who performed in the street. <coals> He walked on burning coals <knives> and pushed knives through his arms, <nothing> and felt nothing.
+[g_died] He died just before his fourteenth birthday, <roof> after jumping off a house roof.
+#/
+[g_more] ^pause Your doctors aren't finished, though. <one> Because there's one more test nobody thought to run.
+# == THE SECOND ALARM
+#/
+[s_jar] ^curious They hold a jar of coffee under your nose. <orange> Then an orange. <burnt> Then something burnt.
+[s_none] ^pause You can't smell any of them.
+#/
+[s_2011] ^matter-of-fact In {2011|two thousand and eleven}, researchers discovered that the same broken gate sits in the nerves inside your nose.
+[s_nogate] No gate... <nosmell> no smell. <smoke> Smoke. <gas> Gas. <off> Food that's gone off.
+#/
+[s_taste] ^curious It even changes dinner. <flavour> Much of what you call flavour is really smell. <get> So you get sweet, salty, sour and bitter... ^pause <else> and not much else.
+#/
+[s_two] ^quietly Your body is now missing two alarms.
+[s_alarms] That night, your dad fits three more smoke alarms.
+# == AGE 7
+#/
+[c_label] Age seven. <school> School.
+#/
+[c_fake] ^calm School teaches you the strangest skill of all. ^pause <how> How to fake it.
+#/
+[c_watch] ^matter-of-fact When other kids fall over, they wince and grab their knees. <copy> So you watch, and you copy.
+[c_study] The families in that {2006|two thousand and six} study did exactly the same, <tackle> acting hurt after football tackles, <expected> because they knew it was expected.
+#/
+[c_limp] ^thoughtful But you can't fake a limp you don't know you need.
+#/
+[c_teacher] One afternoon, your teacher notices you running a little strangely. <xray> An X-ray shows your shin is broken.
+[c_first] ^pause And it isn't the first. <older> There are older breaks there too, already healed... <knew> that you never knew about.
+#/
+[c_hard] ^quietly And that's when things get hard for your parents. <look> A child with old, unexplained fractures can look like a child who's being hurt at home.
+[c_invest] Families like yours have been investigated, <before> before anyone worked out the real cause.
+#/
+[c_letter] ^calm It takes a letter from your consultant to explain. <report> Your body simply doesn't report damage.
+#/
+[c_routine] So from now on, there's a routine. <night> Every night before bed, your parents check you from head to toe.
+[c_list] Skin. <joints> Joints. <mouth> Mouth. <eyes> Eyes. ^pause <looking> Looking for the injuries you can't feel.
+#/
+[c_rules] ^matter-of-fact And you learn rules to replace the feeling. <blood> If it's bleeding, tell someone. <swell> If it's swelling, tell someone. <wrong> If it looks wrong... tell someone.
+# == AGE 10
+#/
+[e_label] Age ten. <hidden> The hidden dangers.
+#/
+[e_eyes] ^matter-of-fact Even your eyes are at risk. <grit> When grit gets in, most people blink hard and keep blinking until it's gone. <too> That reflex runs on pain too.
+[e_cornea] People born like you are prone to scratches on the cornea, <window> the clear window at the front of the eye... <unnoticed> and they can go unnoticed.
+#/
+[e_inside] ^curious Then there's everything happening inside you. <report> Pain is how your body reports trouble from within.
+[e_list] A tooth going bad. <infection> An infection spreading. <appendix> An appendix about to burst.
+[e_warn] ^pause You won't get the warning. <off> You'll just feel... a little off.
+#/
+[e_dash] ^quietly So you learn to read your body like a dashboard. <fever> A fever. <swelling> A swelling. <shape> A joint that looks the wrong shape.
+[e_clues] Clues, instead of feelings.
+#/
+[e_pe] ^calm And in PE, you're unstoppable. <never> You never slow down. <sit> You never sit out. <coach> Your coach loves you for it. ^pause <problem> That's exactly the problem.
+# == AGE 15
+#/
+[j_label] Age fifteen. <break> The breaking point.
+#/
+[j_catch] ^calm And this is where it all catches up with you. <land> Every time you land badly, you keep going.
+[j_every] Every twist. <knock> Every knock. <wall> Every jump off a wall.
+[j_beg] ^pause A normal ankle would beg you to rest. <asks> Yours never asks.
+[j_heal] A broken bone still heals. <way> But it heals the way you leave it... <alone> and you never leave it alone.
+#/
+[j_name] ^matter-of-fact Doctors have a name for a joint worn down by injuries that were never felt. <charcot> A {Charcot|Sharko} joint.
+[j_bone] The bone crumbles at the edges, <loosen> the joint loosens, <shape> and it slowly changes shape.
+[j_mid] People born like you are expected to have at least one by their mid-teens.
+#/
+[j_park] ^quietly That ankle in the park, the one that bent the wrong way... <never> was never just one injury.
+[j_stack] It was hundreds of small ones, <years> stacked up over years.
+# == WHAT BREAKS FIRST
+#/
+[f_what] So... <first> what breaks first?
+#/
+[f_not] ^thoughtful Not your bones. <joints> Not your joints. ^pause <warning> The first thing that breaks is the ^emphasis warning.
+[f_follows] Everything else just follows.
+#/
+[f_news] ^calm There is a twist of good news, though. <copy> Ever since {2006|two thousand and six}, scientists have been trying to copy your broken gate on purpose...
+[f_pill] to build a painkiller that switches off {Nav1.7|Nav one point seven} in everyone else.
+[f_yet] ^pause Nobody has fully cracked it yet. <clue> But the clue came from people like you.
+#/
+[f_toe] ^quietly So the next time you stub your toe, <sharp> and that sharp ow arrives, <ache> followed by the slow ache... ^pause <thanks> maybe say thank you.
+[f_alarm] That's your alarm. <working> And it's working.
+# == NEXT
+#/
+[n_xmas] ^curious On Wednesday, it's Christmas Eve. <shops> The shops are packed.
+[n_tap] You tap your card at the till... <every> and every card machine in Britain says the same word. ^pause <declined> Declined.
+[n_end] |3.0|
