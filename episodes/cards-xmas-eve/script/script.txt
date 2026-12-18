@@ -1,0 +1,169 @@
+# Marked narration script — What Breaks First If Every Card Payment Stopped on Christmas Eve? (Wed 23 Dec 2026, Pillar B)
+# Words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# ^tag is a Fish Audio s3-pro delivery tag ([calm] [curious] [matter-of-fact] [thoughtful] [quietly] [pause] [emphasis]);
+#   make_paste.py turns it into [tag] for the paste file. It is not a word and is not aligned.
+# #/ marks a paragraph break in the paste file.
+# VOICE: one narrator for everything (Fish Audio, recorded by the owner). No character clips.
+# Picks up straight from the end of Monday's episode ("...every card machine in Britain says the same word. Declined.").
+# Cast: YOU (same kid: red hoodie) · MUM · NANA JUNE (sage cardigan, round glasses, white bun) · the cashier ·
+#   the bus driver · the corner shopkeeper · neighbours (extras).
+# Stage plates: HOUR 1 · HOUR 3 · HOUR 6 · HOUR 8 · DAY 1 · DAY 3 · DAY 7. A clock in the corner keeps the time.
+# Recurring motifs: the card machine and its DECLINED screen, the cash machine, Nana's biscuit tin, the shop's tab book.
+# Theme line: when the cards stop, the backup breaks first. The oldest payment system there is, people trusting each other, holds.
+# == COLD OPEN (matches the thumbnail: a huge red DECLINED card machine, a queue of panicked shoppers behind)
+[o_till] Christmas Eve. <nine> Nine o'clock in the morning. <packed> The supermarket is already packed.
+#/
+[o_tap] You reach the front of the queue with a trolley full of Christmas dinner. <tap> You tap your card... ^pause <declined> ^emphasis Declined.
+#/
+[o_again] You try again. <again> Declined. <behind> The man behind you, holding a turkey, tries his. <his> Declined.
+#/
+[o_shop] ^quietly And across the whole shop... <every> every till is saying the same word.
+#/
+[o_rule] ^matter-of-fact At nine o'clock this morning, every card payment in Britain stopped. <list> Debit cards. <credit> Credit cards. <phones> Phones and watches.
+#/
+[o_long] And they won't come back until the new year.
+#/
+[o_catch] It sounds like a hassle. ^thoughtful <test> It's actually the quickest way to find out what Britain really runs on.
+#/
+[o_promise] By New Year's Eve, <atm> the cash machines will be empty, <bus> the buses won't let you on... ^pause <nana> and the richest person on your street will be your nana.
+#/
+[o_start] So... <what> what breaks first? <hour1> Let's start right here. <till> Hour one.
+# == HOUR 1 · 9:00 AM
+#/
+[h_label] ^calm Nobody moves at first. <cashier> The cashier smiles and says it'll be back in a minute. <always> It's always back in a minute.
+#/
+[h_phone] Someone tries their phone. <watch> Someone tries their watch. <shake> A man in a reindeer jumper is shaking his card... <help> as if that might help.
+#/
+[h_fact] ^matter-of-fact In {2024|twenty twenty-four}, nearly two in every three payments in Britain were made with a card. <cash> Cash was used for fewer than one in ten.
+[h_habit] Most of the people in this queue haven't carried a banknote in months.
+#/
+[h_before] ^curious It's happened before... <little> a little. <2018> On the first of June, {2018|twenty eighteen}, one faulty switch in one data centre broke part of the Visa network.
+[h_failed] About five million card payments failed across Europe... <uk> almost half of them here. <night> Later that night, it was working again.
+#/
+[h_back] ^pause This time, it isn't.
+#/
+[h_leave] So the queue does something strange. <trolley> People leave their trolleys in the aisles... <door> and walk out of the shop. <same> All of them heading for the same place.
+# == HOUR 3 · 12:00 PM
+#/
+[a_label] Hour three. <cashm> The cash machine.
+[a_still] ^curious Here's the odd thing. <link> Cash machines in Britain run on their own network... <works> so they still work.
+#/
+[a_queue] The queue for the one on your high street goes past the bakery... <corner> and round the corner. <cold> It's freezing. <nobody> Nobody leaves.
+#/
+[a_fact] ^matter-of-fact On a normal Christmas Eve, Britain already takes out about {£350 million|three hundred and fifty million pounds} from cash machines. <busy> It's one of the busiest days of the year for cash.
+#/
+[a_minute] Last year, the people who run that network predicted the busiest minute of the whole year. <time> Thirteen minutes past twelve, on Christmas Eve. <8000> Almost eight thousand withdrawals... in a single minute.
+[a_today] ^quietly Today, that minute lasts all morning.
+#/
+[a_hold] A cash machine only holds so many notes. <count> There are around {42,000|forty-two thousand} of them in the whole country... <people> for nearly {70 million|seventy million} people.
+#/
+[a_empty] Just after midday, the screen on yours changes. ^pause <out> Sorry. <service> Temporarily out of service.
+#/
+[a_groan] The whole queue groans at once. <next> Someone says there's another machine by the station. <run> Forty people start walking very fast.
+# == HOUR 6 · 3:00 PM
+#/
+[b_label] Hour six. <home> Getting home.
+[b_bus] ^calm You head for the bus. <tap> These days, almost everyone just taps on.
+#/
+[b_fact] ^matter-of-fact In London, you haven't been able to pay a bus fare with cash at all since {July 2014|July twenty fourteen}. <tap2> It's tap, or nothing. ^pause <nothing> Today, it's nothing.
+#/
+[b_driver] The bus pulls up anyway. <driver> The driver looks at your card... <shake> and shakes his head. <coins> He isn't allowed to take coins either. ^quietly <doors> The doors close.
+#/
+[b_car] So Mum comes to pick you up instead. <barrier> The car park barrier wants a card. <pump> So does the petrol pump. <light> And the fuel light is already on.
+#/
+[b_taxi] The taxi rank has a sign. <cardonly> Card only. <walk> ^quietly So you walk home... <dark> and by four o'clock, it's dark.
+# == HOUR 8 · 5:00 PM
+#/
+[c_label] Hour eight. <shop> The corner shop.
+[c_sign] ^curious The little shop at the end of your road has a new sign in the window, written in marker pen. <cash> Cash only.
+#/
+[c_queue] Inside, the shelves are nearly bare. <cranberry> Two jars of cranberry sauce. <pies> A box of mince pies. <empty> And a queue of people... with empty pockets.
+#/
+[c_change] The shopkeeper has a new problem, too. <change> She's running out of change. <round> Everything costs a round number now. <fiver> Mince pies... a fiver.
+#/
+[c_fact] ^matter-of-fact Around six in every hundred adults in Britain still use cash for most or all of their shopping. <yesterday> Yesterday, that sounded old-fashioned. <today> Today, it sounds like a plan.
+#/
+[c_nana] And then there's Nana June. <tin> Nana has a biscuit tin on top of her wardrobe. <never> She's never told anyone what's in it.
+#/
+[c_notes] ^pause It's notes. <years> Years of them.
+#/
+[c_rich] ^quietly Tonight, the richest person on your street is wearing fluffy slippers.
+# == DAY 1 · CHRISTMAS DAY
+#/
+[x_label] Day one. <xmas> Christmas Day.
+[x_quiet] ^calm And here's the strange part. <stop> Christmas Day is the one day Britain was going to stop shopping anyway.
+#/
+[x_law] ^matter-of-fact In England and Wales, big shops aren't allowed to open on Christmas Day at all. <2004> It's been the law since {2004|two thousand and four}.
+#/
+[x_tree] Your presents are already under the tree. ^quietly <week> Good thing you bought them last week.
+#/
+[x_swap] So your street does something it hasn't done in years. <swaps> It swaps. <sprouts> You've got too many sprouts. <gravy> Next door has no gravy.
+#/
+[x_custard] Number twelve has custard... <why> and nobody knows why.
+#/
+[x_lunch] ^pause It's the best Christmas lunch you've ever had. <paid> Nobody paid for any of it.
+#/
+[x_online] Online, the Boxing Day sales are meant to start at midnight. <spin> Every checkout page just spins... <spins> and spins.
+#/
+[x_fact] ^thoughtful Right now, there are about {£90 billion|ninety billion pounds} in Bank of England notes out there. <wallets> In wallets. <drawers> In drawers. <tins> In biscuit tins.
+#/
+[x_reach] The money hasn't gone anywhere. ^pause <reach> You just can't reach yours.
+# == DAY 3
+#/
+[t_label] Day three. <food> Food.
+[t_nine] ^matter-of-fact There's a line people in Parliament like to quote. <anarchy> Britain is only ever nine meals from anarchy.
+#/
+[t_count] Three meals a day. <three> Three days. ^pause <today> Today is day three.
+#/
+[t_shops] ^calm The supermarkets are open again... <cashonly> but only for cash. <car> The queue goes round the car park. <loaves> There's a sign on the door. Two loaves each.
+#/
+[t_idea] And then someone has an idea. <card> Your money isn't inside your card. <account> It's in your bank account.
+#/
+[t_other] ^curious And bank transfers run on a completely different system. <wages> Wages still arrive. <bills> Bills still go out. <only> It's only the cards that stopped.
+#/
+[t_sort] So the shops start taping their account number to the till. <friend> You pay for your bread the way you'd pay back a friend. <slow> It's slow. <works> But it works.
+#/
+[t_cheque] Somebody's grandad finds a chequebook. <2025> In {2025|twenty twenty-five}, Britain used about {79 million|seventy-nine million} cheques. <fewer> That's fewer than one payment in every six hundred.
+[t_never] You've never even seen one.
+#/
+[t_bank] And Nana June has become the bank of your street. <lends> She lends out twenty pounds at a time... <diary> and writes every single one in the back of her diary.
+#/
+[t_none] ^quietly Nine meals come and go. <no> There's no anarchy. <queues> Just very long queues... <patient> and a lot of people being unusually patient.
+# == DAY 7 · NEW YEAR'S EVE
+#/
+[n_label] Day seven. <nye> New Year's Eve.
+#/
+[n_tab] ^calm By now, the corner shop has stopped asking for money at all. <book> There's a notebook by the till. <names> Names, and what everyone owes. <tab> A tab.
+#/
+[n_trust] ^thoughtful The shopkeeper knows you. <mum> She knows your mum. <back> She knows you'll pay her back.
+#/
+[n_1970] ^matter-of-fact This has really happened. <ireland> In {1970|nineteen seventy}, the banks in Ireland went on strike... <six> for more than six months.
+#/
+[n_pubs] With the banks shut, pubs and shops became the banks. <cheques> People paid each other with cheques that couldn't be cashed... <hand> passed from hand to hand, like money.
+[n_going] ^quietly And the country kept going... <trust> because people knew who they could trust.
+# == THE ANSWER
+#/
+[f_what] ^pause So... <what> what breaks first?
+#/
+[f_not] Not the shops. <banks> Not the banks. <first> The first thing that breaks is the backup... <atm> the cash machine.
+[f_once] Everyone runs to it at once, <empty> and by lunchtime it's empty.
+#/
+[f_follows] Then the bus. <park> The car park. <pump> The petrol pump. <everything> Everything that only knows how to say ^emphasis tap.
+#/
+[f_holds] ^thoughtful But the thing that never breaks is the oldest payment system there is. <trust> People trusting each other.
+#/
+[f_list] A tab. <tin> A biscuit tin. <gravy> A neighbour with spare gravy.
+#/
+[f_midnight] At midnight, as the fireworks start, <beep> every card machine in Britain beeps back to life.
+[f_crisps] ^pause You tap your card at the all-night garage for a bag of crisps. <approved> Approved.
+#/
+[f_morning] ^quietly And the next morning, the first thing you do... <pay> is pay off your tab.
+# == NEXT
+#/
+[z_q] ^curious So here's my question. <you> If every card stopped tomorrow, how long would the cash in your pocket last? <comments> Tell me in the comments.
+#/
+[z_next] ^calm And on Friday... <muscle> you wake up with an extra pound of muscle. <tomorrow> Tomorrow, another one. <every> Every single day.
+#/
+[z_tease] By the end of the month, your clothes won't fit. ^pause <year> By the end of the year... <door> you won't fit through your own front door.

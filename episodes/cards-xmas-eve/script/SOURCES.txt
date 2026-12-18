@@ -1,0 +1,62 @@
+SOURCES — What Breaks First If Every Card Payment Stopped on Christmas Eve? (checked 18 Dec 2026; figures rounded)
+
+The story is fiction: a nationwide card shutdown from 9am on Christmas Eve to midnight on New Year's Eve, and everyone in it
+(you, Mum, Nana June, the cashier, the bus driver, the shopkeeper, the neighbours). Nothing like this has happened in the UK.
+Every fact the narrator states is real, as listed below. The story assumes that cash machines, bank transfers and cheques keep working
+because each runs on its own system, separate from the card networks.
+
+Nearly two in three payments by card, cash fewer than one in ten (2024): UK Finance, UK Payment Markets Report 2025 (2024 data).
+Cards made up about 64% of all UK payments; cash fell to 4.4 billion payments, about 9% of the total, the first time below 10%.
+
+Visa outage, 1 June 2018: a partial failure of a switch in Visa's primary UK data centre stopped the backup switch taking over.
+About 5.2 million of 51.2 million Visa transactions in Europe failed, about 2.4 million of them in the UK ("almost half").
+Disruption began at about 14:35; Visa had shut down the faulty system by about 19:10, and the incident officially ended at 00:45
+the next day (Visa Europe letter to the Treasury Committee, June 2018; Computer Weekly, 19 June 2018; Bank of England supervisory action,
+8 March 2019). The script says "later that night, it was working again".
+
+Cash machines on their own network: most UK cash machine withdrawals are switched by LINK, the UK's ATM network, not by the card
+payment schemes (link.co.uk, "The ATM Network"). In real life you still use your debit card at a cash machine; in the story, only
+card payments stop, so cash machines keep working.
+
+About £350 million on Christmas Eve: LINK recorded £353 million withdrawn from its machines on Christmas Eve 2025, the second-busiest
+day of 2025 after 19 December (£355 million) (LINK figures for December 2025, as reported by PA, early 2026).
+LINK carries most, not all, UK ATM withdrawals, so the national total is a little higher. "One of the busiest days of the year" fits both.
+
+Busiest minute, 12:13 on Christmas Eve, almost 8,000 withdrawals: LINK's forecast for Christmas Eve 2025 ("The peak minute for cash
+withdrawals is expected to be 12:13 on the 24th with almost 8,000 cash withdrawals taking place a minute") (LINK, "Christmas Eve
+forecast to be busiest day of the year for cash..." December 2025). The script says LINK "predicted" it, because it was a forecast.
+
+Around 42,000 cash machines: LINK, end of 2025: 42,403 cash machines in the UK (33,710 free to use, 8,693 charging), down from 44,569
+a year earlier (LINK year-end 2025 figures, link.co.uk news, early 2026).
+
+Nearly 70 million people: ONS mid-2024 population estimate for the UK, about 69.3 million (published 2025).
+
+London buses cash-free since July 2014: TfL stopped taking cash on London buses on Sunday 6 July 2014; cash was about 1% of
+bus journeys by then (TfL press release, 2014). Elsewhere in the UK, many buses still take cash; the story is set where you tap.
+
+About six in every hundred adults use cash for most or all shopping: FCA research note, July 2024, from the Financial Lives 2022
+survey: about 6% of UK adults rely on cash for most or all of their purchases.
+
+Big shops closed on Christmas Day since 2004: Christmas Day (Trading) Act 2004, in force 9 December 2004. Shops over 280 square metres
+of sales floor may not open on Christmas Day in England and Wales. Scotland has its own law (Christmas Day and New Year's Day
+Trading (Scotland) Act 2007).
+
+About £90 billion in Bank of England notes: Bank of England notes in circulation were about £91.5 billion at the end of February 2026
+(£85.9 billion a year earlier); the figure peaks each December (Bank of England, banknote circulation data). This total includes notes
+held by banks and in cash machines as well as by the public.
+
+"Nine meals from anarchy": the saying was quoted in the House of Lords by Lord Cameron of Dillington, former chair of the Countryside
+Agency, on 2 November 2017 (Hansard). The script calls it "a line people in Parliament like to quote". Its exact first use is unclear.
+
+Bank transfers on a different system: UK bank transfers run on Faster Payments, Bacs (wages, bills, Direct Debits) and CHAPS, operated
+by Pay.UK and the Bank of England, separate from the card networks (Pay.UK; Bank of England, "Payment and settlement").
+
+About 79 million cheques in 2025, fewer than one payment in six hundred: Pay.UK, 79 million cheques cleared through the Image Clearing
+System in 2025, down 15.7% (worth about £113 billion). UK Finance, UK Payment Markets Report 2026: 49.7 billion payments in total in
+2025. 79 million / 49.7 billion is about 1 in 630.
+
+Irish bank strike, 1970: the Irish banks were closed by a strike from 1 May to 17 November 1970 (more than six months). Pubs and shops
+cashed cheques and acted as informal banks, and uncleared cheques and IOUs circulated as money; the economy kept going with little
+damage (Irish Times archive; Bank of England "Bank Underground" blog, 2016; Antoin Murphy, "Money in an economy without banks", 1978).
+
+Friday's episode tease (a pound of muscle a day) is a hypothetical, not a claim.
