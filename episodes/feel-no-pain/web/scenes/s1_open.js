@@ -92,7 +92,7 @@ shot('o_park', FI, (S, t) => {
 }, { vig: 0.42, over: (ctx, S, t) => {
   if (t < 1.42) {
     const s = shoeAt(); ring(ctx, s.x, s.y, 70, 44, (t - 0.25) / 0.4);
-    bigWords(ctx, [['FEELS', '#ffffff', 150], ['NOTHING', '#FFD23F', 170]], 1, 70, 200);
+    bigWords(ctx, [['I FEEL', '#ffffff', 150], ['NOTHING.', '#FFD23F', 170]], 1, 70, 200);   // same words as the thumbnail
   }
   rewind(ctx, t < 1.42 ? clamp((t - 1.12) / 0.3) : clamp(1 - (t - 1.42) / 0.25), S.T);
   if (t > 1.42) tag(ctx, 330, 860, 'Saturday morning', 'time', tagIn(t, 1.75), { rot: -0.04 });
