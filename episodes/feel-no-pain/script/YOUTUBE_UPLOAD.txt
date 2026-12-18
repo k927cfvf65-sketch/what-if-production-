@@ -1,0 +1,80 @@
+YOUTUBE UPLOAD SHEET — What If You Were Born Unable to Feel Pain? (prepared 18 Dec 2026)
+
+Upload slot: Monday 21 December 2026, 5pm UK time (growth plan, slot 1, pillar A).
+Render: RENDER_STATS
+Narration: your own Fish Audio recording, used in full, at its original speed and in its original order.
+
+FILES
+- Video: build/feel-no-pain_final.mp4 (1920x1080, 60 fps, H.264 + AAC 48 kHz)
+- Thumbnail (1280x720): thumbs/feel-no-pain_thumbnail.jpg (grinning in a red hoodie, thumbs up, standing on an ankle bent sideways, two friends gasping, warm orange park, "FEELS NOTHING")
+- Captions: build/feel-no-pain_captions_en.srt (made from the exact word timings)
+
+TITLE OPTIONS (use 1; the plan picked it, and it says exactly what the video is)
+1. What If You Were Born Unable to Feel Pain?
+2. What If You Could Never Feel Pain, From the Day You Were Born?
+3. What If Your Body's Pain Alarm Was Never Connected?
+
+DESCRIPTION (copy from the next line to the hashtags)
+What if you were born unable to feel pain? In this animated what-if story, we follow you from a heel prick at five days old to a worn-out ankle at fifteen, and find out what breaks first.
+
+It's a real condition. One gene, SCN9A, builds a tiny gate in your nerve cells called Nav1.7, and pain signals can't start without it. Break both copies and the alarm never rings: no ow, no ache, and, it turns out, no sense of smell.
+
+The story is fiction. The condition and the facts are real, and the sources are below.
+
+Would you switch off pain if you could? Tell me in the comments.
+
+Chapters
+0:00 The ankle in the park
+0:31 Day five: the heel prick
+1:12 The two lanes of pain
+1:52 Month six: first teeth
+2:16 Age two: the oven
+3:09 Age three: the diagnosis
+3:38 How scientists cracked it
+4:05 The smell test
+4:41 Age seven: school
+5:19 Old breaks, hard questions
+6:01 Age ten: the hidden dangers
+6:54 Age fifteen: the breaking point
+7:43 What breaks first?
+8:20 Next: Christmas Eve
+
+Sources (checked December 2026)
+- Heel prick: NHS newborn blood spot screening, usually at 5 days old, checks for about 10 rare conditions; congenital insensitivity to pain is not one of them (nhs.uk; gov.uk programme overview).
+- First jabs at 8 weeks: NHS routine childhood vaccination schedule (nhs.uk; UKHSA).
+- Two lanes of pain: fast A-delta fibres at about 5-30 m/s carry the sharp first pain; slow C fibres at about 0.5-2 m/s carry the dull ache (Purves et al., Neuroscience, NCBI Bookshelf).
+- Biting lips, tongue and fingers while teeth come in is typical of the condition (GeneReviews, Congenital Insensitivity to Pain Overview, NCBI Bookshelf NBK481553).
+- Toddlers fall about 17 times an hour: Adolph et al., Psychological Science, 2012.
+- The withdrawal reflex runs through the spinal cord (StatPearls, Physiology, Withdrawal Response).
+- About 20,000 human genes (International Human Genome Sequencing Consortium, Nature, 2004; NHGRI).
+- SCN9A and Nav1.7, a broken copy from each parent, families in northern Pakistan: Cox et al., "An SCN9A channelopathy causes congenital inability to experience pain", Nature, 14 December 2006. The study also describes the boy who performed in the street and older family members acting hurt after football tackles.
+- About one person in a million: the exact number is unknown; GeneReviews gives an estimate of about one in a million from known UK cases (MedlinePlus Genetics; NBK481553).
+- No sense of smell: Weiss et al., "Loss-of-function mutations in sodium channel Nav1.7 cause anosmia", Nature, 2011.
+- Unnoticed fractures, misdiagnosis as abuse, daily body checks, eye injuries: GeneReviews NBK481553; case report PMC7849913; 2024 systematic review PMC11204641.
+- Charcot joints by the mid-teens: GeneReviews NBK481553.
+- Nav1.7 painkillers: no selective Nav1.7 blocker has yet been approved (Pain, 2025, PubMed 39928833).
+The football match, the oven, the smell jars, the smoke alarms, the school X-ray and the letter are made up for the story. No real person is shown.
+
+#WhatIf #Animation #WhatBreaksFirst
+
+TAGS (under 500 characters; paste as one line)
+what if you were born unable to feel pain, born unable to feel pain, cant feel pain, congenital insensitivity to pain, what if animation, animated story, what breaks first, how pain works, why we feel pain, SCN9A, Nav1.7, Charcot joint, withdrawal reflex, rare genetic condition, no sense of smell
+
+SETTINGS IN YOUTUBE STUDIO
+- Schedule: upload as Private, then Visibility > Schedule > Monday 21 December 2026, 17:00, time zone United Kingdom (GMT).
+- Audience: "No, it's not made for kids". The story mentions a boy who died, broken bones and parents being investigated, which suits a general audience rather than a kids' video. It also keeps comments, end screens and thumbnail tests switched on.
+- Age restriction: No. Nothing is graphic; injuries are shown as cartoons and X-ray sketches, and the boy from the 2006 study is never drawn.
+- Altered or synthetic content: Yes. The narrator is an AI voice made in Fish Audio. Ticking Yes yourself keeps your record clean; YouTube says disclosing doesn't limit reach or monetisation. Because the video is animated, the note sits in the description, not over the player.
+- Paid promotion: No.
+- Category: Entertainment (the plan's channel default).
+- Video language and caption language: English. Caption certification: "This content has never aired on television in the US."
+- Captions: optional upload of the .srt. The captions are already burned into the picture, so viewers who switch CC on will see both.
+- Licence: Standard YouTube Licence. Shorts remixing: allow.
+- Comments: on. Pin a comment: "If you could switch off pain for one day, would you? What would you do with it?"
+- Playlist: add it to "What If You...".
+- End screen: 8:29 to the end, over the declined card machines and the "What breaks first if every card payment stopped on Christmas Eve?" banner. Put a Subscribe element and one video element in the top half, so they don't cover the banner along the bottom. Until Wednesday's video is out, use "Best for viewer". On Wednesday, after it goes public, edit this end screen to point to the Christmas Eve video, and add "Watch next:" with its link to the description.
+- Chapters: the list in the description switches them on (first at 0:00, at least three, each at least 10 seconds).
+- Thumbnail test: there is one thumbnail this time. If you want to test, make a second one later and use "Test & compare" in YouTube Studio on a computer.
+
+ONE THING TO KNOW
+- The narration says "On Wednesday, it's Christmas Eve." This year Christmas Eve is a Thursday; Wednesday is the day the next video goes out. On screen the end reads "Next video: Wednesday" and then "Christmas Eve", and the final banner says "New video on Wednesday", so the picture stays accurate. If you'd like the spoken line to match exactly, you could re-record that one sentence as "On Wednesday: Christmas Eve." and send it over.
