@@ -1,0 +1,12557 @@
+{
+"files": [
+{
+"file": "narrator_all_v1.wav",
+"dur": 511.243,
+"offset": 0.0
+}
+],
+"words": [
+{
+"w": "Saturday",
+"n": "saturday",
+"file": "narrator_all_v1.wav",
+"t0": 0.0,
+"t1": 0.48,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "morning.",
+"n": "morning",
+"file": "narrator_all_v1.wav",
+"t0": 0.48,
+"t1": 0.97,
+"sent": 0,
+"src": "align"
+},
+{
+"w": "Football",
+"n": "football",
+"file": "narrator_all_v1.wav",
+"t0": 1.31,
+"t1": 1.92,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 1.92,
+"t1": 2.0,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 2.0,
+"t1": 2.06,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "park.",
+"n": "park",
+"file": "narrator_all_v1.wav",
+"t0": 2.06,
+"t1": 2.53,
+"sent": 1,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 2.95,
+"t1": 3.15,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "jump",
+"n": "jump",
+"file": "narrator_all_v1.wav",
+"t0": 3.15,
+"t1": 3.44,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 3.44,
+"t1": 3.67,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 3.67,
+"t1": 3.7,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "header,",
+"n": "header",
+"file": "narrator_all_v1.wav",
+"t0": 3.7,
+"t1": 4.18,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "land",
+"n": "land",
+"file": "narrator_all_v1.wav",
+"t0": 4.44,
+"t1": 4.87,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "badly...",
+"n": "badly",
+"file": "narrator_all_v1.wav",
+"t0": 4.87,
+"t1": 5.47,
+"sent": 2,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 5.78,
+"t1": 5.93,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 5.93,
+"t1": 6.1,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "ankle",
+"n": "ankle",
+"file": "narrator_all_v1.wav",
+"t0": 6.1,
+"t1": 6.47,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "bends",
+"n": "bends",
+"file": "narrator_all_v1.wav",
+"t0": 6.47,
+"t1": 6.92,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 6.92,
+"t1": 6.99,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "wrong",
+"n": "wrong",
+"file": "narrator_all_v1.wav",
+"t0": 6.99,
+"t1": 7.38,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "way.",
+"n": "way",
+"file": "narrator_all_v1.wav",
+"t0": 7.38,
+"t1": 7.75,
+"sent": 3,
+"src": "align"
+},
+{
+"w": "Everyone",
+"n": "everyone",
+"file": "narrator_all_v1.wav",
+"t0": 8.37,
+"t1": 8.88,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "gasps.",
+"n": "gasps",
+"file": "narrator_all_v1.wav",
+"t0": 8.88,
+"t1": 9.61,
+"sent": 4,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 10.3,
+"t1": 10.46,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 10.46,
+"t1": 10.69,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "smile...",
+"n": "smile",
+"file": "narrator_all_v1.wav",
+"t0": 10.69,
+"t1": 11.45,
+"sent": 5,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 11.5,
+"t1": 11.66,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "keep",
+"n": "keep",
+"file": "narrator_all_v1.wav",
+"t0": 11.66,
+"t1": 11.92,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "playing.",
+"n": "playing",
+"file": "narrator_all_v1.wav",
+"t0": 11.92,
+"t1": 12.47,
+"sent": 6,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 12.95,
+"t1": 13.15,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "were",
+"n": "were",
+"file": "narrator_all_v1.wav",
+"t0": 13.15,
+"t1": 13.26,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "born",
+"n": "born",
+"file": "narrator_all_v1.wav",
+"t0": 13.26,
+"t1": 13.74,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "unable",
+"n": "unable",
+"file": "narrator_all_v1.wav",
+"t0": 13.74,
+"t1": 14.24,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 14.24,
+"t1": 14.33,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "feel",
+"n": "feel",
+"file": "narrator_all_v1.wav",
+"t0": 14.33,
+"t1": 14.61,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "pain.",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 14.61,
+"t1": 15.1,
+"sent": 7,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 15.44,
+"t1": 15.59,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "sounds",
+"n": "sounds",
+"file": "narrator_all_v1.wav",
+"t0": 15.59,
+"t1": 15.94,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 15.94,
+"t1": 16.08,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 16.08,
+"t1": 16.12,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "superpower.",
+"n": "superpower",
+"file": "narrator_all_v1.wav",
+"t0": 16.12,
+"t1": 16.96,
+"sent": 8,
+"src": "align"
+},
+{
+"w": "It's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 17.32,
+"t1": 17.59,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "actually",
+"n": "actually",
+"file": "narrator_all_v1.wav",
+"t0": 17.59,
+"t1": 18.1,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 18.1,
+"t1": 18.29,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 18.29,
+"t1": 18.37,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 18.37,
+"t1": 18.44,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "most",
+"n": "most",
+"file": "narrator_all_v1.wav",
+"t0": 18.44,
+"t1": 18.71,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "dangerous",
+"n": "dangerous",
+"file": "narrator_all_v1.wav",
+"t0": 18.71,
+"t1": 19.32,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "conditions",
+"n": "conditions",
+"file": "narrator_all_v1.wav",
+"t0": 19.32,
+"t1": 19.94,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 19.94,
+"t1": 19.98,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "person",
+"n": "person",
+"file": "narrator_all_v1.wav",
+"t0": 19.98,
+"t1": 20.41,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "can",
+"n": "can",
+"file": "narrator_all_v1.wav",
+"t0": 20.41,
+"t1": 20.56,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "be",
+"n": "be",
+"file": "narrator_all_v1.wav",
+"t0": 20.56,
+"t1": 20.67,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "born",
+"n": "born",
+"file": "narrator_all_v1.wav",
+"t0": 20.67,
+"t1": 21.01,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "with.",
+"n": "with",
+"file": "narrator_all_v1.wav",
+"t0": 21.01,
+"t1": 21.35,
+"sent": 9,
+"src": "align"
+},
+{
+"w": "Pain",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 21.78,
+"t1": 22.17,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 22.17,
+"t1": 22.27,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 22.27,
+"t1": 22.39,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "body's",
+"n": "body's",
+"file": "narrator_all_v1.wav",
+"t0": 22.39,
+"t1": 22.79,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "alarm",
+"n": "alarm",
+"file": "narrator_all_v1.wav",
+"t0": 22.79,
+"t1": 23.2,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "system.",
+"n": "system",
+"file": "narrator_all_v1.wav",
+"t0": 23.2,
+"t1": 23.71,
+"sent": 10,
+"src": "align"
+},
+{
+"w": "Yours",
+"n": "yours",
+"file": "narrator_all_v1.wav",
+"t0": 23.94,
+"t1": 24.38,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "narrator_all_v1.wav",
+"t0": 24.38,
+"t1": 24.55,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 24.55,
+"t1": 24.82,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "connected.",
+"n": "connected",
+"file": "narrator_all_v1.wav",
+"t0": 24.82,
+"t1": 25.42,
+"sent": 11,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 25.77,
+"t1": 25.93,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "by",
+"n": "by",
+"file": "narrator_all_v1.wav",
+"t0": 25.93,
+"t1": 26.09,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 26.09,
+"t1": 26.23,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "teens,",
+"n": "teens",
+"file": "narrator_all_v1.wav",
+"t0": 26.23,
+"t1": 26.99,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 26.99,
+"t1": 27.17,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "joints",
+"n": "joints",
+"file": "narrator_all_v1.wav",
+"t0": 27.17,
+"t1": 27.6,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "will",
+"n": "will",
+"file": "narrator_all_v1.wav",
+"t0": 27.6,
+"t1": 27.72,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "be",
+"n": "be",
+"file": "narrator_all_v1.wav",
+"t0": 27.72,
+"t1": 27.83,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "wearing",
+"n": "wearing",
+"file": "narrator_all_v1.wav",
+"t0": 27.83,
+"t1": 28.3,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "out",
+"n": "out",
+"file": "narrator_all_v1.wav",
+"t0": 28.3,
+"t1": 28.5,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 28.5,
+"t1": 28.68,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 28.68,
+"t1": 28.72,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "pensioner's...",
+"n": "pensioner's",
+"file": "narrator_all_v1.wav",
+"t0": 28.72,
+"t1": 29.65,
+"sent": 12,
+"src": "align"
+},
+{
+"w": "without",
+"n": "without",
+"file": "narrator_all_v1.wav",
+"t0": 29.65,
+"t1": 30.03,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 30.03,
+"t1": 30.14,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "feeling",
+"n": "feeling",
+"file": "narrator_all_v1.wav",
+"t0": 30.14,
+"t1": 30.58,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 30.58,
+"t1": 30.62,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "thing.",
+"n": "thing",
+"file": "narrator_all_v1.wav",
+"t0": 30.62,
+"t1": 31.11,
+"sent": 13,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 31.38,
+"t1": 31.5,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "let's",
+"n": "let's",
+"file": "narrator_all_v1.wav",
+"t0": 31.5,
+"t1": 31.74,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "go",
+"n": "go",
+"file": "narrator_all_v1.wav",
+"t0": 31.74,
+"t1": 31.88,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "back",
+"n": "back",
+"file": "narrator_all_v1.wav",
+"t0": 31.88,
+"t1": 32.18,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 32.18,
+"t1": 32.28,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 32.28,
+"t1": 32.37,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "very",
+"n": "very",
+"file": "narrator_all_v1.wav",
+"t0": 32.37,
+"t1": 32.65,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "start.",
+"n": "start",
+"file": "narrator_all_v1.wav",
+"t0": 32.65,
+"t1": 33.17,
+"sent": 14,
+"src": "align"
+},
+{
+"w": "Day",
+"n": "day",
+"file": "narrator_all_v1.wav",
+"t0": 33.54,
+"t1": 33.75,
+"sent": 15,
+"src": "align"
+},
+{
+"w": "five.",
+"n": "five",
+"file": "narrator_all_v1.wav",
+"t0": 33.75,
+"t1": 34.33,
+"sent": 15,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 34.66,
+"t1": 34.77,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "heel",
+"n": "heel",
+"file": "narrator_all_v1.wav",
+"t0": 34.77,
+"t1": 35.1,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "prick.",
+"n": "prick",
+"file": "narrator_all_v1.wav",
+"t0": 35.1,
+"t1": 35.53,
+"sent": 16,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 36.27,
+"t1": 36.57,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "newborn",
+"n": "newborn",
+"file": "narrator_all_v1.wav",
+"t0": 36.57,
+"t1": 37.09,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 37.09,
+"t1": 37.18,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 37.18,
+"t1": 37.26,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "UK",
+"n": "uk",
+"file": "narrator_all_v1.wav",
+"t0": 37.26,
+"t1": 37.76,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "gets",
+"n": "gets",
+"file": "narrator_all_v1.wav",
+"t0": 37.76,
+"t1": 38.05,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "one.",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 38.05,
+"t1": 38.4,
+"sent": 17,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 38.89,
+"t1": 38.95,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "midwife",
+"n": "midwife",
+"file": "narrator_all_v1.wav",
+"t0": 38.95,
+"t1": 39.56,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "pricks",
+"n": "pricks",
+"file": "narrator_all_v1.wav",
+"t0": 39.56,
+"t1": 39.92,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 39.92,
+"t1": 40.05,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "heel",
+"n": "heel",
+"file": "narrator_all_v1.wav",
+"t0": 40.05,
+"t1": 40.65,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 40.65,
+"t1": 40.81,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "squeezes",
+"n": "squeezes",
+"file": "narrator_all_v1.wav",
+"t0": 40.81,
+"t1": 41.38,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 41.38,
+"t1": 41.42,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "few",
+"n": "few",
+"file": "narrator_all_v1.wav",
+"t0": 41.42,
+"t1": 41.71,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "drops",
+"n": "drops",
+"file": "narrator_all_v1.wav",
+"t0": 41.71,
+"t1": 42.11,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 42.11,
+"t1": 42.21,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "blood",
+"n": "blood",
+"file": "narrator_all_v1.wav",
+"t0": 42.21,
+"t1": 42.6,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "onto",
+"n": "onto",
+"file": "narrator_all_v1.wav",
+"t0": 42.6,
+"t1": 42.9,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 42.9,
+"t1": 42.93,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "card,",
+"n": "card",
+"file": "narrator_all_v1.wav",
+"t0": 42.93,
+"t1": 43.68,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 43.68,
+"t1": 43.79,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "screen",
+"n": "screen",
+"file": "narrator_all_v1.wav",
+"t0": 43.79,
+"t1": 44.24,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 44.24,
+"t1": 44.39,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "rare",
+"n": "rare",
+"file": "narrator_all_v1.wav",
+"t0": 44.39,
+"t1": 44.67,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "conditions.",
+"n": "conditions",
+"file": "narrator_all_v1.wav",
+"t0": 44.67,
+"t1": 45.43,
+"sent": 18,
+"src": "align"
+},
+{
+"w": "Most",
+"n": "most",
+"file": "narrator_all_v1.wav",
+"t0": 46.0,
+"t1": 46.33,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "babies",
+"n": "babies",
+"file": "narrator_all_v1.wav",
+"t0": 46.33,
+"t1": 46.67,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "scream.",
+"n": "scream",
+"file": "narrator_all_v1.wav",
+"t0": 46.67,
+"t1": 47.35,
+"sent": 19,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 47.71,
+"t1": 47.94,
+"sent": 20,
+"src": "align"
+},
+{
+"w": "don't.",
+"n": "don't",
+"file": "narrator_all_v1.wav",
+"t0": 47.94,
+"t1": 48.39,
+"sent": 20,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 49.14,
+"t1": 49.32,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 49.32,
+"t1": 49.55,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "watch",
+"n": "watch",
+"file": "narrator_all_v1.wav",
+"t0": 49.55,
+"t1": 49.95,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "her,",
+"n": "her",
+"file": "narrator_all_v1.wav",
+"t0": 49.95,
+"t1": 50.22,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "wide",
+"n": "wide",
+"file": "narrator_all_v1.wav",
+"t0": 50.39,
+"t1": 50.71,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "awake.",
+"n": "awake",
+"file": "narrator_all_v1.wav",
+"t0": 50.71,
+"t1": 51.2,
+"sent": 21,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 51.8,
+"t1": 51.89,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "card",
+"n": "card",
+"file": "narrator_all_v1.wav",
+"t0": 51.89,
+"t1": 52.28,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "goes",
+"n": "goes",
+"file": "narrator_all_v1.wav",
+"t0": 52.28,
+"t1": 52.54,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "off",
+"n": "off",
+"file": "narrator_all_v1.wav",
+"t0": 52.54,
+"t1": 52.73,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 52.73,
+"t1": 52.91,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 52.91,
+"t1": 52.94,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "lab,",
+"n": "lab",
+"file": "narrator_all_v1.wav",
+"t0": 52.94,
+"t1": 53.64,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "which",
+"n": "which",
+"file": "narrator_all_v1.wav",
+"t0": 53.64,
+"t1": 53.87,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "checks",
+"n": "checks",
+"file": "narrator_all_v1.wav",
+"t0": 53.87,
+"t1": 54.22,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 54.22,
+"t1": 54.32,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 54.32,
+"t1": 54.49,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "about",
+"n": "about",
+"file": "narrator_all_v1.wav",
+"t0": 54.49,
+"t1": 54.8,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "ten",
+"n": "ten",
+"file": "narrator_all_v1.wav",
+"t0": 54.8,
+"t1": 55.16,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "rare",
+"n": "rare",
+"file": "narrator_all_v1.wav",
+"t0": 55.16,
+"t1": 55.4,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "conditions.",
+"n": "conditions",
+"file": "narrator_all_v1.wav",
+"t0": 55.4,
+"t1": 56.17,
+"sent": 22,
+"src": "align"
+},
+{
+"w": "Yours",
+"n": "yours",
+"file": "narrator_all_v1.wav",
+"t0": 56.54,
+"t1": 56.98,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "isn't",
+"n": "isn't",
+"file": "narrator_all_v1.wav",
+"t0": 56.98,
+"t1": 57.28,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 57.28,
+"t1": 57.43,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 57.43,
+"t1": 57.49,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "list...",
+"n": "list",
+"file": "narrator_all_v1.wav",
+"t0": 57.49,
+"t1": 58.12,
+"sent": 23,
+"src": "align"
+},
+{
+"w": "so",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 58.14,
+"t1": 58.31,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 58.31,
+"t1": 58.39,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "results",
+"n": "results",
+"file": "narrator_all_v1.wav",
+"t0": 58.39,
+"t1": 58.86,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "come",
+"n": "come",
+"file": "narrator_all_v1.wav",
+"t0": 58.86,
+"t1": 59.09,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "back",
+"n": "back",
+"file": "narrator_all_v1.wav",
+"t0": 59.09,
+"t1": 59.36,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "normal.",
+"n": "normal",
+"file": "narrator_all_v1.wav",
+"t0": 59.36,
+"t1": 59.87,
+"sent": 24,
+"src": "align"
+},
+{
+"w": "Everyone",
+"n": "everyone",
+"file": "narrator_all_v1.wav",
+"t0": 60.23,
+"t1": 60.64,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "agrees",
+"n": "agrees",
+"file": "narrator_all_v1.wav",
+"t0": 60.64,
+"t1": 61.16,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "you're",
+"n": "you're",
+"file": "narrator_all_v1.wav",
+"t0": 61.16,
+"t1": 61.26,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 61.26,
+"t1": 61.36,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "calmest",
+"n": "calmest",
+"file": "narrator_all_v1.wav",
+"t0": 61.36,
+"t1": 61.97,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "baby",
+"n": "baby",
+"file": "narrator_all_v1.wav",
+"t0": 61.97,
+"t1": 62.3,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "they've",
+"n": "they've",
+"file": "narrator_all_v1.wav",
+"t0": 62.3,
+"t1": 62.59,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "ever",
+"n": "ever",
+"file": "narrator_all_v1.wav",
+"t0": 62.59,
+"t1": 62.83,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "met.",
+"n": "met",
+"file": "narrator_all_v1.wav",
+"t0": 62.83,
+"t1": 63.24,
+"sent": 25,
+"src": "align"
+},
+{
+"w": "At",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 63.51,
+"t1": 63.7,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "eight",
+"n": "eight",
+"file": "narrator_all_v1.wav",
+"t0": 63.7,
+"t1": 63.92,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "weeks,",
+"n": "weeks",
+"file": "narrator_all_v1.wav",
+"t0": 63.92,
+"t1": 64.58,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 64.58,
+"t1": 64.67,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "get",
+"n": "get",
+"file": "narrator_all_v1.wav",
+"t0": 64.67,
+"t1": 64.85,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 64.85,
+"t1": 64.96,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "first",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 64.96,
+"t1": 65.41,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "jabs.",
+"n": "jabs",
+"file": "narrator_all_v1.wav",
+"t0": 65.41,
+"t1": 66.03,
+"sent": 26,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 66.49,
+"t1": 66.56,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "baby",
+"n": "baby",
+"file": "narrator_all_v1.wav",
+"t0": 66.56,
+"t1": 66.94,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "before",
+"n": "before",
+"file": "narrator_all_v1.wav",
+"t0": 66.94,
+"t1": 67.35,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 67.35,
+"t1": 67.56,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "howled",
+"n": "howled",
+"file": "narrator_all_v1.wav",
+"t0": 67.56,
+"t1": 68.11,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 68.11,
+"t1": 68.17,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "whole",
+"n": "whole",
+"file": "narrator_all_v1.wav",
+"t0": 68.17,
+"t1": 68.52,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "surgery",
+"n": "surgery",
+"file": "narrator_all_v1.wav",
+"t0": 68.52,
+"t1": 69.1,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "down.",
+"n": "down",
+"file": "narrator_all_v1.wav",
+"t0": 69.1,
+"t1": 69.55,
+"sent": 27,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 70.41,
+"t1": 70.56,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 70.56,
+"t1": 70.77,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "stare",
+"n": "stare",
+"file": "narrator_all_v1.wav",
+"t0": 70.77,
+"t1": 71.16,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 71.16,
+"t1": 71.28,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 71.28,
+"t1": 71.35,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "nurse.",
+"n": "nurse",
+"file": "narrator_all_v1.wav",
+"t0": 71.35,
+"t1": 71.98,
+"sent": 28,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 71.98,
+"t1": 72.18,
+"sent": 29,
+"src": "align"
+},
+{
+"w": "what's",
+"n": "what's",
+"file": "narrator_all_v1.wav",
+"t0": 72.18,
+"t1": 72.42,
+"sent": 29,
+"src": "align"
+},
+{
+"w": "missing?",
+"n": "missing",
+"file": "narrator_all_v1.wav",
+"t0": 72.42,
+"t1": 72.98,
+"sent": 29,
+"src": "align"
+},
+{
+"w": "All",
+"n": "all",
+"file": "narrator_all_v1.wav",
+"t0": 73.44,
+"t1": 73.67,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "through",
+"n": "through",
+"file": "narrator_all_v1.wav",
+"t0": 73.67,
+"t1": 73.92,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 73.92,
+"t1": 74.04,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "skin,",
+"n": "skin",
+"file": "narrator_all_v1.wav",
+"t0": 74.04,
+"t1": 74.63,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 74.81,
+"t1": 74.91,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "muscles",
+"n": "muscles",
+"file": "narrator_all_v1.wav",
+"t0": 74.91,
+"t1": 75.54,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 75.54,
+"t1": 75.64,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 75.64,
+"t1": 75.77,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "organs",
+"n": "organs",
+"file": "narrator_all_v1.wav",
+"t0": 75.77,
+"t1": 76.39,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 76.39,
+"t1": 76.49,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "tiny",
+"n": "tiny",
+"file": "narrator_all_v1.wav",
+"t0": 76.49,
+"t1": 76.98,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "nerve",
+"n": "nerve",
+"file": "narrator_all_v1.wav",
+"t0": 76.98,
+"t1": 77.37,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "endings",
+"n": "endings",
+"file": "narrator_all_v1.wav",
+"t0": 77.37,
+"t1": 77.78,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "called",
+"n": "called",
+"file": "narrator_all_v1.wav",
+"t0": 77.78,
+"t1": 78.1,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "nociceptors.",
+"n": "nociceptors",
+"file": "narrator_all_v1.wav",
+"t0": 78.1,
+"t1": 79.14,
+"sent": 30,
+"src": "align"
+},
+{
+"w": "Damage",
+"n": "damage",
+"file": "narrator_all_v1.wav",
+"t0": 79.59,
+"t1": 80.03,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "detectors.",
+"n": "detectors",
+"file": "narrator_all_v1.wav",
+"t0": 80.03,
+"t1": 80.76,
+"sent": 31,
+"src": "align"
+},
+{
+"w": "When",
+"n": "when",
+"file": "narrator_all_v1.wav",
+"t0": 81.11,
+"t1": 81.25,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "something",
+"n": "something",
+"file": "narrator_all_v1.wav",
+"t0": 81.25,
+"t1": 81.64,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "cuts,",
+"n": "cuts",
+"file": "narrator_all_v1.wav",
+"t0": 81.64,
+"t1": 82.25,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "crushes",
+"n": "crushes",
+"file": "narrator_all_v1.wav",
+"t0": 82.38,
+"t1": 82.97,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "or",
+"n": "or",
+"file": "narrator_all_v1.wav",
+"t0": 82.97,
+"t1": 83.1,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "burns",
+"n": "burns",
+"file": "narrator_all_v1.wav",
+"t0": 83.1,
+"t1": 83.61,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "you,",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 83.61,
+"t1": 83.86,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "they",
+"n": "they",
+"file": "narrator_all_v1.wav",
+"t0": 83.99,
+"t1": 84.12,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "fire.",
+"n": "fire",
+"file": "narrator_all_v1.wav",
+"t0": 84.12,
+"t1": 84.75,
+"sent": 32,
+"src": "align"
+},
+{
+"w": "Normally,",
+"n": "normally",
+"file": "narrator_all_v1.wav",
+"t0": 85.12,
+"t1": 85.72,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 85.72,
+"t1": 86.05,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "signal",
+"n": "signal",
+"file": "narrator_all_v1.wav",
+"t0": 86.05,
+"t1": 86.46,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "travels",
+"n": "travels",
+"file": "narrator_all_v1.wav",
+"t0": 86.46,
+"t1": 86.95,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 86.95,
+"t1": 87.1,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "two",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 87.1,
+"t1": 87.36,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "lanes.",
+"n": "lanes",
+"file": "narrator_all_v1.wav",
+"t0": 87.36,
+"t1": 88.21,
+"sent": 33,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 88.21,
+"t1": 88.27,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "fast",
+"n": "fast",
+"file": "narrator_all_v1.wav",
+"t0": 88.27,
+"t1": 88.79,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "lane,",
+"n": "lane",
+"file": "narrator_all_v1.wav",
+"t0": 88.79,
+"t1": 89.18,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 89.18,
+"t1": 89.41,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "up",
+"n": "up",
+"file": "narrator_all_v1.wav",
+"t0": 89.41,
+"t1": 89.54,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 89.54,
+"t1": 89.62,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "thirty",
+"n": "thirty",
+"file": "narrator_all_v1.wav",
+"t0": 89.62,
+"t1": 90.04,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "metres",
+"n": "metres",
+"file": "narrator_all_v1.wav",
+"t0": 90.04,
+"t1": 90.42,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 90.42,
+"t1": 90.46,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "second...",
+"n": "second",
+"file": "narrator_all_v1.wav",
+"t0": 90.46,
+"t1": 91.18,
+"sent": 34,
+"src": "align"
+},
+{
+"w": "that's",
+"n": "that's",
+"file": "narrator_all_v1.wav",
+"t0": 91.18,
+"t1": 91.45,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 91.45,
+"t1": 91.53,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "sharp",
+"n": "sharp",
+"file": "narrator_all_v1.wav",
+"t0": 91.53,
+"t1": 92.07,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "ow.",
+"n": "ow",
+"file": "narrator_all_v1.wav",
+"t0": 92.07,
+"t1": 92.54,
+"sent": 35,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 92.88,
+"t1": 93.02,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 93.02,
+"t1": 93.06,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "slow",
+"n": "slow",
+"file": "narrator_all_v1.wav",
+"t0": 93.06,
+"t1": 93.47,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "lane,",
+"n": "lane",
+"file": "narrator_all_v1.wav",
+"t0": 93.47,
+"t1": 93.91,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 93.91,
+"t1": 94.17,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "around",
+"n": "around",
+"file": "narrator_all_v1.wav",
+"t0": 94.17,
+"t1": 94.47,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 94.47,
+"t1": 94.5,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "metre",
+"n": "metre",
+"file": "narrator_all_v1.wav",
+"t0": 94.5,
+"t1": 94.94,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 94.94,
+"t1": 94.97,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "second...",
+"n": "second",
+"file": "narrator_all_v1.wav",
+"t0": 94.97,
+"t1": 95.49,
+"sent": 36,
+"src": "align"
+},
+{
+"w": "that's",
+"n": "that's",
+"file": "narrator_all_v1.wav",
+"t0": 95.78,
+"t1": 96.06,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 96.06,
+"t1": 96.15,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "dull",
+"n": "dull",
+"file": "narrator_all_v1.wav",
+"t0": 96.15,
+"t1": 96.68,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "ache",
+"n": "ache",
+"file": "narrator_all_v1.wav",
+"t0": 96.68,
+"t1": 96.98,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 96.98,
+"t1": 97.14,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "follows.",
+"n": "follows",
+"file": "narrator_all_v1.wav",
+"t0": 97.14,
+"t1": 97.8,
+"sent": 37,
+"src": "align"
+},
+{
+"w": "From",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 98.06,
+"t1": 98.27,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 98.27,
+"t1": 98.39,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "toe",
+"n": "toe",
+"file": "narrator_all_v1.wav",
+"t0": 98.39,
+"t1": 98.83,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 98.83,
+"t1": 98.98,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 98.98,
+"t1": 99.11,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "brain",
+"n": "brain",
+"file": "narrator_all_v1.wav",
+"t0": 99.11,
+"t1": 99.74,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 99.74,
+"t1": 99.9,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "more",
+"n": "more",
+"file": "narrator_all_v1.wav",
+"t0": 99.9,
+"t1": 100.19,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "than",
+"n": "than",
+"file": "narrator_all_v1.wav",
+"t0": 100.19,
+"t1": 100.34,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 100.34,
+"t1": 100.38,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "metre.",
+"n": "metre",
+"file": "narrator_all_v1.wav",
+"t0": 100.38,
+"t1": 100.89,
+"sent": 38,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 101.07,
+"t1": 101.23,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "when",
+"n": "when",
+"file": "narrator_all_v1.wav",
+"t0": 101.23,
+"t1": 101.38,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "most",
+"n": "most",
+"file": "narrator_all_v1.wav",
+"t0": 101.38,
+"t1": 101.66,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "people",
+"n": "people",
+"file": "narrator_all_v1.wav",
+"t0": 101.66,
+"t1": 101.98,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "stub",
+"n": "stub",
+"file": "narrator_all_v1.wav",
+"t0": 101.98,
+"t1": 102.29,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 102.29,
+"t1": 102.36,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "toe,",
+"n": "toe",
+"file": "narrator_all_v1.wav",
+"t0": 102.36,
+"t1": 102.87,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 103.1,
+"t1": 103.2,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "sharp",
+"n": "sharp",
+"file": "narrator_all_v1.wav",
+"t0": 103.2,
+"t1": 103.72,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "ow",
+"n": "ow",
+"file": "narrator_all_v1.wav",
+"t0": 103.72,
+"t1": 104.03,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "arrives",
+"n": "arrives",
+"file": "narrator_all_v1.wav",
+"t0": 104.03,
+"t1": 104.5,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "first...",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 104.5,
+"t1": 105.0,
+"sent": 39,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 105.28,
+"t1": 105.43,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 105.43,
+"t1": 105.62,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "ache",
+"n": "ache",
+"file": "narrator_all_v1.wav",
+"t0": 105.62,
+"t1": 105.98,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "catches",
+"n": "catches",
+"file": "narrator_all_v1.wav",
+"t0": 105.98,
+"t1": 106.42,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "up",
+"n": "up",
+"file": "narrator_all_v1.wav",
+"t0": 106.42,
+"t1": 106.58,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 106.58,
+"t1": 106.61,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "second",
+"n": "second",
+"file": "narrator_all_v1.wav",
+"t0": 106.61,
+"t1": 107.05,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "or",
+"n": "or",
+"file": "narrator_all_v1.wav",
+"t0": 107.05,
+"t1": 107.11,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "so",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 107.11,
+"t1": 107.35,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "later.",
+"n": "later",
+"file": "narrator_all_v1.wav",
+"t0": 107.35,
+"t1": 107.84,
+"sent": 40,
+"src": "align"
+},
+{
+"w": "In",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 108.62,
+"t1": 108.81,
+"sent": 41,
+"src": "align"
+},
+{
+"w": "you,",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 108.81,
+"t1": 109.29,
+"sent": 41,
+"src": "align"
+},
+{
+"w": "both",
+"n": "both",
+"file": "narrator_all_v1.wav",
+"t0": 109.59,
+"t1": 109.88,
+"sent": 41,
+"src": "align"
+},
+{
+"w": "lanes",
+"n": "lanes",
+"file": "narrator_all_v1.wav",
+"t0": 109.88,
+"t1": 110.26,
+"sent": 41,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 110.26,
+"t1": 110.34,
+"sent": 41,
+"src": "align"
+},
+{
+"w": "silent.",
+"n": "silent",
+"file": "narrator_all_v1.wav",
+"t0": 110.34,
+"t1": 110.99,
+"sent": 41,
+"src": "align"
+},
+{
+"w": "Month",
+"n": "month",
+"file": "narrator_all_v1.wav",
+"t0": 111.58,
+"t1": 111.92,
+"sent": 42,
+"src": "align"
+},
+{
+"w": "six.",
+"n": "six",
+"file": "narrator_all_v1.wav",
+"t0": 111.92,
+"t1": 112.44,
+"sent": 42,
+"src": "align"
+},
+{
+"w": "First",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 112.64,
+"t1": 113.11,
+"sent": 43,
+"src": "align"
+},
+{
+"w": "teeth.",
+"n": "teeth",
+"file": "narrator_all_v1.wav",
+"t0": 113.11,
+"t1": 113.54,
+"sent": 43,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 113.88,
+"t1": 114.02,
+"sent": 44,
+"src": "align"
+},
+{
+"w": "first",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 114.02,
+"t1": 114.43,
+"sent": 44,
+"src": "align"
+},
+{
+"w": "teeth",
+"n": "teeth",
+"file": "narrator_all_v1.wav",
+"t0": 114.43,
+"t1": 114.72,
+"sent": 44,
+"src": "align"
+},
+{
+"w": "start",
+"n": "start",
+"file": "narrator_all_v1.wav",
+"t0": 114.72,
+"t1": 115.05,
+"sent": 44,
+"src": "align"
+},
+{
+"w": "pushing",
+"n": "pushing",
+"file": "narrator_all_v1.wav",
+"t0": 115.05,
+"t1": 115.41,
+"sent": 44,
+"src": "align"
+},
+{
+"w": "through.",
+"n": "through",
+"file": "narrator_all_v1.wav",
+"t0": 115.41,
+"t1": 115.86,
+"sent": 44,
+"src": "align"
+},
+{
+"w": "Most",
+"n": "most",
+"file": "narrator_all_v1.wav",
+"t0": 116.18,
+"t1": 116.47,
+"sent": 45,
+"src": "align"
+},
+{
+"w": "babies",
+"n": "babies",
+"file": "narrator_all_v1.wav",
+"t0": 116.47,
+"t1": 116.84,
+"sent": 45,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 116.84,
+"t1": 116.9,
+"sent": 45,
+"src": "align"
+},
+{
+"w": "miserable.",
+"n": "miserable",
+"file": "narrator_all_v1.wav",
+"t0": 116.9,
+"t1": 117.61,
+"sent": 45,
+"src": "align"
+},
+{
+"w": "You're",
+"n": "you're",
+"file": "narrator_all_v1.wav",
+"t0": 117.82,
+"t1": 117.99,
+"sent": 46,
+"src": "align"
+},
+{
+"w": "just...",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 117.99,
+"t1": 118.45,
+"sent": 46,
+"src": "align"
+},
+{
+"w": "curious.",
+"n": "curious",
+"file": "narrator_all_v1.wav",
+"t0": 118.66,
+"t1": 119.36,
+"sent": 47,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 119.58,
+"t1": 119.75,
+"sent": 48,
+"src": "align"
+},
+{
+"w": "chew",
+"n": "chew",
+"file": "narrator_all_v1.wav",
+"t0": 119.75,
+"t1": 120.12,
+"sent": 48,
+"src": "align"
+},
+{
+"w": "everything.",
+"n": "everything",
+"file": "narrator_all_v1.wav",
+"t0": 120.12,
+"t1": 120.84,
+"sent": 48,
+"src": "align"
+},
+{
+"w": "Toys.",
+"n": "toys",
+"file": "narrator_all_v1.wav",
+"t0": 121.06,
+"t1": 121.78,
+"sent": 49,
+"src": "align"
+},
+{
+"w": "Fingers.",
+"n": "fingers",
+"file": "narrator_all_v1.wav",
+"t0": 121.7,
+"t1": 122.51,
+"sent": 50,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 122.87,
+"t1": 123.12,
+"sent": 51,
+"src": "align"
+},
+{
+"w": "own",
+"n": "own",
+"file": "narrator_all_v1.wav",
+"t0": 123.12,
+"t1": 123.34,
+"sent": 51,
+"src": "align"
+},
+{
+"w": "tongue.",
+"n": "tongue",
+"file": "narrator_all_v1.wav",
+"t0": 123.34,
+"t1": 123.83,
+"sent": 51,
+"src": "align"
+},
+{
+"w": "Babies",
+"n": "babies",
+"file": "narrator_all_v1.wav",
+"t0": 124.08,
+"t1": 124.47,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "born",
+"n": "born",
+"file": "narrator_all_v1.wav",
+"t0": 124.47,
+"t1": 124.77,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 124.77,
+"t1": 125.0,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 125.0,
+"t1": 125.27,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "often",
+"n": "often",
+"file": "narrator_all_v1.wav",
+"t0": 125.27,
+"t1": 125.68,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "bite",
+"n": "bite",
+"file": "narrator_all_v1.wav",
+"t0": 125.68,
+"t1": 125.95,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "their",
+"n": "their",
+"file": "narrator_all_v1.wav",
+"t0": 125.95,
+"t1": 126.1,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "lips",
+"n": "lips",
+"file": "narrator_all_v1.wav",
+"t0": 126.1,
+"t1": 126.52,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 126.52,
+"t1": 126.67,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "tongues",
+"n": "tongues",
+"file": "narrator_all_v1.wav",
+"t0": 126.67,
+"t1": 127.11,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "badly",
+"n": "badly",
+"file": "narrator_all_v1.wav",
+"t0": 127.11,
+"t1": 127.56,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "while",
+"n": "while",
+"file": "narrator_all_v1.wav",
+"t0": 127.56,
+"t1": 127.76,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "their",
+"n": "their",
+"file": "narrator_all_v1.wav",
+"t0": 127.76,
+"t1": 127.9,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "teeth",
+"n": "teeth",
+"file": "narrator_all_v1.wav",
+"t0": 127.9,
+"t1": 128.21,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "come",
+"n": "come",
+"file": "narrator_all_v1.wav",
+"t0": 128.21,
+"t1": 128.44,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "in,",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 128.44,
+"t1": 128.84,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "because",
+"n": "because",
+"file": "narrator_all_v1.wav",
+"t0": 128.84,
+"t1": 129.13,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "nothing",
+"n": "nothing",
+"file": "narrator_all_v1.wav",
+"t0": 129.13,
+"t1": 129.55,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "tells",
+"n": "tells",
+"file": "narrator_all_v1.wav",
+"t0": 129.55,
+"t1": 129.85,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "them",
+"n": "them",
+"file": "narrator_all_v1.wav",
+"t0": 129.85,
+"t1": 129.99,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 129.99,
+"t1": 130.07,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "stop.",
+"n": "stop",
+"file": "narrator_all_v1.wav",
+"t0": 130.07,
+"t1": 130.57,
+"sent": 52,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 130.97,
+"t1": 131.08,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "parents",
+"n": "parents",
+"file": "narrator_all_v1.wav",
+"t0": 131.08,
+"t1": 131.52,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "find",
+"n": "find",
+"file": "narrator_all_v1.wav",
+"t0": 131.52,
+"t1": 131.79,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "blood",
+"n": "blood",
+"file": "narrator_all_v1.wav",
+"t0": 131.79,
+"t1": 132.14,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 132.14,
+"t1": 132.25,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 132.25,
+"t1": 132.36,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "sleepsuit,",
+"n": "sleepsuit",
+"file": "narrator_all_v1.wav",
+"t0": 132.36,
+"t1": 133.05,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "but",
+"n": "but",
+"file": "narrator_all_v1.wav",
+"t0": 133.05,
+"t1": 133.33,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "no",
+"n": "no",
+"file": "narrator_all_v1.wav",
+"t0": 133.33,
+"t1": 133.55,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "tears.",
+"n": "tears",
+"file": "narrator_all_v1.wav",
+"t0": 133.55,
+"t1": 134.17,
+"sent": 53,
+"src": "align"
+},
+{
+"w": "They",
+"n": "they",
+"file": "narrator_all_v1.wav",
+"t0": 134.55,
+"t1": 134.68,
+"sent": 54,
+"src": "align"
+},
+{
+"w": "put",
+"n": "put",
+"file": "narrator_all_v1.wav",
+"t0": 134.68,
+"t1": 134.87,
+"sent": 54,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 134.87,
+"t1": 134.99,
+"sent": 54,
+"src": "align"
+},
+{
+"w": "down",
+"n": "down",
+"file": "narrator_all_v1.wav",
+"t0": 134.99,
+"t1": 135.24,
+"sent": 54,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 135.24,
+"t1": 135.32,
+"sent": 54,
+"src": "align"
+},
+{
+"w": "teething.",
+"n": "teething",
+"file": "narrator_all_v1.wav",
+"t0": 135.32,
+"t1": 135.93,
+"sent": 54,
+"src": "align"
+},
+{
+"w": "Age",
+"n": "age",
+"file": "narrator_all_v1.wav",
+"t0": 136.15,
+"t1": 136.47,
+"sent": 55,
+"src": "align"
+},
+{
+"w": "two.",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 136.47,
+"t1": 136.98,
+"sent": 55,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 137.21,
+"t1": 137.41,
+"sent": 56,
+"src": "align"
+},
+{
+"w": "oven.",
+"n": "oven",
+"file": "narrator_all_v1.wav",
+"t0": 137.41,
+"t1": 137.92,
+"sent": 56,
+"src": "align"
+},
+{
+"w": "Toddlers",
+"n": "toddlers",
+"file": "narrator_all_v1.wav",
+"t0": 138.31,
+"t1": 138.88,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "learning",
+"n": "learning",
+"file": "narrator_all_v1.wav",
+"t0": 138.88,
+"t1": 139.19,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 139.19,
+"t1": 139.28,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "walk",
+"n": "walk",
+"file": "narrator_all_v1.wav",
+"t0": 139.28,
+"t1": 139.73,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "fall",
+"n": "fall",
+"file": "narrator_all_v1.wav",
+"t0": 139.73,
+"t1": 140.02,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "about",
+"n": "about",
+"file": "narrator_all_v1.wav",
+"t0": 140.02,
+"t1": 140.26,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "seventeen",
+"n": "seventeen",
+"file": "narrator_all_v1.wav",
+"t0": 140.26,
+"t1": 140.96,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "times",
+"n": "times",
+"file": "narrator_all_v1.wav",
+"t0": 140.96,
+"t1": 141.36,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "an",
+"n": "an",
+"file": "narrator_all_v1.wav",
+"t0": 141.36,
+"t1": 141.48,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "hour.",
+"n": "hour",
+"file": "narrator_all_v1.wav",
+"t0": 141.48,
+"t1": 141.97,
+"sent": 57,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 142.32,
+"t1": 142.6,
+"sent": 58,
+"src": "align"
+},
+{
+"w": "bump",
+"n": "bump",
+"file": "narrator_all_v1.wav",
+"t0": 142.6,
+"t1": 142.99,
+"sent": 58,
+"src": "align"
+},
+{
+"w": "teaches",
+"n": "teaches",
+"file": "narrator_all_v1.wav",
+"t0": 142.99,
+"t1": 143.46,
+"sent": 58,
+"src": "align"
+},
+{
+"w": "them",
+"n": "them",
+"file": "narrator_all_v1.wav",
+"t0": 143.46,
+"t1": 143.62,
+"sent": 58,
+"src": "align"
+},
+{
+"w": "something.",
+"n": "something",
+"file": "narrator_all_v1.wav",
+"t0": 143.62,
+"t1": 144.13,
+"sent": 58,
+"src": "align"
+},
+{
+"w": "Where",
+"n": "where",
+"file": "narrator_all_v1.wav",
+"t0": 144.44,
+"t1": 144.58,
+"sent": 59,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 144.58,
+"t1": 144.66,
+"sent": 59,
+"src": "align"
+},
+{
+"w": "corners",
+"n": "corners",
+"file": "narrator_all_v1.wav",
+"t0": 144.66,
+"t1": 145.18,
+"sent": 59,
+"src": "align"
+},
+{
+"w": "are.",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 145.18,
+"t1": 145.48,
+"sent": 59,
+"src": "align"
+},
+{
+"w": "How",
+"n": "how",
+"file": "narrator_all_v1.wav",
+"t0": 145.65,
+"t1": 145.81,
+"sent": 60,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 145.81,
+"t1": 145.87,
+"sent": 60,
+"src": "align"
+},
+{
+"w": "land.",
+"n": "land",
+"file": "narrator_all_v1.wav",
+"t0": 145.87,
+"t1": 146.44,
+"sent": 60,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 146.72,
+"t1": 146.88,
+"sent": 61,
+"src": "align"
+},
+{
+"w": "fall",
+"n": "fall",
+"file": "narrator_all_v1.wav",
+"t0": 146.88,
+"t1": 147.31,
+"sent": 61,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 147.31,
+"t1": 147.66,
+"sent": 61,
+"src": "align"
+},
+{
+"w": "as",
+"n": "as",
+"file": "narrator_all_v1.wav",
+"t0": 147.66,
+"t1": 147.8,
+"sent": 61,
+"src": "align"
+},
+{
+"w": "often.",
+"n": "often",
+"file": "narrator_all_v1.wav",
+"t0": 147.8,
+"t1": 148.25,
+"sent": 61,
+"src": "align"
+},
+{
+"w": "But",
+"n": "but",
+"file": "narrator_all_v1.wav",
+"t0": 148.64,
+"t1": 148.89,
+"sent": 62,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 148.89,
+"t1": 149.01,
+"sent": 62,
+"src": "align"
+},
+{
+"w": "falls",
+"n": "falls",
+"file": "narrator_all_v1.wav",
+"t0": 149.01,
+"t1": 149.56,
+"sent": 62,
+"src": "align"
+},
+{
+"w": "teach",
+"n": "teach",
+"file": "narrator_all_v1.wav",
+"t0": 149.56,
+"t1": 149.89,
+"sent": 62,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 149.89,
+"t1": 149.97,
+"sent": 62,
+"src": "align"
+},
+{
+"w": "nothing.",
+"n": "nothing",
+"file": "narrator_all_v1.wav",
+"t0": 149.97,
+"t1": 150.59,
+"sent": 62,
+"src": "align"
+},
+{
+"w": "You're",
+"n": "you're",
+"file": "narrator_all_v1.wav",
+"t0": 150.99,
+"t1": 151.1,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "walking",
+"n": "walking",
+"file": "narrator_all_v1.wav",
+"t0": 151.1,
+"t1": 151.6,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "now,",
+"n": "now",
+"file": "narrator_all_v1.wav",
+"t0": 151.6,
+"t1": 151.96,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 152.14,
+"t1": 152.26,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 152.26,
+"t1": 152.32,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "kitchen",
+"n": "kitchen",
+"file": "narrator_all_v1.wav",
+"t0": 152.32,
+"t1": 152.79,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 152.79,
+"t1": 152.93,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 152.93,
+"t1": 152.99,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "most",
+"n": "most",
+"file": "narrator_all_v1.wav",
+"t0": 152.99,
+"t1": 153.27,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "interesting",
+"n": "interesting",
+"file": "narrator_all_v1.wav",
+"t0": 153.27,
+"t1": 153.86,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "room",
+"n": "room",
+"file": "narrator_all_v1.wav",
+"t0": 153.86,
+"t1": 154.12,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 154.12,
+"t1": 154.2,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 154.2,
+"t1": 154.26,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "house.",
+"n": "house",
+"file": "narrator_all_v1.wav",
+"t0": 154.26,
+"t1": 154.8,
+"sent": 63,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 155.12,
+"t1": 155.3,
+"sent": 64,
+"src": "align"
+},
+{
+"w": "oven",
+"n": "oven",
+"file": "narrator_all_v1.wav",
+"t0": 155.3,
+"t1": 155.6,
+"sent": 64,
+"src": "align"
+},
+{
+"w": "door",
+"n": "door",
+"file": "narrator_all_v1.wav",
+"t0": 155.6,
+"t1": 155.9,
+"sent": 64,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 155.9,
+"t1": 156.03,
+"sent": 64,
+"src": "align"
+},
+{
+"w": "warm.",
+"n": "warm",
+"file": "narrator_all_v1.wav",
+"t0": 156.03,
+"t1": 156.55,
+"sent": 64,
+"src": "align"
+},
+{
+"w": "Then",
+"n": "then",
+"file": "narrator_all_v1.wav",
+"t0": 156.81,
+"t1": 157.01,
+"sent": 65,
+"src": "align"
+},
+{
+"w": "hot.",
+"n": "hot",
+"file": "narrator_all_v1.wav",
+"t0": 157.01,
+"t1": 157.54,
+"sent": 65,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 157.82,
+"t1": 157.94,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "press",
+"n": "press",
+"file": "narrator_all_v1.wav",
+"t0": 157.94,
+"t1": 158.28,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 158.28,
+"t1": 158.4,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "hand",
+"n": "hand",
+"file": "narrator_all_v1.wav",
+"t0": 158.4,
+"t1": 158.75,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "flat",
+"n": "flat",
+"file": "narrator_all_v1.wav",
+"t0": 158.75,
+"t1": 159.13,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "against",
+"n": "against",
+"file": "narrator_all_v1.wav",
+"t0": 159.13,
+"t1": 159.48,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 159.48,
+"t1": 159.54,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "glass...",
+"n": "glass",
+"file": "narrator_all_v1.wav",
+"t0": 159.54,
+"t1": 160.13,
+"sent": 66,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 160.31,
+"t1": 160.48,
+"sent": 67,
+"src": "align"
+},
+{
+"w": "leave",
+"n": "leave",
+"file": "narrator_all_v1.wav",
+"t0": 160.48,
+"t1": 160.74,
+"sent": 67,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 160.74,
+"t1": 160.87,
+"sent": 67,
+"src": "align"
+},
+{
+"w": "there.",
+"n": "there",
+"file": "narrator_all_v1.wav",
+"t0": 160.87,
+"t1": 161.24,
+"sent": 67,
+"src": "align"
+},
+{
+"w": "For",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 161.57,
+"t1": 161.75,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "anyone",
+"n": "anyone",
+"file": "narrator_all_v1.wav",
+"t0": 161.75,
+"t1": 162.13,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "else,",
+"n": "else",
+"file": "narrator_all_v1.wav",
+"t0": 162.13,
+"t1": 162.52,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "this",
+"n": "this",
+"file": "narrator_all_v1.wav",
+"t0": 162.52,
+"t1": 162.88,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "moment",
+"n": "moment",
+"file": "narrator_all_v1.wav",
+"t0": 162.88,
+"t1": 163.26,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "barely",
+"n": "barely",
+"file": "narrator_all_v1.wav",
+"t0": 163.26,
+"t1": 163.67,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "happens.",
+"n": "happens",
+"file": "narrator_all_v1.wav",
+"t0": 163.67,
+"t1": 164.33,
+"sent": 68,
+"src": "align"
+},
+{
+"w": "When",
+"n": "when",
+"file": "narrator_all_v1.wav",
+"t0": 164.64,
+"t1": 164.77,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 164.77,
+"t1": 164.88,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "skin",
+"n": "skin",
+"file": "narrator_all_v1.wav",
+"t0": 164.88,
+"t1": 165.29,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "touches",
+"n": "touches",
+"file": "narrator_all_v1.wav",
+"t0": 165.29,
+"t1": 165.64,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "something",
+"n": "something",
+"file": "narrator_all_v1.wav",
+"t0": 165.64,
+"t1": 165.99,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "hot,",
+"n": "hot",
+"file": "narrator_all_v1.wav",
+"t0": 165.99,
+"t1": 166.45,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 166.61,
+"t1": 166.72,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "signal",
+"n": "signal",
+"file": "narrator_all_v1.wav",
+"t0": 166.72,
+"t1": 167.18,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "doesn't",
+"n": "doesn't",
+"file": "narrator_all_v1.wav",
+"t0": 167.18,
+"t1": 167.5,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "even",
+"n": "even",
+"file": "narrator_all_v1.wav",
+"t0": 167.5,
+"t1": 167.68,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "wait",
+"n": "wait",
+"file": "narrator_all_v1.wav",
+"t0": 167.68,
+"t1": 168.0,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 168.0,
+"t1": 168.14,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 168.14,
+"t1": 168.27,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "brain.",
+"n": "brain",
+"file": "narrator_all_v1.wav",
+"t0": 168.27,
+"t1": 168.81,
+"sent": 69,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 169.11,
+"t1": 169.23,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "spinal",
+"n": "spinal",
+"file": "narrator_all_v1.wav",
+"t0": 169.23,
+"t1": 169.69,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "cord",
+"n": "cord",
+"file": "narrator_all_v1.wav",
+"t0": 169.69,
+"t1": 170.05,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "yanks",
+"n": "yanks",
+"file": "narrator_all_v1.wav",
+"t0": 170.05,
+"t1": 170.45,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 170.45,
+"t1": 170.57,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "hand",
+"n": "hand",
+"file": "narrator_all_v1.wav",
+"t0": 170.57,
+"t1": 170.9,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "back",
+"n": "back",
+"file": "narrator_all_v1.wav",
+"t0": 170.9,
+"t1": 171.19,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 171.19,
+"t1": 171.32,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "its",
+"n": "its",
+"file": "narrator_all_v1.wav",
+"t0": 171.32,
+"t1": 171.49,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "own.",
+"n": "own",
+"file": "narrator_all_v1.wav",
+"t0": 171.49,
+"t1": 171.84,
+"sent": 70,
+"src": "align"
+},
+{
+"w": "It's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 172.23,
+"t1": 172.39,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "called",
+"n": "called",
+"file": "narrator_all_v1.wav",
+"t0": 172.39,
+"t1": 172.7,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 172.7,
+"t1": 172.76,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "withdrawal",
+"n": "withdrawal",
+"file": "narrator_all_v1.wav",
+"t0": 172.76,
+"t1": 173.36,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "reflex,",
+"n": "reflex",
+"file": "narrator_all_v1.wav",
+"t0": 173.36,
+"t1": 174.03,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 174.03,
+"t1": 174.38,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 174.38,
+"t1": 174.46,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "fires",
+"n": "fires",
+"file": "narrator_all_v1.wav",
+"t0": 174.46,
+"t1": 174.99,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "before",
+"n": "before",
+"file": "narrator_all_v1.wav",
+"t0": 174.99,
+"t1": 175.33,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "you've",
+"n": "you've",
+"file": "narrator_all_v1.wav",
+"t0": 175.33,
+"t1": 175.5,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "even",
+"n": "even",
+"file": "narrator_all_v1.wav",
+"t0": 175.5,
+"t1": 175.75,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "noticed",
+"n": "noticed",
+"file": "narrator_all_v1.wav",
+"t0": 175.75,
+"t1": 176.2,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 176.2,
+"t1": 176.27,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "pain.",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 176.27,
+"t1": 176.77,
+"sent": 71,
+"src": "align"
+},
+{
+"w": "But",
+"n": "but",
+"file": "narrator_all_v1.wav",
+"t0": 177.27,
+"t1": 177.43,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 177.43,
+"t1": 177.64,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "reflex",
+"n": "reflex",
+"file": "narrator_all_v1.wav",
+"t0": 177.64,
+"t1": 178.23,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "runs",
+"n": "runs",
+"file": "narrator_all_v1.wav",
+"t0": 178.23,
+"t1": 178.58,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 178.58,
+"t1": 178.74,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "pain",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 178.74,
+"t1": 179.1,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "signals...",
+"n": "signals",
+"file": "narrator_all_v1.wav",
+"t0": 179.1,
+"t1": 179.67,
+"sent": 72,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 179.91,
+"t1": 180.07,
+"sent": 73,
+"src": "align"
+},
+{
+"w": "yours",
+"n": "yours",
+"file": "narrator_all_v1.wav",
+"t0": 180.07,
+"t1": 180.47,
+"sent": 73,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 180.47,
+"t1": 180.83,
+"sent": 73,
+"src": "align"
+},
+{
+"w": "arrive.",
+"n": "arrive",
+"file": "narrator_all_v1.wav",
+"t0": 180.83,
+"t1": 181.37,
+"sent": 73,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 181.74,
+"t1": 181.87,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "mum",
+"n": "mum",
+"file": "narrator_all_v1.wav",
+"t0": 181.87,
+"t1": 182.21,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "turns",
+"n": "turns",
+"file": "narrator_all_v1.wav",
+"t0": 182.21,
+"t1": 182.54,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "around",
+"n": "around",
+"file": "narrator_all_v1.wav",
+"t0": 182.54,
+"t1": 182.87,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 182.87,
+"t1": 182.94,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "see",
+"n": "see",
+"file": "narrator_all_v1.wav",
+"t0": 182.94,
+"t1": 183.15,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 183.15,
+"t1": 183.19,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "blister",
+"n": "blister",
+"file": "narrator_all_v1.wav",
+"t0": 183.19,
+"t1": 183.73,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "rising",
+"n": "rising",
+"file": "narrator_all_v1.wav",
+"t0": 183.73,
+"t1": 184.19,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 184.19,
+"t1": 184.31,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 184.31,
+"t1": 184.42,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "palm.",
+"n": "palm",
+"file": "narrator_all_v1.wav",
+"t0": 184.42,
+"t1": 184.89,
+"sent": 74,
+"src": "align"
+},
+{
+"w": "You're",
+"n": "you're",
+"file": "narrator_all_v1.wav",
+"t0": 185.19,
+"t1": 185.35,
+"sent": 75,
+"src": "align"
+},
+{
+"w": "smiling",
+"n": "smiling",
+"file": "narrator_all_v1.wav",
+"t0": 185.35,
+"t1": 185.95,
+"sent": 75,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 185.95,
+"t1": 186.12,
+"sent": 75,
+"src": "align"
+},
+{
+"w": "her.",
+"n": "her",
+"file": "narrator_all_v1.wav",
+"t0": 186.12,
+"t1": 186.37,
+"sent": 75,
+"src": "align"
+},
+{
+"w": "This",
+"n": "this",
+"file": "narrator_all_v1.wav",
+"t0": 186.68,
+"t1": 186.92,
+"sent": 76,
+"src": "align"
+},
+{
+"w": "time,",
+"n": "time",
+"file": "narrator_all_v1.wav",
+"t0": 186.92,
+"t1": 187.26,
+"sent": 76,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 187.26,
+"t1": 187.59,
+"sent": 76,
+"src": "align"
+},
+{
+"w": "doctors",
+"n": "doctors",
+"file": "narrator_all_v1.wav",
+"t0": 187.59,
+"t1": 188.11,
+"sent": 76,
+"src": "align"
+},
+{
+"w": "want",
+"n": "want",
+"file": "narrator_all_v1.wav",
+"t0": 188.11,
+"t1": 188.38,
+"sent": 76,
+"src": "align"
+},
+{
+"w": "answers.",
+"n": "answers",
+"file": "narrator_all_v1.wav",
+"t0": 188.38,
+"t1": 189.01,
+"sent": 76,
+"src": "align"
+},
+{
+"w": "Age",
+"n": "age",
+"file": "narrator_all_v1.wav",
+"t0": 189.39,
+"t1": 189.7,
+"sent": 77,
+"src": "align"
+},
+{
+"w": "three.",
+"n": "three",
+"file": "narrator_all_v1.wav",
+"t0": 189.7,
+"t1": 190.23,
+"sent": 77,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 190.41,
+"t1": 190.51,
+"sent": 78,
+"src": "align"
+},
+{
+"w": "diagnosis.",
+"n": "diagnosis",
+"file": "narrator_all_v1.wav",
+"t0": 190.51,
+"t1": 191.46,
+"sent": 78,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 191.74,
+"t1": 191.81,
+"sent": 79,
+"src": "align"
+},
+{
+"w": "genetic",
+"n": "genetic",
+"file": "narrator_all_v1.wav",
+"t0": 191.81,
+"t1": 192.31,
+"sent": 79,
+"src": "align"
+},
+{
+"w": "test",
+"n": "test",
+"file": "narrator_all_v1.wav",
+"t0": 192.31,
+"t1": 192.68,
+"sent": 79,
+"src": "align"
+},
+{
+"w": "finds",
+"n": "finds",
+"file": "narrator_all_v1.wav",
+"t0": 192.68,
+"t1": 193.06,
+"sent": 79,
+"src": "align"
+},
+{
+"w": "it.",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 193.06,
+"t1": 193.21,
+"sent": 79,
+"src": "align"
+},
+{
+"w": "One",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 193.48,
+"t1": 193.82,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "gene,",
+"n": "gene",
+"file": "narrator_all_v1.wav",
+"t0": 193.82,
+"t1": 194.51,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "out",
+"n": "out",
+"file": "narrator_all_v1.wav",
+"t0": 194.51,
+"t1": 194.64,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 194.64,
+"t1": 194.72,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "about",
+"n": "about",
+"file": "narrator_all_v1.wav",
+"t0": 194.72,
+"t1": 195.05,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "twenty",
+"n": "twenty",
+"file": "narrator_all_v1.wav",
+"t0": 195.05,
+"t1": 195.39,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "thousand.",
+"n": "thousand",
+"file": "narrator_all_v1.wav",
+"t0": 195.39,
+"t1": 196.0,
+"sent": 80,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 196.27,
+"t1": 196.44,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "builds",
+"n": "builds",
+"file": "narrator_all_v1.wav",
+"t0": 196.44,
+"t1": 196.75,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 196.75,
+"t1": 196.81,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "tiny",
+"n": "tiny",
+"file": "narrator_all_v1.wav",
+"t0": 196.81,
+"t1": 197.25,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "gate",
+"n": "gate",
+"file": "narrator_all_v1.wav",
+"t0": 197.25,
+"t1": 197.65,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 197.65,
+"t1": 197.76,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 197.76,
+"t1": 197.88,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "nerve",
+"n": "nerve",
+"file": "narrator_all_v1.wav",
+"t0": 197.88,
+"t1": 198.21,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "cells,",
+"n": "cells",
+"file": "narrator_all_v1.wav",
+"t0": 198.21,
+"t1": 198.88,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "called",
+"n": "called",
+"file": "narrator_all_v1.wav",
+"t0": 198.88,
+"t1": 199.17,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "Nav",
+"n": "nav",
+"file": "narrator_all_v1.wav",
+"t0": 199.17,
+"t1": 199.61,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 199.61,
+"t1": 199.91,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "point",
+"n": "point",
+"file": "narrator_all_v1.wav",
+"t0": 199.91,
+"t1": 200.2,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "seven...",
+"n": "seven",
+"file": "narrator_all_v1.wav",
+"t0": 200.2,
+"t1": 200.67,
+"sent": 81,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 200.87,
+"t1": 201.06,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 201.06,
+"t1": 201.28,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "gate",
+"n": "gate",
+"file": "narrator_all_v1.wav",
+"t0": 201.28,
+"t1": 201.66,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 201.66,
+"t1": 201.86,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "what",
+"n": "what",
+"file": "narrator_all_v1.wav",
+"t0": 201.86,
+"t1": 202.06,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "lets",
+"n": "lets",
+"file": "narrator_all_v1.wav",
+"t0": 202.06,
+"t1": 202.3,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 202.3,
+"t1": 202.34,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "pain",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 202.34,
+"t1": 202.72,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "signal",
+"n": "signal",
+"file": "narrator_all_v1.wav",
+"t0": 202.72,
+"t1": 203.11,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "start.",
+"n": "start",
+"file": "narrator_all_v1.wav",
+"t0": 203.11,
+"t1": 203.61,
+"sent": 82,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 203.85,
+"t1": 204.02,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "inherited",
+"n": "inherited",
+"file": "narrator_all_v1.wav",
+"t0": 204.02,
+"t1": 204.55,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 204.55,
+"t1": 204.6,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "broken",
+"n": "broken",
+"file": "narrator_all_v1.wav",
+"t0": 204.6,
+"t1": 205.09,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "copy",
+"n": "copy",
+"file": "narrator_all_v1.wav",
+"t0": 205.09,
+"t1": 205.54,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "from",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 205.54,
+"t1": 205.74,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "each",
+"n": "each",
+"file": "narrator_all_v1.wav",
+"t0": 205.74,
+"t1": 206.05,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "parent.",
+"n": "parent",
+"file": "narrator_all_v1.wav",
+"t0": 206.05,
+"t1": 206.51,
+"sent": 83,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 207.24,
+"t1": 207.42,
+"sent": 84,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 207.42,
+"t1": 207.54,
+"sent": 84,
+"src": "align"
+},
+{
+"w": "gate",
+"n": "gate",
+"file": "narrator_all_v1.wav",
+"t0": 207.54,
+"t1": 207.88,
+"sent": 84,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 207.88,
+"t1": 208.22,
+"sent": 84,
+"src": "align"
+},
+{
+"w": "opens.",
+"n": "opens",
+"file": "narrator_all_v1.wav",
+"t0": 208.22,
+"t1": 208.76,
+"sent": 84,
+"src": "align"
+},
+{
+"w": "It's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 209.05,
+"t1": 209.23,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 209.23,
+"t1": 209.4,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 209.4,
+"t1": 209.45,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "doorbell",
+"n": "doorbell",
+"file": "narrator_all_v1.wav",
+"t0": 209.45,
+"t1": 210.07,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "with",
+"n": "with",
+"file": "narrator_all_v1.wav",
+"t0": 210.07,
+"t1": 210.2,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 210.2,
+"t1": 210.29,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "wires",
+"n": "wires",
+"file": "narrator_all_v1.wav",
+"t0": 210.29,
+"t1": 210.81,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "cut.",
+"n": "cut",
+"file": "narrator_all_v1.wav",
+"t0": 210.81,
+"t1": 211.47,
+"sent": 85,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 211.46,
+"t1": 211.56,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "body",
+"n": "body",
+"file": "narrator_all_v1.wav",
+"t0": 211.56,
+"t1": 211.93,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "can",
+"n": "can",
+"file": "narrator_all_v1.wav",
+"t0": 211.93,
+"t1": 212.11,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "press",
+"n": "press",
+"file": "narrator_all_v1.wav",
+"t0": 212.11,
+"t1": 212.43,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 212.43,
+"t1": 212.54,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "all",
+"n": "all",
+"file": "narrator_all_v1.wav",
+"t0": 212.54,
+"t1": 212.87,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "day",
+"n": "day",
+"file": "narrator_all_v1.wav",
+"t0": 212.87,
+"t1": 213.09,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "long.",
+"n": "long",
+"file": "narrator_all_v1.wav",
+"t0": 213.09,
+"t1": 213.58,
+"sent": 86,
+"src": "align"
+},
+{
+"w": "Nothing",
+"n": "nothing",
+"file": "narrator_all_v1.wav",
+"t0": 214.15,
+"t1": 214.62,
+"sent": 87,
+"src": "align"
+},
+{
+"w": "rings.",
+"n": "rings",
+"file": "narrator_all_v1.wav",
+"t0": 214.62,
+"t1": 215.27,
+"sent": 87,
+"src": "align"
+},
+{
+"w": "It's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 215.28,
+"t1": 215.46,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "thought",
+"n": "thought",
+"file": "narrator_all_v1.wav",
+"t0": 215.46,
+"t1": 215.73,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 215.73,
+"t1": 215.89,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "affect",
+"n": "affect",
+"file": "narrator_all_v1.wav",
+"t0": 215.89,
+"t1": 216.28,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "around",
+"n": "around",
+"file": "narrator_all_v1.wav",
+"t0": 216.28,
+"t1": 216.57,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 216.57,
+"t1": 216.96,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "person",
+"n": "person",
+"file": "narrator_all_v1.wav",
+"t0": 216.96,
+"t1": 217.45,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 217.45,
+"t1": 217.58,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 217.58,
+"t1": 217.61,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "million.",
+"n": "million",
+"file": "narrator_all_v1.wav",
+"t0": 217.61,
+"t1": 218.18,
+"sent": 88,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 218.48,
+"t1": 218.62,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "scientists",
+"n": "scientists",
+"file": "narrator_all_v1.wav",
+"t0": 218.62,
+"t1": 219.29,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "only",
+"n": "only",
+"file": "narrator_all_v1.wav",
+"t0": 219.29,
+"t1": 219.6,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "cracked",
+"n": "cracked",
+"file": "narrator_all_v1.wav",
+"t0": 219.6,
+"t1": 220.05,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 220.05,
+"t1": 220.17,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 220.17,
+"t1": 220.32,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "two",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 220.32,
+"t1": 220.56,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "thousand",
+"n": "thousand",
+"file": "narrator_all_v1.wav",
+"t0": 220.56,
+"t1": 221.0,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 221.0,
+"t1": 221.12,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "six,",
+"n": "six",
+"file": "narrator_all_v1.wav",
+"t0": 221.12,
+"t1": 221.66,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "by",
+"n": "by",
+"file": "narrator_all_v1.wav",
+"t0": 221.89,
+"t1": 222.06,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "studying",
+"n": "studying",
+"file": "narrator_all_v1.wav",
+"t0": 222.06,
+"t1": 222.57,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "families",
+"n": "families",
+"file": "narrator_all_v1.wav",
+"t0": 222.57,
+"t1": 223.14,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 223.14,
+"t1": 223.26,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "northern",
+"n": "northern",
+"file": "narrator_all_v1.wav",
+"t0": 223.26,
+"t1": 223.64,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "Pakistan",
+"n": "pakistan",
+"file": "narrator_all_v1.wav",
+"t0": 223.64,
+"t1": 224.41,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "who",
+"n": "who",
+"file": "narrator_all_v1.wav",
+"t0": 224.64,
+"t1": 224.76,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "had",
+"n": "had",
+"file": "narrator_all_v1.wav",
+"t0": 224.76,
+"t1": 224.89,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 224.89,
+"t1": 225.21,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "felt",
+"n": "felt",
+"file": "narrator_all_v1.wav",
+"t0": 225.21,
+"t1": 225.56,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "pain",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 225.56,
+"t1": 225.9,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 225.9,
+"t1": 226.01,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "all.",
+"n": "all",
+"file": "narrator_all_v1.wav",
+"t0": 226.01,
+"t1": 226.4,
+"sent": 89,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 226.7,
+"t1": 226.82,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "started",
+"n": "started",
+"file": "narrator_all_v1.wav",
+"t0": 226.82,
+"t1": 227.26,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "with",
+"n": "with",
+"file": "narrator_all_v1.wav",
+"t0": 227.26,
+"t1": 227.44,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 227.44,
+"t1": 227.84,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "boy",
+"n": "boy",
+"file": "narrator_all_v1.wav",
+"t0": 227.84,
+"t1": 228.15,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "who",
+"n": "who",
+"file": "narrator_all_v1.wav",
+"t0": 228.15,
+"t1": 228.3,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "performed",
+"n": "performed",
+"file": "narrator_all_v1.wav",
+"t0": 228.3,
+"t1": 228.82,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 228.82,
+"t1": 228.93,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 228.93,
+"t1": 228.99,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "street.",
+"n": "street",
+"file": "narrator_all_v1.wav",
+"t0": 228.99,
+"t1": 229.5,
+"sent": 90,
+"src": "align"
+},
+{
+"w": "He",
+"n": "he",
+"file": "narrator_all_v1.wav",
+"t0": 229.78,
+"t1": 229.92,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "walked",
+"n": "walked",
+"file": "narrator_all_v1.wav",
+"t0": 229.92,
+"t1": 230.33,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 230.33,
+"t1": 230.5,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "burning",
+"n": "burning",
+"file": "narrator_all_v1.wav",
+"t0": 230.5,
+"t1": 230.91,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "coals",
+"n": "coals",
+"file": "narrator_all_v1.wav",
+"t0": 230.91,
+"t1": 231.55,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 231.55,
+"t1": 231.68,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "pushed",
+"n": "pushed",
+"file": "narrator_all_v1.wav",
+"t0": 231.68,
+"t1": 232.02,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "knives",
+"n": "knives",
+"file": "narrator_all_v1.wav",
+"t0": 232.02,
+"t1": 232.58,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "through",
+"n": "through",
+"file": "narrator_all_v1.wav",
+"t0": 232.58,
+"t1": 232.74,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "his",
+"n": "his",
+"file": "narrator_all_v1.wav",
+"t0": 232.74,
+"t1": 232.95,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "arms,",
+"n": "arms",
+"file": "narrator_all_v1.wav",
+"t0": 232.95,
+"t1": 233.46,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 233.65,
+"t1": 233.79,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "felt",
+"n": "felt",
+"file": "narrator_all_v1.wav",
+"t0": 233.79,
+"t1": 234.09,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "nothing.",
+"n": "nothing",
+"file": "narrator_all_v1.wav",
+"t0": 234.09,
+"t1": 234.64,
+"sent": 91,
+"src": "align"
+},
+{
+"w": "He",
+"n": "he",
+"file": "narrator_all_v1.wav",
+"t0": 234.94,
+"t1": 235.09,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "died",
+"n": "died",
+"file": "narrator_all_v1.wav",
+"t0": 235.09,
+"t1": 235.54,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 235.54,
+"t1": 235.79,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "before",
+"n": "before",
+"file": "narrator_all_v1.wav",
+"t0": 235.79,
+"t1": 236.1,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "his",
+"n": "his",
+"file": "narrator_all_v1.wav",
+"t0": 236.1,
+"t1": 236.27,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "fourteenth",
+"n": "fourteenth",
+"file": "narrator_all_v1.wav",
+"t0": 236.27,
+"t1": 236.82,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "birthday,",
+"n": "birthday",
+"file": "narrator_all_v1.wav",
+"t0": 236.82,
+"t1": 237.42,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "after",
+"n": "after",
+"file": "narrator_all_v1.wav",
+"t0": 237.65,
+"t1": 237.91,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "jumping",
+"n": "jumping",
+"file": "narrator_all_v1.wav",
+"t0": 237.91,
+"t1": 238.33,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "off",
+"n": "off",
+"file": "narrator_all_v1.wav",
+"t0": 238.33,
+"t1": 238.52,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 238.52,
+"t1": 238.56,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "house",
+"n": "house",
+"file": "narrator_all_v1.wav",
+"t0": 238.56,
+"t1": 238.92,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "roof.",
+"n": "roof",
+"file": "narrator_all_v1.wav",
+"t0": 238.92,
+"t1": 239.36,
+"sent": 92,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 239.66,
+"t1": 239.77,
+"sent": 93,
+"src": "align"
+},
+{
+"w": "doctors",
+"n": "doctors",
+"file": "narrator_all_v1.wav",
+"t0": 239.77,
+"t1": 240.29,
+"sent": 93,
+"src": "align"
+},
+{
+"w": "aren't",
+"n": "aren't",
+"file": "narrator_all_v1.wav",
+"t0": 240.29,
+"t1": 240.46,
+"sent": 93,
+"src": "align"
+},
+{
+"w": "finished,",
+"n": "finished",
+"file": "narrator_all_v1.wav",
+"t0": 240.46,
+"t1": 240.89,
+"sent": 93,
+"src": "align"
+},
+{
+"w": "though.",
+"n": "though",
+"file": "narrator_all_v1.wav",
+"t0": 240.89,
+"t1": 241.21,
+"sent": 93,
+"src": "align"
+},
+{
+"w": "Because",
+"n": "because",
+"file": "narrator_all_v1.wav",
+"t0": 241.59,
+"t1": 241.94,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "there's",
+"n": "there's",
+"file": "narrator_all_v1.wav",
+"t0": 241.94,
+"t1": 242.13,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 242.13,
+"t1": 242.42,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "more",
+"n": "more",
+"file": "narrator_all_v1.wav",
+"t0": 242.42,
+"t1": 242.65,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "test",
+"n": "test",
+"file": "narrator_all_v1.wav",
+"t0": 242.65,
+"t1": 243.14,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "nobody",
+"n": "nobody",
+"file": "narrator_all_v1.wav",
+"t0": 243.14,
+"t1": 243.65,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "thought",
+"n": "thought",
+"file": "narrator_all_v1.wav",
+"t0": 243.65,
+"t1": 243.94,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 243.94,
+"t1": 244.03,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "run.",
+"n": "run",
+"file": "narrator_all_v1.wav",
+"t0": 244.03,
+"t1": 244.49,
+"sent": 94,
+"src": "align"
+},
+{
+"w": "They",
+"n": "they",
+"file": "narrator_all_v1.wav",
+"t0": 245.15,
+"t1": 245.26,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "hold",
+"n": "hold",
+"file": "narrator_all_v1.wav",
+"t0": 245.26,
+"t1": 245.59,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 245.59,
+"t1": 245.63,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "jar",
+"n": "jar",
+"file": "narrator_all_v1.wav",
+"t0": 245.63,
+"t1": 245.98,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 245.98,
+"t1": 246.08,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "coffee",
+"n": "coffee",
+"file": "narrator_all_v1.wav",
+"t0": 246.08,
+"t1": 246.59,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "under",
+"n": "under",
+"file": "narrator_all_v1.wav",
+"t0": 246.59,
+"t1": 246.78,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 246.78,
+"t1": 246.93,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "nose.",
+"n": "nose",
+"file": "narrator_all_v1.wav",
+"t0": 246.93,
+"t1": 247.49,
+"sent": 95,
+"src": "align"
+},
+{
+"w": "Then",
+"n": "then",
+"file": "narrator_all_v1.wav",
+"t0": 247.79,
+"t1": 248.02,
+"sent": 96,
+"src": "align"
+},
+{
+"w": "an",
+"n": "an",
+"file": "narrator_all_v1.wav",
+"t0": 248.02,
+"t1": 248.13,
+"sent": 96,
+"src": "align"
+},
+{
+"w": "orange.",
+"n": "orange",
+"file": "narrator_all_v1.wav",
+"t0": 248.13,
+"t1": 248.79,
+"sent": 96,
+"src": "align"
+},
+{
+"w": "Then",
+"n": "then",
+"file": "narrator_all_v1.wav",
+"t0": 249.0,
+"t1": 249.21,
+"sent": 97,
+"src": "align"
+},
+{
+"w": "something",
+"n": "something",
+"file": "narrator_all_v1.wav",
+"t0": 249.21,
+"t1": 249.69,
+"sent": 97,
+"src": "align"
+},
+{
+"w": "burnt.",
+"n": "burnt",
+"file": "narrator_all_v1.wav",
+"t0": 249.69,
+"t1": 250.12,
+"sent": 97,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 250.89,
+"t1": 251.03,
+"sent": 98,
+"src": "align"
+},
+{
+"w": "can't",
+"n": "can't",
+"file": "narrator_all_v1.wav",
+"t0": 251.03,
+"t1": 251.33,
+"sent": 98,
+"src": "align"
+},
+{
+"w": "smell",
+"n": "smell",
+"file": "narrator_all_v1.wav",
+"t0": 251.33,
+"t1": 251.77,
+"sent": 98,
+"src": "align"
+},
+{
+"w": "any",
+"n": "any",
+"file": "narrator_all_v1.wav",
+"t0": 251.77,
+"t1": 252.07,
+"sent": 98,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 252.07,
+"t1": 252.18,
+"sent": 98,
+"src": "align"
+},
+{
+"w": "them.",
+"n": "them",
+"file": "narrator_all_v1.wav",
+"t0": 252.18,
+"t1": 252.45,
+"sent": 98,
+"src": "align"
+},
+{
+"w": "In",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 253.04,
+"t1": 253.19,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "two",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 253.19,
+"t1": 253.4,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "thousand",
+"n": "thousand",
+"file": "narrator_all_v1.wav",
+"t0": 253.4,
+"t1": 253.82,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 253.82,
+"t1": 253.91,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "eleven,",
+"n": "eleven",
+"file": "narrator_all_v1.wav",
+"t0": 253.91,
+"t1": 254.42,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "researchers",
+"n": "researchers",
+"file": "narrator_all_v1.wav",
+"t0": 254.67,
+"t1": 255.3,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "discovered",
+"n": "discovered",
+"file": "narrator_all_v1.wav",
+"t0": 255.3,
+"t1": 255.86,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 255.86,
+"t1": 256.01,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 256.01,
+"t1": 256.08,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "same",
+"n": "same",
+"file": "narrator_all_v1.wav",
+"t0": 256.08,
+"t1": 256.53,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "broken",
+"n": "broken",
+"file": "narrator_all_v1.wav",
+"t0": 256.53,
+"t1": 256.92,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "gate",
+"n": "gate",
+"file": "narrator_all_v1.wav",
+"t0": 256.92,
+"t1": 257.28,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "sits",
+"n": "sits",
+"file": "narrator_all_v1.wav",
+"t0": 257.28,
+"t1": 257.64,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 257.64,
+"t1": 257.74,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 257.74,
+"t1": 257.81,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "nerves",
+"n": "nerves",
+"file": "narrator_all_v1.wav",
+"t0": 257.81,
+"t1": 258.29,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "inside",
+"n": "inside",
+"file": "narrator_all_v1.wav",
+"t0": 258.29,
+"t1": 258.72,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 258.72,
+"t1": 258.82,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "nose.",
+"n": "nose",
+"file": "narrator_all_v1.wav",
+"t0": 258.82,
+"t1": 259.36,
+"sent": 99,
+"src": "align"
+},
+{
+"w": "No",
+"n": "no",
+"file": "narrator_all_v1.wav",
+"t0": 259.72,
+"t1": 259.97,
+"sent": 100,
+"src": "align"
+},
+{
+"w": "gate...",
+"n": "gate",
+"file": "narrator_all_v1.wav",
+"t0": 259.97,
+"t1": 260.55,
+"sent": 100,
+"src": "align"
+},
+{
+"w": "no",
+"n": "no",
+"file": "narrator_all_v1.wav",
+"t0": 260.55,
+"t1": 260.77,
+"sent": 101,
+"src": "align"
+},
+{
+"w": "smell.",
+"n": "smell",
+"file": "narrator_all_v1.wav",
+"t0": 260.77,
+"t1": 261.36,
+"sent": 101,
+"src": "align"
+},
+{
+"w": "Smoke.",
+"n": "smoke",
+"file": "narrator_all_v1.wav",
+"t0": 261.67,
+"t1": 262.3,
+"sent": 102,
+"src": "align"
+},
+{
+"w": "Gas.",
+"n": "gas",
+"file": "narrator_all_v1.wav",
+"t0": 262.54,
+"t1": 263.27,
+"sent": 103,
+"src": "align"
+},
+{
+"w": "Food",
+"n": "food",
+"file": "narrator_all_v1.wav",
+"t0": 263.25,
+"t1": 263.67,
+"sent": 104,
+"src": "align"
+},
+{
+"w": "that's",
+"n": "that's",
+"file": "narrator_all_v1.wav",
+"t0": 263.67,
+"t1": 263.87,
+"sent": 104,
+"src": "align"
+},
+{
+"w": "gone",
+"n": "gone",
+"file": "narrator_all_v1.wav",
+"t0": 263.87,
+"t1": 264.14,
+"sent": 104,
+"src": "align"
+},
+{
+"w": "off.",
+"n": "off",
+"file": "narrator_all_v1.wav",
+"t0": 264.14,
+"t1": 264.54,
+"sent": 104,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 264.85,
+"t1": 264.97,
+"sent": 105,
+"src": "align"
+},
+{
+"w": "even",
+"n": "even",
+"file": "narrator_all_v1.wav",
+"t0": 264.97,
+"t1": 265.23,
+"sent": 105,
+"src": "align"
+},
+{
+"w": "changes",
+"n": "changes",
+"file": "narrator_all_v1.wav",
+"t0": 265.23,
+"t1": 265.73,
+"sent": 105,
+"src": "align"
+},
+{
+"w": "dinner.",
+"n": "dinner",
+"file": "narrator_all_v1.wav",
+"t0": 265.73,
+"t1": 266.19,
+"sent": 105,
+"src": "align"
+},
+{
+"w": "Much",
+"n": "much",
+"file": "narrator_all_v1.wav",
+"t0": 266.51,
+"t1": 266.78,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 266.78,
+"t1": 266.9,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "what",
+"n": "what",
+"file": "narrator_all_v1.wav",
+"t0": 266.9,
+"t1": 267.03,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 267.03,
+"t1": 267.16,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "call",
+"n": "call",
+"file": "narrator_all_v1.wav",
+"t0": 267.16,
+"t1": 267.4,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "flavour",
+"n": "flavour",
+"file": "narrator_all_v1.wav",
+"t0": 267.4,
+"t1": 268.07,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 268.07,
+"t1": 268.26,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "really",
+"n": "really",
+"file": "narrator_all_v1.wav",
+"t0": 268.26,
+"t1": 268.56,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "smell.",
+"n": "smell",
+"file": "narrator_all_v1.wav",
+"t0": 268.56,
+"t1": 269.2,
+"sent": 106,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 269.44,
+"t1": 269.59,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 269.59,
+"t1": 269.75,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "get",
+"n": "get",
+"file": "narrator_all_v1.wav",
+"t0": 269.75,
+"t1": 269.94,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "sweet,",
+"n": "sweet",
+"file": "narrator_all_v1.wav",
+"t0": 269.94,
+"t1": 270.59,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "salty,",
+"n": "salty",
+"file": "narrator_all_v1.wav",
+"t0": 270.59,
+"t1": 271.33,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "sour",
+"n": "sour",
+"file": "narrator_all_v1.wav",
+"t0": 271.33,
+"t1": 271.9,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 271.9,
+"t1": 272.08,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "bitter...",
+"n": "bitter",
+"file": "narrator_all_v1.wav",
+"t0": 272.08,
+"t1": 272.51,
+"sent": 107,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 272.98,
+"t1": 273.15,
+"sent": 108,
+"src": "align"
+},
+{
+"w": "not",
+"n": "not",
+"file": "narrator_all_v1.wav",
+"t0": 273.15,
+"t1": 273.39,
+"sent": 108,
+"src": "align"
+},
+{
+"w": "much",
+"n": "much",
+"file": "narrator_all_v1.wav",
+"t0": 273.39,
+"t1": 273.66,
+"sent": 108,
+"src": "align"
+},
+{
+"w": "else.",
+"n": "else",
+"file": "narrator_all_v1.wav",
+"t0": 273.66,
+"t1": 274.05,
+"sent": 108,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 274.25,
+"t1": 274.35,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "body",
+"n": "body",
+"file": "narrator_all_v1.wav",
+"t0": 274.35,
+"t1": 274.74,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 274.74,
+"t1": 274.89,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "now",
+"n": "now",
+"file": "narrator_all_v1.wav",
+"t0": 274.89,
+"t1": 275.06,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "missing",
+"n": "missing",
+"file": "narrator_all_v1.wav",
+"t0": 275.06,
+"t1": 275.55,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "two",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 275.55,
+"t1": 275.82,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "alarms.",
+"n": "alarms",
+"file": "narrator_all_v1.wav",
+"t0": 275.82,
+"t1": 276.47,
+"sent": 109,
+"src": "align"
+},
+{
+"w": "That",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 276.98,
+"t1": 277.25,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "night,",
+"n": "night",
+"file": "narrator_all_v1.wav",
+"t0": 277.25,
+"t1": 277.81,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 277.81,
+"t1": 277.96,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "dad",
+"n": "dad",
+"file": "narrator_all_v1.wav",
+"t0": 277.96,
+"t1": 278.29,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "fits",
+"n": "fits",
+"file": "narrator_all_v1.wav",
+"t0": 278.29,
+"t1": 278.7,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "three",
+"n": "three",
+"file": "narrator_all_v1.wav",
+"t0": 278.7,
+"t1": 278.98,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "more",
+"n": "more",
+"file": "narrator_all_v1.wav",
+"t0": 278.98,
+"t1": 279.24,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "smoke",
+"n": "smoke",
+"file": "narrator_all_v1.wav",
+"t0": 279.24,
+"t1": 279.61,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "alarms.",
+"n": "alarms",
+"file": "narrator_all_v1.wav",
+"t0": 279.61,
+"t1": 280.18,
+"sent": 110,
+"src": "align"
+},
+{
+"w": "Age",
+"n": "age",
+"file": "narrator_all_v1.wav",
+"t0": 280.94,
+"t1": 281.22,
+"sent": 111,
+"src": "align"
+},
+{
+"w": "seven.",
+"n": "seven",
+"file": "narrator_all_v1.wav",
+"t0": 281.22,
+"t1": 281.92,
+"sent": 111,
+"src": "align"
+},
+{
+"w": "School.",
+"n": "school",
+"file": "narrator_all_v1.wav",
+"t0": 281.94,
+"t1": 282.5,
+"sent": 112,
+"src": "align"
+},
+{
+"w": "School",
+"n": "school",
+"file": "narrator_all_v1.wav",
+"t0": 283.09,
+"t1": 283.49,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "teaches",
+"n": "teaches",
+"file": "narrator_all_v1.wav",
+"t0": 283.49,
+"t1": 283.94,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 283.94,
+"t1": 284.05,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 284.05,
+"t1": 284.15,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "strangest",
+"n": "strangest",
+"file": "narrator_all_v1.wav",
+"t0": 284.15,
+"t1": 284.85,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "skill",
+"n": "skill",
+"file": "narrator_all_v1.wav",
+"t0": 284.85,
+"t1": 285.21,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 285.21,
+"t1": 285.32,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "all.",
+"n": "all",
+"file": "narrator_all_v1.wav",
+"t0": 285.32,
+"t1": 285.63,
+"sent": 113,
+"src": "align"
+},
+{
+"w": "How",
+"n": "how",
+"file": "narrator_all_v1.wav",
+"t0": 286.29,
+"t1": 286.48,
+"sent": 114,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 286.48,
+"t1": 286.56,
+"sent": 114,
+"src": "align"
+},
+{
+"w": "fake",
+"n": "fake",
+"file": "narrator_all_v1.wav",
+"t0": 286.56,
+"t1": 286.97,
+"sent": 114,
+"src": "align"
+},
+{
+"w": "it.",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 286.97,
+"t1": 287.21,
+"sent": 114,
+"src": "align"
+},
+{
+"w": "When",
+"n": "when",
+"file": "narrator_all_v1.wav",
+"t0": 287.75,
+"t1": 287.9,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "other",
+"n": "other",
+"file": "narrator_all_v1.wav",
+"t0": 287.9,
+"t1": 288.11,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "kids",
+"n": "kids",
+"file": "narrator_all_v1.wav",
+"t0": 288.11,
+"t1": 288.47,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "fall",
+"n": "fall",
+"file": "narrator_all_v1.wav",
+"t0": 288.47,
+"t1": 288.78,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "over,",
+"n": "over",
+"file": "narrator_all_v1.wav",
+"t0": 288.78,
+"t1": 289.33,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "they",
+"n": "they",
+"file": "narrator_all_v1.wav",
+"t0": 289.33,
+"t1": 289.45,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "wince",
+"n": "wince",
+"file": "narrator_all_v1.wav",
+"t0": 289.45,
+"t1": 289.96,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 289.96,
+"t1": 290.07,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "grab",
+"n": "grab",
+"file": "narrator_all_v1.wav",
+"t0": 290.07,
+"t1": 290.39,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "their",
+"n": "their",
+"file": "narrator_all_v1.wav",
+"t0": 290.39,
+"t1": 290.52,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "knees.",
+"n": "knees",
+"file": "narrator_all_v1.wav",
+"t0": 290.52,
+"t1": 291.09,
+"sent": 115,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 291.36,
+"t1": 291.52,
+"sent": 116,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 291.52,
+"t1": 291.7,
+"sent": 116,
+"src": "align"
+},
+{
+"w": "watch,",
+"n": "watch",
+"file": "narrator_all_v1.wav",
+"t0": 291.7,
+"t1": 292.34,
+"sent": 116,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 292.34,
+"t1": 292.51,
+"sent": 116,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 292.51,
+"t1": 292.63,
+"sent": 116,
+"src": "align"
+},
+{
+"w": "copy.",
+"n": "copy",
+"file": "narrator_all_v1.wav",
+"t0": 292.63,
+"t1": 293.18,
+"sent": 116,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 293.68,
+"t1": 293.75,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "families",
+"n": "families",
+"file": "narrator_all_v1.wav",
+"t0": 293.75,
+"t1": 294.28,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 294.28,
+"t1": 294.38,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 294.38,
+"t1": 294.61,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "two",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 294.61,
+"t1": 294.8,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "thousand",
+"n": "thousand",
+"file": "narrator_all_v1.wav",
+"t0": 294.8,
+"t1": 295.23,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 295.23,
+"t1": 295.35,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "six",
+"n": "six",
+"file": "narrator_all_v1.wav",
+"t0": 295.35,
+"t1": 295.7,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "study",
+"n": "study",
+"file": "narrator_all_v1.wav",
+"t0": 295.7,
+"t1": 296.31,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "did",
+"n": "did",
+"file": "narrator_all_v1.wav",
+"t0": 296.31,
+"t1": 296.46,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "exactly",
+"n": "exactly",
+"file": "narrator_all_v1.wav",
+"t0": 296.46,
+"t1": 297.08,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 297.08,
+"t1": 297.17,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "same,",
+"n": "same",
+"file": "narrator_all_v1.wav",
+"t0": 297.17,
+"t1": 297.69,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "acting",
+"n": "acting",
+"file": "narrator_all_v1.wav",
+"t0": 298.0,
+"t1": 298.34,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "hurt",
+"n": "hurt",
+"file": "narrator_all_v1.wav",
+"t0": 298.34,
+"t1": 298.76,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "after",
+"n": "after",
+"file": "narrator_all_v1.wav",
+"t0": 298.76,
+"t1": 299.01,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "football",
+"n": "football",
+"file": "narrator_all_v1.wav",
+"t0": 299.01,
+"t1": 299.47,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "tackles,",
+"n": "tackles",
+"file": "narrator_all_v1.wav",
+"t0": 299.47,
+"t1": 300.19,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "because",
+"n": "because",
+"file": "narrator_all_v1.wav",
+"t0": 300.19,
+"t1": 300.54,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "they",
+"n": "they",
+"file": "narrator_all_v1.wav",
+"t0": 300.54,
+"t1": 300.67,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "knew",
+"n": "knew",
+"file": "narrator_all_v1.wav",
+"t0": 300.67,
+"t1": 300.97,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 300.97,
+"t1": 301.04,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "narrator_all_v1.wav",
+"t0": 301.04,
+"t1": 301.22,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "expected.",
+"n": "expected",
+"file": "narrator_all_v1.wav",
+"t0": 301.22,
+"t1": 301.9,
+"sent": 117,
+"src": "align"
+},
+{
+"w": "But",
+"n": "but",
+"file": "narrator_all_v1.wav",
+"t0": 302.43,
+"t1": 302.64,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 302.64,
+"t1": 302.74,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "can't",
+"n": "can't",
+"file": "narrator_all_v1.wav",
+"t0": 302.74,
+"t1": 303.13,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "fake",
+"n": "fake",
+"file": "narrator_all_v1.wav",
+"t0": 303.13,
+"t1": 303.42,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 303.42,
+"t1": 303.46,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "limp",
+"n": "limp",
+"file": "narrator_all_v1.wav",
+"t0": 303.46,
+"t1": 303.9,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 303.9,
+"t1": 304.1,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "don't",
+"n": "don't",
+"file": "narrator_all_v1.wav",
+"t0": 304.1,
+"t1": 304.39,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "know",
+"n": "know",
+"file": "narrator_all_v1.wav",
+"t0": 304.39,
+"t1": 304.61,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 304.61,
+"t1": 304.77,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "need.",
+"n": "need",
+"file": "narrator_all_v1.wav",
+"t0": 304.77,
+"t1": 305.27,
+"sent": 118,
+"src": "align"
+},
+{
+"w": "One",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 305.51,
+"t1": 305.7,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "afternoon,",
+"n": "afternoon",
+"file": "narrator_all_v1.wav",
+"t0": 305.7,
+"t1": 306.42,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 306.68,
+"t1": 306.79,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "teacher",
+"n": "teacher",
+"file": "narrator_all_v1.wav",
+"t0": 306.79,
+"t1": 307.22,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "notices",
+"n": "notices",
+"file": "narrator_all_v1.wav",
+"t0": 307.22,
+"t1": 307.79,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 307.79,
+"t1": 307.9,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "running",
+"n": "running",
+"file": "narrator_all_v1.wav",
+"t0": 307.9,
+"t1": 308.26,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 308.26,
+"t1": 308.29,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "little",
+"n": "little",
+"file": "narrator_all_v1.wav",
+"t0": 308.29,
+"t1": 308.54,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "strangely.",
+"n": "strangely",
+"file": "narrator_all_v1.wav",
+"t0": 308.54,
+"t1": 309.3,
+"sent": 119,
+"src": "align"
+},
+{
+"w": "An",
+"n": "an",
+"file": "narrator_all_v1.wav",
+"t0": 309.74,
+"t1": 309.93,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "X-ray",
+"n": "x",
+"file": "narrator_all_v1.wav",
+"t0": 309.93,
+"t1": 310.22,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "",
+"n": "ray",
+"file": "narrator_all_v1.wav",
+"t0": 310.22,
+"t1": 310.44,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "shows",
+"n": "shows",
+"file": "narrator_all_v1.wav",
+"t0": 310.44,
+"t1": 310.79,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 310.79,
+"t1": 310.91,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "shin",
+"n": "shin",
+"file": "narrator_all_v1.wav",
+"t0": 310.91,
+"t1": 311.28,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 311.28,
+"t1": 311.43,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "broken.",
+"n": "broken",
+"file": "narrator_all_v1.wav",
+"t0": 311.43,
+"t1": 311.95,
+"sent": 120,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 312.65,
+"t1": 312.81,
+"sent": 121,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 312.81,
+"t1": 312.93,
+"sent": 121,
+"src": "align"
+},
+{
+"w": "isn't",
+"n": "isn't",
+"file": "narrator_all_v1.wav",
+"t0": 312.93,
+"t1": 313.2,
+"sent": 121,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 313.2,
+"t1": 313.27,
+"sent": 121,
+"src": "align"
+},
+{
+"w": "first.",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 313.27,
+"t1": 313.84,
+"sent": 121,
+"src": "align"
+},
+{
+"w": "There",
+"n": "there",
+"file": "narrator_all_v1.wav",
+"t0": 314.2,
+"t1": 314.43,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 314.43,
+"t1": 314.55,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "older",
+"n": "older",
+"file": "narrator_all_v1.wav",
+"t0": 314.55,
+"t1": 314.87,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "breaks",
+"n": "breaks",
+"file": "narrator_all_v1.wav",
+"t0": 314.87,
+"t1": 315.26,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "there",
+"n": "there",
+"file": "narrator_all_v1.wav",
+"t0": 315.26,
+"t1": 315.44,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "too,",
+"n": "too",
+"file": "narrator_all_v1.wav",
+"t0": 315.44,
+"t1": 315.94,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "already",
+"n": "already",
+"file": "narrator_all_v1.wav",
+"t0": 316.1,
+"t1": 316.53,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "healed...",
+"n": "healed",
+"file": "narrator_all_v1.wav",
+"t0": 316.53,
+"t1": 317.05,
+"sent": 122,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 317.27,
+"t1": 317.41,
+"sent": 123,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 317.41,
+"t1": 317.53,
+"sent": 123,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 317.53,
+"t1": 317.81,
+"sent": 123,
+"src": "align"
+},
+{
+"w": "knew",
+"n": "knew",
+"file": "narrator_all_v1.wav",
+"t0": 317.81,
+"t1": 318.06,
+"sent": 123,
+"src": "align"
+},
+{
+"w": "about.",
+"n": "about",
+"file": "narrator_all_v1.wav",
+"t0": 318.06,
+"t1": 318.51,
+"sent": 123,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 319.0,
+"t1": 319.2,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "that's",
+"n": "that's",
+"file": "narrator_all_v1.wav",
+"t0": 319.2,
+"t1": 319.48,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "when",
+"n": "when",
+"file": "narrator_all_v1.wav",
+"t0": 319.48,
+"t1": 319.67,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "things",
+"n": "things",
+"file": "narrator_all_v1.wav",
+"t0": 319.67,
+"t1": 319.98,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "get",
+"n": "get",
+"file": "narrator_all_v1.wav",
+"t0": 319.98,
+"t1": 320.13,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "hard",
+"n": "hard",
+"file": "narrator_all_v1.wav",
+"t0": 320.13,
+"t1": 320.53,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 320.53,
+"t1": 320.63,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 320.63,
+"t1": 320.77,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "parents.",
+"n": "parents",
+"file": "narrator_all_v1.wav",
+"t0": 320.77,
+"t1": 321.41,
+"sent": 124,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 321.7,
+"t1": 321.77,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "child",
+"n": "child",
+"file": "narrator_all_v1.wav",
+"t0": 321.77,
+"t1": 322.26,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "with",
+"n": "with",
+"file": "narrator_all_v1.wav",
+"t0": 322.26,
+"t1": 322.43,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "old,",
+"n": "old",
+"file": "narrator_all_v1.wav",
+"t0": 322.43,
+"t1": 323.02,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "unexplained",
+"n": "unexplained",
+"file": "narrator_all_v1.wav",
+"t0": 323.02,
+"t1": 323.7,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "fractures",
+"n": "fractures",
+"file": "narrator_all_v1.wav",
+"t0": 323.7,
+"t1": 324.36,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "can",
+"n": "can",
+"file": "narrator_all_v1.wav",
+"t0": 324.36,
+"t1": 324.57,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "look",
+"n": "look",
+"file": "narrator_all_v1.wav",
+"t0": 324.57,
+"t1": 324.77,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 324.77,
+"t1": 324.94,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 324.94,
+"t1": 324.99,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "child",
+"n": "child",
+"file": "narrator_all_v1.wav",
+"t0": 324.99,
+"t1": 325.45,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "who's",
+"n": "who's",
+"file": "narrator_all_v1.wav",
+"t0": 325.45,
+"t1": 325.62,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "being",
+"n": "being",
+"file": "narrator_all_v1.wav",
+"t0": 325.62,
+"t1": 325.87,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "hurt",
+"n": "hurt",
+"file": "narrator_all_v1.wav",
+"t0": 325.87,
+"t1": 326.21,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 326.21,
+"t1": 326.31,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "home.",
+"n": "home",
+"file": "narrator_all_v1.wav",
+"t0": 326.31,
+"t1": 326.78,
+"sent": 125,
+"src": "align"
+},
+{
+"w": "Families",
+"n": "families",
+"file": "narrator_all_v1.wav",
+"t0": 326.99,
+"t1": 327.55,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 327.55,
+"t1": 327.79,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "yours",
+"n": "yours",
+"file": "narrator_all_v1.wav",
+"t0": 327.79,
+"t1": 328.18,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "have",
+"n": "have",
+"file": "narrator_all_v1.wav",
+"t0": 328.18,
+"t1": 328.3,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "been",
+"n": "been",
+"file": "narrator_all_v1.wav",
+"t0": 328.3,
+"t1": 328.44,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "investigated,",
+"n": "investigated",
+"file": "narrator_all_v1.wav",
+"t0": 328.44,
+"t1": 329.42,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "before",
+"n": "before",
+"file": "narrator_all_v1.wav",
+"t0": 329.42,
+"t1": 329.77,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "anyone",
+"n": "anyone",
+"file": "narrator_all_v1.wav",
+"t0": 329.77,
+"t1": 330.21,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "worked",
+"n": "worked",
+"file": "narrator_all_v1.wav",
+"t0": 330.21,
+"t1": 330.56,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "out",
+"n": "out",
+"file": "narrator_all_v1.wav",
+"t0": 330.56,
+"t1": 330.75,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 330.75,
+"t1": 330.82,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "real",
+"n": "real",
+"file": "narrator_all_v1.wav",
+"t0": 330.82,
+"t1": 331.17,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "cause.",
+"n": "cause",
+"file": "narrator_all_v1.wav",
+"t0": 331.17,
+"t1": 331.78,
+"sent": 126,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 332.12,
+"t1": 332.28,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "takes",
+"n": "takes",
+"file": "narrator_all_v1.wav",
+"t0": 332.28,
+"t1": 332.56,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 332.56,
+"t1": 332.59,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "letter",
+"n": "letter",
+"file": "narrator_all_v1.wav",
+"t0": 332.59,
+"t1": 332.96,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "from",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 332.96,
+"t1": 333.17,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 333.17,
+"t1": 333.27,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "consultant",
+"n": "consultant",
+"file": "narrator_all_v1.wav",
+"t0": 333.27,
+"t1": 333.99,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 333.99,
+"t1": 334.12,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "explain.",
+"n": "explain",
+"file": "narrator_all_v1.wav",
+"t0": 334.12,
+"t1": 334.79,
+"sent": 127,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 335.07,
+"t1": 335.21,
+"sent": 128,
+"src": "align"
+},
+{
+"w": "body",
+"n": "body",
+"file": "narrator_all_v1.wav",
+"t0": 335.21,
+"t1": 335.6,
+"sent": 128,
+"src": "align"
+},
+{
+"w": "simply",
+"n": "simply",
+"file": "narrator_all_v1.wav",
+"t0": 335.6,
+"t1": 336.07,
+"sent": 128,
+"src": "align"
+},
+{
+"w": "doesn't",
+"n": "doesn't",
+"file": "narrator_all_v1.wav",
+"t0": 336.07,
+"t1": 336.43,
+"sent": 128,
+"src": "align"
+},
+{
+"w": "report",
+"n": "report",
+"file": "narrator_all_v1.wav",
+"t0": 336.43,
+"t1": 336.91,
+"sent": 128,
+"src": "align"
+},
+{
+"w": "damage.",
+"n": "damage",
+"file": "narrator_all_v1.wav",
+"t0": 336.91,
+"t1": 337.49,
+"sent": 128,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 337.78,
+"t1": 337.94,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "from",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 337.94,
+"t1": 338.17,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "now",
+"n": "now",
+"file": "narrator_all_v1.wav",
+"t0": 338.17,
+"t1": 338.39,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "on,",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 338.39,
+"t1": 338.93,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "there's",
+"n": "there's",
+"file": "narrator_all_v1.wav",
+"t0": 338.93,
+"t1": 339.2,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 339.2,
+"t1": 339.24,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "routine.",
+"n": "routine",
+"file": "narrator_all_v1.wav",
+"t0": 339.24,
+"t1": 339.94,
+"sent": 129,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 340.43,
+"t1": 340.73,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "night",
+"n": "night",
+"file": "narrator_all_v1.wav",
+"t0": 340.73,
+"t1": 341.02,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "before",
+"n": "before",
+"file": "narrator_all_v1.wav",
+"t0": 341.02,
+"t1": 341.38,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "bed,",
+"n": "bed",
+"file": "narrator_all_v1.wav",
+"t0": 341.38,
+"t1": 341.83,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 342.0,
+"t1": 342.12,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "parents",
+"n": "parents",
+"file": "narrator_all_v1.wav",
+"t0": 342.12,
+"t1": 342.63,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "check",
+"n": "check",
+"file": "narrator_all_v1.wav",
+"t0": 342.63,
+"t1": 342.93,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 342.93,
+"t1": 343.07,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "from",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 343.07,
+"t1": 343.27,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "head",
+"n": "head",
+"file": "narrator_all_v1.wav",
+"t0": 343.27,
+"t1": 343.55,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 343.55,
+"t1": 343.66,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "toe.",
+"n": "toe",
+"file": "narrator_all_v1.wav",
+"t0": 343.66,
+"t1": 344.14,
+"sent": 130,
+"src": "align"
+},
+{
+"w": "Skin.",
+"n": "skin",
+"file": "narrator_all_v1.wav",
+"t0": 344.41,
+"t1": 345.12,
+"sent": 131,
+"src": "align"
+},
+{
+"w": "Joints.",
+"n": "joints",
+"file": "narrator_all_v1.wav",
+"t0": 345.4,
+"t1": 346.16,
+"sent": 132,
+"src": "align"
+},
+{
+"w": "Mouth.",
+"n": "mouth",
+"file": "narrator_all_v1.wav",
+"t0": 346.16,
+"t1": 347.0,
+"sent": 133,
+"src": "align"
+},
+{
+"w": "Eyes.",
+"n": "eyes",
+"file": "narrator_all_v1.wav",
+"t0": 346.99,
+"t1": 347.56,
+"sent": 134,
+"src": "align"
+},
+{
+"w": "Looking",
+"n": "looking",
+"file": "narrator_all_v1.wav",
+"t0": 348.34,
+"t1": 348.66,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 348.66,
+"t1": 348.8,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 348.8,
+"t1": 348.95,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "injuries",
+"n": "injuries",
+"file": "narrator_all_v1.wav",
+"t0": 348.95,
+"t1": 349.5,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 349.5,
+"t1": 349.61,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "can't",
+"n": "can't",
+"file": "narrator_all_v1.wav",
+"t0": 349.61,
+"t1": 349.94,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "feel.",
+"n": "feel",
+"file": "narrator_all_v1.wav",
+"t0": 349.94,
+"t1": 350.44,
+"sent": 135,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 350.9,
+"t1": 351.06,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 351.06,
+"t1": 351.17,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "learn",
+"n": "learn",
+"file": "narrator_all_v1.wav",
+"t0": 351.17,
+"t1": 351.47,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "rules",
+"n": "rules",
+"file": "narrator_all_v1.wav",
+"t0": 351.47,
+"t1": 352.01,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 352.01,
+"t1": 352.14,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "replace",
+"n": "replace",
+"file": "narrator_all_v1.wav",
+"t0": 352.14,
+"t1": 352.61,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 352.61,
+"t1": 352.69,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "feeling.",
+"n": "feeling",
+"file": "narrator_all_v1.wav",
+"t0": 352.69,
+"t1": 353.23,
+"sent": 136,
+"src": "align"
+},
+{
+"w": "If",
+"n": "if",
+"file": "narrator_all_v1.wav",
+"t0": 353.64,
+"t1": 353.79,
+"sent": 137,
+"src": "align"
+},
+{
+"w": "it's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 353.79,
+"t1": 353.94,
+"sent": 137,
+"src": "align"
+},
+{
+"w": "bleeding,",
+"n": "bleeding",
+"file": "narrator_all_v1.wav",
+"t0": 353.94,
+"t1": 354.5,
+"sent": 137,
+"src": "align"
+},
+{
+"w": "tell",
+"n": "tell",
+"file": "narrator_all_v1.wav",
+"t0": 354.5,
+"t1": 354.95,
+"sent": 137,
+"src": "align"
+},
+{
+"w": "someone.",
+"n": "someone",
+"file": "narrator_all_v1.wav",
+"t0": 354.95,
+"t1": 355.5,
+"sent": 137,
+"src": "align"
+},
+{
+"w": "If",
+"n": "if",
+"file": "narrator_all_v1.wav",
+"t0": 355.78,
+"t1": 355.94,
+"sent": 138,
+"src": "align"
+},
+{
+"w": "it's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 355.94,
+"t1": 356.17,
+"sent": 138,
+"src": "align"
+},
+{
+"w": "swelling,",
+"n": "swelling",
+"file": "narrator_all_v1.wav",
+"t0": 356.17,
+"t1": 356.91,
+"sent": 138,
+"src": "align"
+},
+{
+"w": "tell",
+"n": "tell",
+"file": "narrator_all_v1.wav",
+"t0": 356.91,
+"t1": 357.16,
+"sent": 138,
+"src": "align"
+},
+{
+"w": "someone.",
+"n": "someone",
+"file": "narrator_all_v1.wav",
+"t0": 357.16,
+"t1": 357.73,
+"sent": 138,
+"src": "align"
+},
+{
+"w": "If",
+"n": "if",
+"file": "narrator_all_v1.wav",
+"t0": 358.07,
+"t1": 358.22,
+"sent": 139,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 358.22,
+"t1": 358.34,
+"sent": 139,
+"src": "align"
+},
+{
+"w": "looks",
+"n": "looks",
+"file": "narrator_all_v1.wav",
+"t0": 358.34,
+"t1": 358.61,
+"sent": 139,
+"src": "align"
+},
+{
+"w": "wrong...",
+"n": "wrong",
+"file": "narrator_all_v1.wav",
+"t0": 358.61,
+"t1": 359.15,
+"sent": 139,
+"src": "align"
+},
+{
+"w": "tell",
+"n": "tell",
+"file": "narrator_all_v1.wav",
+"t0": 359.37,
+"t1": 359.65,
+"sent": 140,
+"src": "align"
+},
+{
+"w": "someone.",
+"n": "someone",
+"file": "narrator_all_v1.wav",
+"t0": 359.65,
+"t1": 360.24,
+"sent": 140,
+"src": "align"
+},
+{
+"w": "Age",
+"n": "age",
+"file": "narrator_all_v1.wav",
+"t0": 360.75,
+"t1": 361.1,
+"sent": 141,
+"src": "align"
+},
+{
+"w": "ten.",
+"n": "ten",
+"file": "narrator_all_v1.wav",
+"t0": 361.1,
+"t1": 361.73,
+"sent": 141,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 361.75,
+"t1": 361.84,
+"sent": 142,
+"src": "align"
+},
+{
+"w": "hidden",
+"n": "hidden",
+"file": "narrator_all_v1.wav",
+"t0": 361.84,
+"t1": 362.23,
+"sent": 142,
+"src": "align"
+},
+{
+"w": "dangers.",
+"n": "dangers",
+"file": "narrator_all_v1.wav",
+"t0": 362.23,
+"t1": 362.92,
+"sent": 142,
+"src": "align"
+},
+{
+"w": "Even",
+"n": "even",
+"file": "narrator_all_v1.wav",
+"t0": 363.35,
+"t1": 363.65,
+"sent": 143,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 363.65,
+"t1": 363.89,
+"sent": 143,
+"src": "align"
+},
+{
+"w": "eyes",
+"n": "eyes",
+"file": "narrator_all_v1.wav",
+"t0": 363.89,
+"t1": 364.29,
+"sent": 143,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 364.29,
+"t1": 364.42,
+"sent": 143,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 364.42,
+"t1": 364.53,
+"sent": 143,
+"src": "align"
+},
+{
+"w": "risk.",
+"n": "risk",
+"file": "narrator_all_v1.wav",
+"t0": 364.53,
+"t1": 364.99,
+"sent": 143,
+"src": "align"
+},
+{
+"w": "When",
+"n": "when",
+"file": "narrator_all_v1.wav",
+"t0": 365.32,
+"t1": 365.51,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "grit",
+"n": "grit",
+"file": "narrator_all_v1.wav",
+"t0": 365.51,
+"t1": 365.83,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "gets",
+"n": "gets",
+"file": "narrator_all_v1.wav",
+"t0": 365.83,
+"t1": 366.17,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "in,",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 366.17,
+"t1": 366.45,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "most",
+"n": "most",
+"file": "narrator_all_v1.wav",
+"t0": 366.68,
+"t1": 366.96,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "people",
+"n": "people",
+"file": "narrator_all_v1.wav",
+"t0": 366.96,
+"t1": 367.25,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "blink",
+"n": "blink",
+"file": "narrator_all_v1.wav",
+"t0": 367.25,
+"t1": 367.61,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "hard",
+"n": "hard",
+"file": "narrator_all_v1.wav",
+"t0": 367.61,
+"t1": 368.14,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 368.14,
+"t1": 368.3,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "keep",
+"n": "keep",
+"file": "narrator_all_v1.wav",
+"t0": 368.3,
+"t1": 368.61,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "blinking",
+"n": "blinking",
+"file": "narrator_all_v1.wav",
+"t0": 368.61,
+"t1": 369.09,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "until",
+"n": "until",
+"file": "narrator_all_v1.wav",
+"t0": 369.09,
+"t1": 369.39,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "it's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 369.39,
+"t1": 369.53,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "gone.",
+"n": "gone",
+"file": "narrator_all_v1.wav",
+"t0": 369.53,
+"t1": 370.03,
+"sent": 144,
+"src": "align"
+},
+{
+"w": "That",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 370.27,
+"t1": 370.53,
+"sent": 145,
+"src": "align"
+},
+{
+"w": "reflex",
+"n": "reflex",
+"file": "narrator_all_v1.wav",
+"t0": 370.53,
+"t1": 371.08,
+"sent": 145,
+"src": "align"
+},
+{
+"w": "runs",
+"n": "runs",
+"file": "narrator_all_v1.wav",
+"t0": 371.08,
+"t1": 371.44,
+"sent": 145,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 371.44,
+"t1": 371.59,
+"sent": 145,
+"src": "align"
+},
+{
+"w": "pain",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 371.59,
+"t1": 371.99,
+"sent": 145,
+"src": "align"
+},
+{
+"w": "too.",
+"n": "too",
+"file": "narrator_all_v1.wav",
+"t0": 371.99,
+"t1": 372.4,
+"sent": 145,
+"src": "align"
+},
+{
+"w": "People",
+"n": "people",
+"file": "narrator_all_v1.wav",
+"t0": 372.86,
+"t1": 373.19,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "born",
+"n": "born",
+"file": "narrator_all_v1.wav",
+"t0": 373.19,
+"t1": 373.53,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 373.53,
+"t1": 373.82,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 373.82,
+"t1": 374.01,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 374.01,
+"t1": 374.08,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "prone",
+"n": "prone",
+"file": "narrator_all_v1.wav",
+"t0": 374.08,
+"t1": 374.45,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 374.45,
+"t1": 374.53,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "scratches",
+"n": "scratches",
+"file": "narrator_all_v1.wav",
+"t0": 374.53,
+"t1": 375.17,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 375.17,
+"t1": 375.27,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 375.27,
+"t1": 375.33,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "cornea,",
+"n": "cornea",
+"file": "narrator_all_v1.wav",
+"t0": 375.33,
+"t1": 375.92,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 376.14,
+"t1": 376.22,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "clear",
+"n": "clear",
+"file": "narrator_all_v1.wav",
+"t0": 376.22,
+"t1": 376.56,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "window",
+"n": "window",
+"file": "narrator_all_v1.wav",
+"t0": 376.56,
+"t1": 377.03,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 377.03,
+"t1": 377.1,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 377.1,
+"t1": 377.16,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "front",
+"n": "front",
+"file": "narrator_all_v1.wav",
+"t0": 377.16,
+"t1": 377.43,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 377.43,
+"t1": 377.51,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 377.51,
+"t1": 377.67,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "eye...",
+"n": "eye",
+"file": "narrator_all_v1.wav",
+"t0": 377.67,
+"t1": 378.02,
+"sent": 146,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 378.35,
+"t1": 378.49,
+"sent": 147,
+"src": "align"
+},
+{
+"w": "they",
+"n": "they",
+"file": "narrator_all_v1.wav",
+"t0": 378.49,
+"t1": 378.59,
+"sent": 147,
+"src": "align"
+},
+{
+"w": "can",
+"n": "can",
+"file": "narrator_all_v1.wav",
+"t0": 378.59,
+"t1": 378.78,
+"sent": 147,
+"src": "align"
+},
+{
+"w": "go",
+"n": "go",
+"file": "narrator_all_v1.wav",
+"t0": 378.78,
+"t1": 379.01,
+"sent": 147,
+"src": "align"
+},
+{
+"w": "unnoticed.",
+"n": "unnoticed",
+"file": "narrator_all_v1.wav",
+"t0": 379.01,
+"t1": 379.72,
+"sent": 147,
+"src": "align"
+},
+{
+"w": "Then",
+"n": "then",
+"file": "narrator_all_v1.wav",
+"t0": 380.37,
+"t1": 380.61,
+"sent": 148,
+"src": "align"
+},
+{
+"w": "there's",
+"n": "there's",
+"file": "narrator_all_v1.wav",
+"t0": 380.61,
+"t1": 380.91,
+"sent": 148,
+"src": "align"
+},
+{
+"w": "everything",
+"n": "everything",
+"file": "narrator_all_v1.wav",
+"t0": 380.91,
+"t1": 381.38,
+"sent": 148,
+"src": "align"
+},
+{
+"w": "happening",
+"n": "happening",
+"file": "narrator_all_v1.wav",
+"t0": 381.38,
+"t1": 381.89,
+"sent": 148,
+"src": "align"
+},
+{
+"w": "inside",
+"n": "inside",
+"file": "narrator_all_v1.wav",
+"t0": 381.89,
+"t1": 382.42,
+"sent": 148,
+"src": "align"
+},
+{
+"w": "you.",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 382.42,
+"t1": 382.62,
+"sent": 148,
+"src": "align"
+},
+{
+"w": "Pain",
+"n": "pain",
+"file": "narrator_all_v1.wav",
+"t0": 383.1,
+"t1": 383.46,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 383.46,
+"t1": 383.6,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "how",
+"n": "how",
+"file": "narrator_all_v1.wav",
+"t0": 383.6,
+"t1": 383.74,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 383.74,
+"t1": 383.88,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "body",
+"n": "body",
+"file": "narrator_all_v1.wav",
+"t0": 383.88,
+"t1": 384.25,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "reports",
+"n": "reports",
+"file": "narrator_all_v1.wav",
+"t0": 384.25,
+"t1": 384.74,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "trouble",
+"n": "trouble",
+"file": "narrator_all_v1.wav",
+"t0": 384.74,
+"t1": 385.13,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "from",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 385.13,
+"t1": 385.35,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "within.",
+"n": "within",
+"file": "narrator_all_v1.wav",
+"t0": 385.35,
+"t1": 385.88,
+"sent": 149,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 386.18,
+"t1": 386.24,
+"sent": 150,
+"src": "align"
+},
+{
+"w": "tooth",
+"n": "tooth",
+"file": "narrator_all_v1.wav",
+"t0": 386.24,
+"t1": 386.61,
+"sent": 150,
+"src": "align"
+},
+{
+"w": "going",
+"n": "going",
+"file": "narrator_all_v1.wav",
+"t0": 386.61,
+"t1": 386.93,
+"sent": 150,
+"src": "align"
+},
+{
+"w": "bad.",
+"n": "bad",
+"file": "narrator_all_v1.wav",
+"t0": 386.93,
+"t1": 387.54,
+"sent": 150,
+"src": "align"
+},
+{
+"w": "An",
+"n": "an",
+"file": "narrator_all_v1.wav",
+"t0": 387.55,
+"t1": 387.67,
+"sent": 151,
+"src": "align"
+},
+{
+"w": "infection",
+"n": "infection",
+"file": "narrator_all_v1.wav",
+"t0": 387.67,
+"t1": 388.26,
+"sent": 151,
+"src": "align"
+},
+{
+"w": "spreading.",
+"n": "spreading",
+"file": "narrator_all_v1.wav",
+"t0": 388.26,
+"t1": 388.97,
+"sent": 151,
+"src": "align"
+},
+{
+"w": "An",
+"n": "an",
+"file": "narrator_all_v1.wav",
+"t0": 388.97,
+"t1": 389.09,
+"sent": 152,
+"src": "align"
+},
+{
+"w": "appendix",
+"n": "appendix",
+"file": "narrator_all_v1.wav",
+"t0": 389.09,
+"t1": 389.68,
+"sent": 152,
+"src": "align"
+},
+{
+"w": "about",
+"n": "about",
+"file": "narrator_all_v1.wav",
+"t0": 389.68,
+"t1": 389.95,
+"sent": 152,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 389.95,
+"t1": 390.03,
+"sent": 152,
+"src": "align"
+},
+{
+"w": "burst.",
+"n": "burst",
+"file": "narrator_all_v1.wav",
+"t0": 390.03,
+"t1": 390.62,
+"sent": 152,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 391.39,
+"t1": 391.55,
+"sent": 153,
+"src": "align"
+},
+{
+"w": "won't",
+"n": "won't",
+"file": "narrator_all_v1.wav",
+"t0": 391.55,
+"t1": 391.78,
+"sent": 153,
+"src": "align"
+},
+{
+"w": "get",
+"n": "get",
+"file": "narrator_all_v1.wav",
+"t0": 391.78,
+"t1": 391.97,
+"sent": 153,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 391.97,
+"t1": 392.04,
+"sent": 153,
+"src": "align"
+},
+{
+"w": "warning.",
+"n": "warning",
+"file": "narrator_all_v1.wav",
+"t0": 392.04,
+"t1": 392.59,
+"sent": 153,
+"src": "align"
+},
+{
+"w": "You'll",
+"n": "you'll",
+"file": "narrator_all_v1.wav",
+"t0": 392.82,
+"t1": 392.96,
+"sent": 154,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 392.96,
+"t1": 393.24,
+"sent": 154,
+"src": "align"
+},
+{
+"w": "feel...",
+"n": "feel",
+"file": "narrator_all_v1.wav",
+"t0": 393.24,
+"t1": 393.68,
+"sent": 154,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 393.96,
+"t1": 394.02,
+"sent": 155,
+"src": "align"
+},
+{
+"w": "little",
+"n": "little",
+"file": "narrator_all_v1.wav",
+"t0": 394.02,
+"t1": 394.37,
+"sent": 155,
+"src": "align"
+},
+{
+"w": "off.",
+"n": "off",
+"file": "narrator_all_v1.wav",
+"t0": 394.37,
+"t1": 394.91,
+"sent": 155,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 395.42,
+"t1": 395.57,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 395.57,
+"t1": 395.74,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "learn",
+"n": "learn",
+"file": "narrator_all_v1.wav",
+"t0": 395.74,
+"t1": 396.02,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 396.02,
+"t1": 396.12,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "read",
+"n": "read",
+"file": "narrator_all_v1.wav",
+"t0": 396.12,
+"t1": 396.45,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 396.45,
+"t1": 396.57,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "body",
+"n": "body",
+"file": "narrator_all_v1.wav",
+"t0": 396.57,
+"t1": 396.96,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 396.96,
+"t1": 397.17,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 397.17,
+"t1": 397.2,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "dashboard.",
+"n": "dashboard",
+"file": "narrator_all_v1.wav",
+"t0": 397.2,
+"t1": 398.0,
+"sent": 156,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 398.21,
+"t1": 398.27,
+"sent": 157,
+"src": "align"
+},
+{
+"w": "fever.",
+"n": "fever",
+"file": "narrator_all_v1.wav",
+"t0": 398.27,
+"t1": 399.03,
+"sent": 157,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 399.04,
+"t1": 399.1,
+"sent": 158,
+"src": "align"
+},
+{
+"w": "swelling.",
+"n": "swelling",
+"file": "narrator_all_v1.wav",
+"t0": 399.1,
+"t1": 399.95,
+"sent": 158,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 399.94,
+"t1": 400.04,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "joint",
+"n": "joint",
+"file": "narrator_all_v1.wav",
+"t0": 400.04,
+"t1": 400.45,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 400.45,
+"t1": 400.59,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "looks",
+"n": "looks",
+"file": "narrator_all_v1.wav",
+"t0": 400.59,
+"t1": 400.86,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 400.86,
+"t1": 400.94,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "wrong",
+"n": "wrong",
+"file": "narrator_all_v1.wav",
+"t0": 400.94,
+"t1": 401.28,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "shape.",
+"n": "shape",
+"file": "narrator_all_v1.wav",
+"t0": 401.28,
+"t1": 401.77,
+"sent": 159,
+"src": "align"
+},
+{
+"w": "Clues,",
+"n": "clues",
+"file": "narrator_all_v1.wav",
+"t0": 402.03,
+"t1": 402.74,
+"sent": 160,
+"src": "align"
+},
+{
+"w": "instead",
+"n": "instead",
+"file": "narrator_all_v1.wav",
+"t0": 402.74,
+"t1": 403.12,
+"sent": 160,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 403.12,
+"t1": 403.2,
+"sent": 160,
+"src": "align"
+},
+{
+"w": "feelings.",
+"n": "feelings",
+"file": "narrator_all_v1.wav",
+"t0": 403.2,
+"t1": 403.9,
+"sent": 160,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 404.1,
+"t1": 404.23,
+"sent": 161,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 404.23,
+"t1": 404.39,
+"sent": 161,
+"src": "align"
+},
+{
+"w": "PE,",
+"n": "pe",
+"file": "narrator_all_v1.wav",
+"t0": 404.39,
+"t1": 405.12,
+"sent": 161,
+"src": "align"
+},
+{
+"w": "you're",
+"n": "you're",
+"file": "narrator_all_v1.wav",
+"t0": 405.3,
+"t1": 405.51,
+"sent": 161,
+"src": "align"
+},
+{
+"w": "unstoppable.",
+"n": "unstoppable",
+"file": "narrator_all_v1.wav",
+"t0": 405.51,
+"t1": 406.43,
+"sent": 161,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 406.68,
+"t1": 406.86,
+"sent": 162,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 406.86,
+"t1": 407.24,
+"sent": 162,
+"src": "align"
+},
+{
+"w": "slow",
+"n": "slow",
+"file": "narrator_all_v1.wav",
+"t0": 407.24,
+"t1": 407.56,
+"sent": 162,
+"src": "align"
+},
+{
+"w": "down.",
+"n": "down",
+"file": "narrator_all_v1.wav",
+"t0": 407.56,
+"t1": 408.02,
+"sent": 162,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 408.18,
+"t1": 408.36,
+"sent": 163,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 408.36,
+"t1": 408.76,
+"sent": 163,
+"src": "align"
+},
+{
+"w": "sit",
+"n": "sit",
+"file": "narrator_all_v1.wav",
+"t0": 408.76,
+"t1": 409.05,
+"sent": 163,
+"src": "align"
+},
+{
+"w": "out.",
+"n": "out",
+"file": "narrator_all_v1.wav",
+"t0": 409.05,
+"t1": 409.4,
+"sent": 163,
+"src": "align"
+},
+{
+"w": "Your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 409.63,
+"t1": 409.76,
+"sent": 164,
+"src": "align"
+},
+{
+"w": "coach",
+"n": "coach",
+"file": "narrator_all_v1.wav",
+"t0": 409.76,
+"t1": 410.24,
+"sent": 164,
+"src": "align"
+},
+{
+"w": "loves",
+"n": "loves",
+"file": "narrator_all_v1.wav",
+"t0": 410.24,
+"t1": 410.66,
+"sent": 164,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 410.66,
+"t1": 410.77,
+"sent": 164,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 410.77,
+"t1": 411.1,
+"sent": 164,
+"src": "align"
+},
+{
+"w": "it.",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 411.1,
+"t1": 411.22,
+"sent": 164,
+"src": "align"
+},
+{
+"w": "That's",
+"n": "that's",
+"file": "narrator_all_v1.wav",
+"t0": 412.13,
+"t1": 412.39,
+"sent": 165,
+"src": "align"
+},
+{
+"w": "exactly",
+"n": "exactly",
+"file": "narrator_all_v1.wav",
+"t0": 412.39,
+"t1": 413.09,
+"sent": 165,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 413.09,
+"t1": 413.18,
+"sent": 165,
+"src": "align"
+},
+{
+"w": "problem.",
+"n": "problem",
+"file": "narrator_all_v1.wav",
+"t0": 413.18,
+"t1": 413.81,
+"sent": 165,
+"src": "align"
+},
+{
+"w": "Age",
+"n": "age",
+"file": "narrator_all_v1.wav",
+"t0": 414.4,
+"t1": 414.66,
+"sent": 166,
+"src": "align"
+},
+{
+"w": "fifteen.",
+"n": "fifteen",
+"file": "narrator_all_v1.wav",
+"t0": 414.66,
+"t1": 415.44,
+"sent": 166,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 415.63,
+"t1": 415.74,
+"sent": 167,
+"src": "align"
+},
+{
+"w": "breaking",
+"n": "breaking",
+"file": "narrator_all_v1.wav",
+"t0": 415.74,
+"t1": 416.25,
+"sent": 167,
+"src": "align"
+},
+{
+"w": "point.",
+"n": "point",
+"file": "narrator_all_v1.wav",
+"t0": 416.25,
+"t1": 416.67,
+"sent": 167,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 417.18,
+"t1": 417.37,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "this",
+"n": "this",
+"file": "narrator_all_v1.wav",
+"t0": 417.37,
+"t1": 417.56,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 417.56,
+"t1": 417.69,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "where",
+"n": "where",
+"file": "narrator_all_v1.wav",
+"t0": 417.69,
+"t1": 417.92,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 417.92,
+"t1": 418.0,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "all",
+"n": "all",
+"file": "narrator_all_v1.wav",
+"t0": 418.0,
+"t1": 418.29,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "catches",
+"n": "catches",
+"file": "narrator_all_v1.wav",
+"t0": 418.29,
+"t1": 418.74,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "up",
+"n": "up",
+"file": "narrator_all_v1.wav",
+"t0": 418.74,
+"t1": 418.91,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "with",
+"n": "with",
+"file": "narrator_all_v1.wav",
+"t0": 418.91,
+"t1": 419.06,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "you.",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 419.06,
+"t1": 419.32,
+"sent": 168,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 419.7,
+"t1": 419.96,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "time",
+"n": "time",
+"file": "narrator_all_v1.wav",
+"t0": 419.96,
+"t1": 420.28,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 420.28,
+"t1": 420.39,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "land",
+"n": "land",
+"file": "narrator_all_v1.wav",
+"t0": 420.39,
+"t1": 420.82,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "badly,",
+"n": "badly",
+"file": "narrator_all_v1.wav",
+"t0": 420.82,
+"t1": 421.52,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 421.52,
+"t1": 421.65,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "keep",
+"n": "keep",
+"file": "narrator_all_v1.wav",
+"t0": 421.65,
+"t1": 421.93,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "going.",
+"n": "going",
+"file": "narrator_all_v1.wav",
+"t0": 421.93,
+"t1": 422.42,
+"sent": 169,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 422.69,
+"t1": 422.99,
+"sent": 170,
+"src": "align"
+},
+{
+"w": "twist.",
+"n": "twist",
+"file": "narrator_all_v1.wav",
+"t0": 422.99,
+"t1": 423.77,
+"sent": 170,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 423.77,
+"t1": 424.06,
+"sent": 171,
+"src": "align"
+},
+{
+"w": "knock.",
+"n": "knock",
+"file": "narrator_all_v1.wav",
+"t0": 424.06,
+"t1": 424.77,
+"sent": 171,
+"src": "align"
+},
+{
+"w": "Every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 424.79,
+"t1": 425.09,
+"sent": 172,
+"src": "align"
+},
+{
+"w": "jump",
+"n": "jump",
+"file": "narrator_all_v1.wav",
+"t0": 425.09,
+"t1": 425.47,
+"sent": 172,
+"src": "align"
+},
+{
+"w": "off",
+"n": "off",
+"file": "narrator_all_v1.wav",
+"t0": 425.47,
+"t1": 425.68,
+"sent": 172,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 425.68,
+"t1": 425.71,
+"sent": 172,
+"src": "align"
+},
+{
+"w": "wall.",
+"n": "wall",
+"file": "narrator_all_v1.wav",
+"t0": 425.71,
+"t1": 426.18,
+"sent": 172,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 427.04,
+"t1": 427.11,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "normal",
+"n": "normal",
+"file": "narrator_all_v1.wav",
+"t0": 427.11,
+"t1": 427.63,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "ankle",
+"n": "ankle",
+"file": "narrator_all_v1.wav",
+"t0": 427.63,
+"t1": 428.0,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "would",
+"n": "would",
+"file": "narrator_all_v1.wav",
+"t0": 428.0,
+"t1": 428.16,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "beg",
+"n": "beg",
+"file": "narrator_all_v1.wav",
+"t0": 428.16,
+"t1": 428.57,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 428.57,
+"t1": 428.68,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 428.68,
+"t1": 428.76,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "rest.",
+"n": "rest",
+"file": "narrator_all_v1.wav",
+"t0": 428.76,
+"t1": 429.35,
+"sent": 173,
+"src": "align"
+},
+{
+"w": "Yours",
+"n": "yours",
+"file": "narrator_all_v1.wav",
+"t0": 429.57,
+"t1": 430.0,
+"sent": 174,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 430.0,
+"t1": 430.4,
+"sent": 174,
+"src": "align"
+},
+{
+"w": "asks.",
+"n": "asks",
+"file": "narrator_all_v1.wav",
+"t0": 430.4,
+"t1": 431.02,
+"sent": 174,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 431.32,
+"t1": 431.38,
+"sent": 175,
+"src": "align"
+},
+{
+"w": "broken",
+"n": "broken",
+"file": "narrator_all_v1.wav",
+"t0": 431.38,
+"t1": 431.88,
+"sent": 175,
+"src": "align"
+},
+{
+"w": "bone",
+"n": "bone",
+"file": "narrator_all_v1.wav",
+"t0": 431.88,
+"t1": 432.2,
+"sent": 175,
+"src": "align"
+},
+{
+"w": "still",
+"n": "still",
+"file": "narrator_all_v1.wav",
+"t0": 432.2,
+"t1": 432.58,
+"sent": 175,
+"src": "align"
+},
+{
+"w": "heals.",
+"n": "heals",
+"file": "narrator_all_v1.wav",
+"t0": 432.58,
+"t1": 433.2,
+"sent": 175,
+"src": "align"
+},
+{
+"w": "But",
+"n": "but",
+"file": "narrator_all_v1.wav",
+"t0": 433.35,
+"t1": 433.54,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 433.54,
+"t1": 433.64,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "heals",
+"n": "heals",
+"file": "narrator_all_v1.wav",
+"t0": 433.64,
+"t1": 434.1,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 434.1,
+"t1": 434.18,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "way",
+"n": "way",
+"file": "narrator_all_v1.wav",
+"t0": 434.18,
+"t1": 434.36,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 434.36,
+"t1": 434.56,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "leave",
+"n": "leave",
+"file": "narrator_all_v1.wav",
+"t0": 434.56,
+"t1": 434.86,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "it...",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 434.86,
+"t1": 435.07,
+"sent": 176,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 435.26,
+"t1": 435.42,
+"sent": 177,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 435.42,
+"t1": 435.54,
+"sent": 177,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 435.54,
+"t1": 435.95,
+"sent": 177,
+"src": "align"
+},
+{
+"w": "leave",
+"n": "leave",
+"file": "narrator_all_v1.wav",
+"t0": 435.95,
+"t1": 436.21,
+"sent": 177,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 436.21,
+"t1": 436.28,
+"sent": 177,
+"src": "align"
+},
+{
+"w": "alone.",
+"n": "alone",
+"file": "narrator_all_v1.wav",
+"t0": 436.28,
+"t1": 436.78,
+"sent": 177,
+"src": "align"
+},
+{
+"w": "Doctors",
+"n": "doctors",
+"file": "narrator_all_v1.wav",
+"t0": 437.24,
+"t1": 437.69,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "have",
+"n": "have",
+"file": "narrator_all_v1.wav",
+"t0": 437.69,
+"t1": 437.84,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 437.84,
+"t1": 437.88,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "name",
+"n": "name",
+"file": "narrator_all_v1.wav",
+"t0": 437.88,
+"t1": 438.28,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "for",
+"n": "for",
+"file": "narrator_all_v1.wav",
+"t0": 438.28,
+"t1": 438.46,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 438.46,
+"t1": 438.5,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "joint",
+"n": "joint",
+"file": "narrator_all_v1.wav",
+"t0": 438.5,
+"t1": 438.95,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "worn",
+"n": "worn",
+"file": "narrator_all_v1.wav",
+"t0": 438.95,
+"t1": 439.3,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "down",
+"n": "down",
+"file": "narrator_all_v1.wav",
+"t0": 439.3,
+"t1": 439.6,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "by",
+"n": "by",
+"file": "narrator_all_v1.wav",
+"t0": 439.6,
+"t1": 439.75,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "injuries",
+"n": "injuries",
+"file": "narrator_all_v1.wav",
+"t0": 439.75,
+"t1": 440.35,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 440.35,
+"t1": 440.5,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "were",
+"n": "were",
+"file": "narrator_all_v1.wav",
+"t0": 440.5,
+"t1": 440.61,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 440.61,
+"t1": 440.94,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "felt.",
+"n": "felt",
+"file": "narrator_all_v1.wav",
+"t0": 440.94,
+"t1": 441.44,
+"sent": 178,
+"src": "align"
+},
+{
+"w": "A",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 441.72,
+"t1": 441.76,
+"sent": 179,
+"src": "align"
+},
+{
+"w": "Sharko",
+"n": "sharko",
+"file": "narrator_all_v1.wav",
+"t0": 441.76,
+"t1": 442.3,
+"sent": 179,
+"src": "align"
+},
+{
+"w": "joint.",
+"n": "joint",
+"file": "narrator_all_v1.wav",
+"t0": 442.3,
+"t1": 442.8,
+"sent": 179,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 443.33,
+"t1": 443.42,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "bone",
+"n": "bone",
+"file": "narrator_all_v1.wav",
+"t0": 443.42,
+"t1": 443.87,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "crumbles",
+"n": "crumbles",
+"file": "narrator_all_v1.wav",
+"t0": 443.87,
+"t1": 444.43,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 444.43,
+"t1": 444.53,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 444.53,
+"t1": 444.69,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "edges,",
+"n": "edges",
+"file": "narrator_all_v1.wav",
+"t0": 444.69,
+"t1": 445.18,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 445.41,
+"t1": 445.5,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "joint",
+"n": "joint",
+"file": "narrator_all_v1.wav",
+"t0": 445.5,
+"t1": 445.91,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "loosens,",
+"n": "loosens",
+"file": "narrator_all_v1.wav",
+"t0": 445.91,
+"t1": 446.58,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 446.74,
+"t1": 446.88,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 446.88,
+"t1": 446.99,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "slowly",
+"n": "slowly",
+"file": "narrator_all_v1.wav",
+"t0": 446.99,
+"t1": 447.57,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "changes",
+"n": "changes",
+"file": "narrator_all_v1.wav",
+"t0": 447.57,
+"t1": 448.02,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "shape.",
+"n": "shape",
+"file": "narrator_all_v1.wav",
+"t0": 448.02,
+"t1": 448.52,
+"sent": 180,
+"src": "align"
+},
+{
+"w": "People",
+"n": "people",
+"file": "narrator_all_v1.wav",
+"t0": 449.15,
+"t1": 449.51,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "born",
+"n": "born",
+"file": "narrator_all_v1.wav",
+"t0": 449.51,
+"t1": 449.81,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 449.81,
+"t1": 450.05,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 450.05,
+"t1": 450.33,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 450.33,
+"t1": 450.46,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "expected",
+"n": "expected",
+"file": "narrator_all_v1.wav",
+"t0": 450.46,
+"t1": 451.0,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 451.0,
+"t1": 451.07,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "have",
+"n": "have",
+"file": "narrator_all_v1.wav",
+"t0": 451.07,
+"t1": 451.3,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 451.3,
+"t1": 451.39,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "least",
+"n": "least",
+"file": "narrator_all_v1.wav",
+"t0": 451.39,
+"t1": 451.73,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 451.73,
+"t1": 452.15,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "by",
+"n": "by",
+"file": "narrator_all_v1.wav",
+"t0": 452.15,
+"t1": 452.3,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "their",
+"n": "their",
+"file": "narrator_all_v1.wav",
+"t0": 452.3,
+"t1": 452.44,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "mid-teens.",
+"n": "mid",
+"file": "narrator_all_v1.wav",
+"t0": 452.44,
+"t1": 452.75,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "",
+"n": "teens",
+"file": "narrator_all_v1.wav",
+"t0": 452.75,
+"t1": 453.38,
+"sent": 181,
+"src": "align"
+},
+{
+"w": "That",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 453.86,
+"t1": 454.11,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "ankle",
+"n": "ankle",
+"file": "narrator_all_v1.wav",
+"t0": 454.11,
+"t1": 454.51,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 454.51,
+"t1": 454.6,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 454.6,
+"t1": 454.66,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "park,",
+"n": "park",
+"file": "narrator_all_v1.wav",
+"t0": 454.66,
+"t1": 455.29,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 455.29,
+"t1": 455.44,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 455.44,
+"t1": 455.71,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 455.71,
+"t1": 455.89,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "bent",
+"n": "bent",
+"file": "narrator_all_v1.wav",
+"t0": 455.89,
+"t1": 456.12,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 456.12,
+"t1": 456.2,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "wrong",
+"n": "wrong",
+"file": "narrator_all_v1.wav",
+"t0": 456.2,
+"t1": 456.58,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "way...",
+"n": "way",
+"file": "narrator_all_v1.wav",
+"t0": 456.58,
+"t1": 456.98,
+"sent": 182,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "narrator_all_v1.wav",
+"t0": 457.15,
+"t1": 457.34,
+"sent": 183,
+"src": "align"
+},
+{
+"w": "never",
+"n": "never",
+"file": "narrator_all_v1.wav",
+"t0": 457.34,
+"t1": 457.66,
+"sent": 183,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 457.66,
+"t1": 457.95,
+"sent": 183,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 457.95,
+"t1": 458.26,
+"sent": 183,
+"src": "align"
+},
+{
+"w": "injury.",
+"n": "injury",
+"file": "narrator_all_v1.wav",
+"t0": 458.26,
+"t1": 458.98,
+"sent": 183,
+"src": "align"
+},
+{
+"w": "It",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 458.95,
+"t1": 459.1,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "was",
+"n": "was",
+"file": "narrator_all_v1.wav",
+"t0": 459.1,
+"t1": 459.27,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "hundreds",
+"n": "hundreds",
+"file": "narrator_all_v1.wav",
+"t0": 459.27,
+"t1": 459.85,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 459.85,
+"t1": 459.92,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "small",
+"n": "small",
+"file": "narrator_all_v1.wav",
+"t0": 459.92,
+"t1": 460.38,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "ones,",
+"n": "ones",
+"file": "narrator_all_v1.wav",
+"t0": 460.38,
+"t1": 460.87,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "stacked",
+"n": "stacked",
+"file": "narrator_all_v1.wav",
+"t0": 460.87,
+"t1": 461.4,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "up",
+"n": "up",
+"file": "narrator_all_v1.wav",
+"t0": 461.4,
+"t1": 461.58,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "over",
+"n": "over",
+"file": "narrator_all_v1.wav",
+"t0": 461.58,
+"t1": 461.81,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "years.",
+"n": "years",
+"file": "narrator_all_v1.wav",
+"t0": 461.81,
+"t1": 462.45,
+"sent": 184,
+"src": "align"
+},
+{
+"w": "So...",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 462.86,
+"t1": 463.5,
+"sent": 185,
+"src": "align"
+},
+{
+"w": "what",
+"n": "what",
+"file": "narrator_all_v1.wav",
+"t0": 463.37,
+"t1": 463.7,
+"sent": 186,
+"src": "align"
+},
+{
+"w": "breaks",
+"n": "breaks",
+"file": "narrator_all_v1.wav",
+"t0": 463.7,
+"t1": 464.04,
+"sent": 186,
+"src": "align"
+},
+{
+"w": "first?",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 464.04,
+"t1": 464.58,
+"sent": 186,
+"src": "align"
+},
+{
+"w": "Not",
+"n": "not",
+"file": "narrator_all_v1.wav",
+"t0": 464.95,
+"t1": 465.19,
+"sent": 187,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 465.19,
+"t1": 465.3,
+"sent": 187,
+"src": "align"
+},
+{
+"w": "bones.",
+"n": "bones",
+"file": "narrator_all_v1.wav",
+"t0": 465.3,
+"t1": 466.07,
+"sent": 187,
+"src": "align"
+},
+{
+"w": "Not",
+"n": "not",
+"file": "narrator_all_v1.wav",
+"t0": 466.09,
+"t1": 466.32,
+"sent": 188,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 466.32,
+"t1": 466.44,
+"sent": 188,
+"src": "align"
+},
+{
+"w": "joints.",
+"n": "joints",
+"file": "narrator_all_v1.wav",
+"t0": 466.44,
+"t1": 467.08,
+"sent": 188,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 467.75,
+"t1": 467.85,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "first",
+"n": "first",
+"file": "narrator_all_v1.wav",
+"t0": 467.85,
+"t1": 468.24,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "thing",
+"n": "thing",
+"file": "narrator_all_v1.wav",
+"t0": 468.24,
+"t1": 468.45,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 468.45,
+"t1": 468.62,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "breaks",
+"n": "breaks",
+"file": "narrator_all_v1.wav",
+"t0": 468.62,
+"t1": 469.05,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 469.05,
+"t1": 469.26,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 469.26,
+"t1": 469.35,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "warning.",
+"n": "warning",
+"file": "narrator_all_v1.wav",
+"t0": 469.35,
+"t1": 470.29,
+"sent": 189,
+"src": "align"
+},
+{
+"w": "Everything",
+"n": "everything",
+"file": "narrator_all_v1.wav",
+"t0": 470.29,
+"t1": 470.73,
+"sent": 190,
+"src": "align"
+},
+{
+"w": "else",
+"n": "else",
+"file": "narrator_all_v1.wav",
+"t0": 470.73,
+"t1": 470.99,
+"sent": 190,
+"src": "align"
+},
+{
+"w": "just",
+"n": "just",
+"file": "narrator_all_v1.wav",
+"t0": 470.99,
+"t1": 471.3,
+"sent": 190,
+"src": "align"
+},
+{
+"w": "follows.",
+"n": "follows",
+"file": "narrator_all_v1.wav",
+"t0": 471.3,
+"t1": 471.96,
+"sent": 190,
+"src": "align"
+},
+{
+"w": "There",
+"n": "there",
+"file": "narrator_all_v1.wav",
+"t0": 472.34,
+"t1": 472.49,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "is",
+"n": "is",
+"file": "narrator_all_v1.wav",
+"t0": 472.49,
+"t1": 472.6,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 472.6,
+"t1": 472.65,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "twist",
+"n": "twist",
+"file": "narrator_all_v1.wav",
+"t0": 472.65,
+"t1": 473.14,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "of",
+"n": "of",
+"file": "narrator_all_v1.wav",
+"t0": 473.14,
+"t1": 473.27,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "good",
+"n": "good",
+"file": "narrator_all_v1.wav",
+"t0": 473.27,
+"t1": 473.47,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "news,",
+"n": "news",
+"file": "narrator_all_v1.wav",
+"t0": 473.47,
+"t1": 473.83,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "though.",
+"n": "though",
+"file": "narrator_all_v1.wav",
+"t0": 473.83,
+"t1": 474.16,
+"sent": 191,
+"src": "align"
+},
+{
+"w": "Ever",
+"n": "ever",
+"file": "narrator_all_v1.wav",
+"t0": 474.37,
+"t1": 474.58,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "since",
+"n": "since",
+"file": "narrator_all_v1.wav",
+"t0": 474.58,
+"t1": 474.92,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "two",
+"n": "two",
+"file": "narrator_all_v1.wav",
+"t0": 474.92,
+"t1": 475.12,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "thousand",
+"n": "thousand",
+"file": "narrator_all_v1.wav",
+"t0": 475.12,
+"t1": 475.54,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 475.54,
+"t1": 475.68,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "six,",
+"n": "six",
+"file": "narrator_all_v1.wav",
+"t0": 475.68,
+"t1": 476.22,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "scientists",
+"n": "scientists",
+"file": "narrator_all_v1.wav",
+"t0": 476.46,
+"t1": 477.15,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "have",
+"n": "have",
+"file": "narrator_all_v1.wav",
+"t0": 477.15,
+"t1": 477.27,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "been",
+"n": "been",
+"file": "narrator_all_v1.wav",
+"t0": 477.27,
+"t1": 477.41,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "trying",
+"n": "trying",
+"file": "narrator_all_v1.wav",
+"t0": 477.41,
+"t1": 477.75,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 477.75,
+"t1": 477.82,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "copy",
+"n": "copy",
+"file": "narrator_all_v1.wav",
+"t0": 477.82,
+"t1": 478.26,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 478.26,
+"t1": 478.4,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "broken",
+"n": "broken",
+"file": "narrator_all_v1.wav",
+"t0": 478.4,
+"t1": 478.85,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "gate",
+"n": "gate",
+"file": "narrator_all_v1.wav",
+"t0": 478.85,
+"t1": 479.18,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "on",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 479.18,
+"t1": 479.36,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "purpose...",
+"n": "purpose",
+"file": "narrator_all_v1.wav",
+"t0": 479.36,
+"t1": 480.0,
+"sent": 192,
+"src": "align"
+},
+{
+"w": "to",
+"n": "to",
+"file": "narrator_all_v1.wav",
+"t0": 480.32,
+"t1": 480.43,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "build",
+"n": "build",
+"file": "narrator_all_v1.wav",
+"t0": 480.43,
+"t1": 480.72,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "a",
+"n": "a",
+"file": "narrator_all_v1.wav",
+"t0": 480.72,
+"t1": 480.75,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "painkiller",
+"n": "painkiller",
+"file": "narrator_all_v1.wav",
+"t0": 480.75,
+"t1": 481.53,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 481.53,
+"t1": 481.72,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "switches",
+"n": "switches",
+"file": "narrator_all_v1.wav",
+"t0": 481.72,
+"t1": 482.25,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "off",
+"n": "off",
+"file": "narrator_all_v1.wav",
+"t0": 482.25,
+"t1": 482.51,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "Nav",
+"n": "nav",
+"file": "narrator_all_v1.wav",
+"t0": 482.51,
+"t1": 482.9,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "one",
+"n": "one",
+"file": "narrator_all_v1.wav",
+"t0": 482.9,
+"t1": 483.18,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "point",
+"n": "point",
+"file": "narrator_all_v1.wav",
+"t0": 483.18,
+"t1": 483.48,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "seven",
+"n": "seven",
+"file": "narrator_all_v1.wav",
+"t0": 483.48,
+"t1": 483.96,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 483.96,
+"t1": 484.15,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "everyone",
+"n": "everyone",
+"file": "narrator_all_v1.wav",
+"t0": 484.15,
+"t1": 484.69,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "else.",
+"n": "else",
+"file": "narrator_all_v1.wav",
+"t0": 484.69,
+"t1": 485.1,
+"sent": 193,
+"src": "align"
+},
+{
+"w": "Nobody",
+"n": "nobody",
+"file": "narrator_all_v1.wav",
+"t0": 485.71,
+"t1": 486.14,
+"sent": 194,
+"src": "align"
+},
+{
+"w": "has",
+"n": "has",
+"file": "narrator_all_v1.wav",
+"t0": 486.14,
+"t1": 486.36,
+"sent": 194,
+"src": "align"
+},
+{
+"w": "fully",
+"n": "fully",
+"file": "narrator_all_v1.wav",
+"t0": 486.36,
+"t1": 486.65,
+"sent": 194,
+"src": "align"
+},
+{
+"w": "cracked",
+"n": "cracked",
+"file": "narrator_all_v1.wav",
+"t0": 486.65,
+"t1": 487.08,
+"sent": 194,
+"src": "align"
+},
+{
+"w": "it",
+"n": "it",
+"file": "narrator_all_v1.wav",
+"t0": 487.08,
+"t1": 487.2,
+"sent": 194,
+"src": "align"
+},
+{
+"w": "yet.",
+"n": "yet",
+"file": "narrator_all_v1.wav",
+"t0": 487.2,
+"t1": 487.51,
+"sent": 194,
+"src": "align"
+},
+{
+"w": "But",
+"n": "but",
+"file": "narrator_all_v1.wav",
+"t0": 487.9,
+"t1": 488.06,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 488.06,
+"t1": 488.14,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "clue",
+"n": "clue",
+"file": "narrator_all_v1.wav",
+"t0": 488.14,
+"t1": 488.57,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "came",
+"n": "came",
+"file": "narrator_all_v1.wav",
+"t0": 488.57,
+"t1": 488.86,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "from",
+"n": "from",
+"file": "narrator_all_v1.wav",
+"t0": 488.86,
+"t1": 489.07,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "people",
+"n": "people",
+"file": "narrator_all_v1.wav",
+"t0": 489.07,
+"t1": 489.41,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "like",
+"n": "like",
+"file": "narrator_all_v1.wav",
+"t0": 489.41,
+"t1": 489.68,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "you.",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 489.68,
+"t1": 489.99,
+"sent": 195,
+"src": "align"
+},
+{
+"w": "So",
+"n": "so",
+"file": "narrator_all_v1.wav",
+"t0": 490.44,
+"t1": 490.6,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 490.6,
+"t1": 490.69,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "next",
+"n": "next",
+"file": "narrator_all_v1.wav",
+"t0": 490.69,
+"t1": 491.01,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "time",
+"n": "time",
+"file": "narrator_all_v1.wav",
+"t0": 491.01,
+"t1": 491.26,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "you",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 491.26,
+"t1": 491.37,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "stub",
+"n": "stub",
+"file": "narrator_all_v1.wav",
+"t0": 491.37,
+"t1": 491.7,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 491.7,
+"t1": 491.81,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "toe,",
+"n": "toe",
+"file": "narrator_all_v1.wav",
+"t0": 491.81,
+"t1": 492.33,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 492.47,
+"t1": 492.62,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "that",
+"n": "that",
+"file": "narrator_all_v1.wav",
+"t0": 492.62,
+"t1": 492.79,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "sharp",
+"n": "sharp",
+"file": "narrator_all_v1.wav",
+"t0": 492.79,
+"t1": 493.36,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "ow",
+"n": "ow",
+"file": "narrator_all_v1.wav",
+"t0": 493.36,
+"t1": 493.64,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "arrives,",
+"n": "arrives",
+"file": "narrator_all_v1.wav",
+"t0": 493.64,
+"t1": 494.39,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "followed",
+"n": "followed",
+"file": "narrator_all_v1.wav",
+"t0": 494.39,
+"t1": 494.8,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "by",
+"n": "by",
+"file": "narrator_all_v1.wav",
+"t0": 494.8,
+"t1": 494.94,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 494.94,
+"t1": 495.05,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "slow",
+"n": "slow",
+"file": "narrator_all_v1.wav",
+"t0": 495.05,
+"t1": 495.65,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "ache...",
+"n": "ache",
+"file": "narrator_all_v1.wav",
+"t0": 495.65,
+"t1": 496.05,
+"sent": 196,
+"src": "align"
+},
+{
+"w": "maybe",
+"n": "maybe",
+"file": "narrator_all_v1.wav",
+"t0": 496.51,
+"t1": 496.81,
+"sent": 197,
+"src": "align"
+},
+{
+"w": "say",
+"n": "say",
+"file": "narrator_all_v1.wav",
+"t0": 496.81,
+"t1": 497.04,
+"sent": 197,
+"src": "align"
+},
+{
+"w": "thank",
+"n": "thank",
+"file": "narrator_all_v1.wav",
+"t0": 497.04,
+"t1": 497.45,
+"sent": 197,
+"src": "align"
+},
+{
+"w": "you.",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 497.45,
+"t1": 497.69,
+"sent": 197,
+"src": "align"
+},
+{
+"w": "That's",
+"n": "that's",
+"file": "narrator_all_v1.wav",
+"t0": 498.05,
+"t1": 498.31,
+"sent": 198,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 498.31,
+"t1": 498.49,
+"sent": 198,
+"src": "align"
+},
+{
+"w": "alarm.",
+"n": "alarm",
+"file": "narrator_all_v1.wav",
+"t0": 498.49,
+"t1": 499.04,
+"sent": 198,
+"src": "align"
+},
+{
+"w": "And",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 499.22,
+"t1": 499.36,
+"sent": 199,
+"src": "align"
+},
+{
+"w": "it's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 499.36,
+"t1": 499.5,
+"sent": 199,
+"src": "align"
+},
+{
+"w": "working.",
+"n": "working",
+"file": "narrator_all_v1.wav",
+"t0": 499.5,
+"t1": 500.08,
+"sent": 199,
+"src": "align"
+},
+{
+"w": "On",
+"n": "on",
+"file": "narrator_all_v1.wav",
+"t0": 500.4,
+"t1": 500.57,
+"sent": 200,
+"src": "align"
+},
+{
+"w": "Wednesday,",
+"n": "wednesday",
+"file": "narrator_all_v1.wav",
+"t0": 500.57,
+"t1": 501.28,
+"sent": 200,
+"src": "align"
+},
+{
+"w": "it's",
+"n": "it's",
+"file": "narrator_all_v1.wav",
+"t0": 501.39,
+"t1": 501.55,
+"sent": 200,
+"src": "align"
+},
+{
+"w": "Christmas",
+"n": "christmas",
+"file": "narrator_all_v1.wav",
+"t0": 501.55,
+"t1": 502.08,
+"sent": 200,
+"src": "align"
+},
+{
+"w": "Eve.",
+"n": "eve",
+"file": "narrator_all_v1.wav",
+"t0": 502.08,
+"t1": 502.46,
+"sent": 200,
+"src": "align"
+},
+{
+"w": "The",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 502.79,
+"t1": 502.89,
+"sent": 201,
+"src": "align"
+},
+{
+"w": "shops",
+"n": "shops",
+"file": "narrator_all_v1.wav",
+"t0": 502.89,
+"t1": 503.36,
+"sent": 201,
+"src": "align"
+},
+{
+"w": "are",
+"n": "are",
+"file": "narrator_all_v1.wav",
+"t0": 503.36,
+"t1": 503.44,
+"sent": 201,
+"src": "align"
+},
+{
+"w": "packed.",
+"n": "packed",
+"file": "narrator_all_v1.wav",
+"t0": 503.44,
+"t1": 504.05,
+"sent": 201,
+"src": "align"
+},
+{
+"w": "You",
+"n": "you",
+"file": "narrator_all_v1.wav",
+"t0": 504.32,
+"t1": 504.47,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "tap",
+"n": "tap",
+"file": "narrator_all_v1.wav",
+"t0": 504.47,
+"t1": 504.82,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "your",
+"n": "your",
+"file": "narrator_all_v1.wav",
+"t0": 504.82,
+"t1": 504.92,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "card",
+"n": "card",
+"file": "narrator_all_v1.wav",
+"t0": 504.92,
+"t1": 505.31,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "at",
+"n": "at",
+"file": "narrator_all_v1.wav",
+"t0": 505.31,
+"t1": 505.41,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 505.41,
+"t1": 505.48,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "till...",
+"n": "till",
+"file": "narrator_all_v1.wav",
+"t0": 505.48,
+"t1": 505.96,
+"sent": 202,
+"src": "align"
+},
+{
+"w": "and",
+"n": "and",
+"file": "narrator_all_v1.wav",
+"t0": 506.14,
+"t1": 506.38,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "every",
+"n": "every",
+"file": "narrator_all_v1.wav",
+"t0": 506.38,
+"t1": 506.7,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "card",
+"n": "card",
+"file": "narrator_all_v1.wav",
+"t0": 506.7,
+"t1": 507.04,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "machine",
+"n": "machine",
+"file": "narrator_all_v1.wav",
+"t0": 507.04,
+"t1": 507.41,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "in",
+"n": "in",
+"file": "narrator_all_v1.wav",
+"t0": 507.41,
+"t1": 507.54,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "Britain",
+"n": "britain",
+"file": "narrator_all_v1.wav",
+"t0": 507.54,
+"t1": 507.94,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "says",
+"n": "says",
+"file": "narrator_all_v1.wav",
+"t0": 507.94,
+"t1": 508.25,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "the",
+"n": "the",
+"file": "narrator_all_v1.wav",
+"t0": 508.25,
+"t1": 508.33,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "same",
+"n": "same",
+"file": "narrator_all_v1.wav",
+"t0": 508.33,
+"t1": 508.84,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "word.",
+"n": "word",
+"file": "narrator_all_v1.wav",
+"t0": 508.84,
+"t1": 509.23,
+"sent": 203,
+"src": "align"
+},
+{
+"w": "Declined.",
+"n": "declined",
+"file": "narrator_all_v1.wav",
+"t0": 510.18,
+"t1": 510.96,
+"sent": 204,
+"src": "align"
+}
+],
+"sentences": [
+"Saturday morning.",
+"Football in the park.",
+"You jump for a header, land badly...",
+"and your ankle bends the wrong way.",
+"Everyone gasps.",
+"You just smile...",
+"and keep playing.",
+"You were born unable to feel pain.",
+"It sounds like a superpower.",
+"It's actually one of the most dangerous conditions a person can be born with.",
+"Pain is your body's alarm system.",
+"Yours was never connected.",
+"And by your teens, your joints will be wearing out like a pensioner's...",
+"without you feeling a thing.",
+"So let's go back to the very start.",
+"Day five.",
+"The heel prick.",
+"Every newborn in the UK gets one.",
+"A midwife pricks your heel and squeezes a few drops of blood onto a card, to screen for rare conditions.",
+"Most babies scream.",
+"You don't.",
+"You just watch her, wide awake.",
+"The card goes off to a lab, which checks it for about ten rare conditions.",
+"Yours isn't on the list...",
+"so the results come back normal.",
+"Everyone agrees you're the calmest baby they've ever met.",
+"At eight weeks, you get your first jabs.",
+"The baby before you howled the whole surgery down.",
+"You just stare at the nurse.",
+"So what's missing?",
+"All through your skin, your muscles and your organs are tiny nerve endings called nociceptors.",
+"Damage detectors.",
+"When something cuts, crushes or burns you, they fire.",
+"Normally, that signal travels on two lanes.",
+"A fast lane, at up to thirty metres a second...",
+"that's the sharp ow.",
+"And a slow lane, at around a metre a second...",
+"that's the dull ache that follows.",
+"From your toe to your brain is more than a metre.",
+"So when most people stub a toe, the sharp ow arrives first...",
+"and the ache catches up a second or so later.",
+"In you, both lanes are silent.",
+"Month six.",
+"First teeth.",
+"Your first teeth start pushing through.",
+"Most babies are miserable.",
+"You're just...",
+"curious.",
+"You chew everything.",
+"Toys.",
+"Fingers.",
+"Your own tongue.",
+"Babies born like you often bite their lips and tongues badly while their teeth come in, because nothing tells them to stop.",
+"Your parents find blood on your sleepsuit, but no tears.",
+"They put it down to teething.",
+"Age two.",
+"The oven.",
+"Toddlers learning to walk fall about seventeen times an hour.",
+"Every bump teaches them something.",
+"Where the corners are.",
+"How to land.",
+"You fall just as often.",
+"But your falls teach you nothing.",
+"You're walking now, and the kitchen is the most interesting room in the house.",
+"The oven door is warm.",
+"Then hot.",
+"You press your hand flat against the glass...",
+"and leave it there.",
+"For anyone else, this moment barely happens.",
+"When your skin touches something hot, the signal doesn't even wait for your brain.",
+"Your spinal cord yanks your hand back on its own.",
+"It's called the withdrawal reflex, and it fires before you've even noticed the pain.",
+"But that reflex runs on pain signals...",
+"and yours never arrive.",
+"Your mum turns around to see a blister rising on your palm.",
+"You're smiling at her.",
+"This time, the doctors want answers.",
+"Age three.",
+"The diagnosis.",
+"A genetic test finds it.",
+"One gene, out of about twenty thousand.",
+"It builds a tiny gate in your nerve cells, called Nav one point seven...",
+"and that gate is what lets a pain signal start.",
+"You inherited a broken copy from each parent.",
+"So the gate never opens.",
+"It's like a doorbell with the wires cut.",
+"Your body can press it all day long.",
+"Nothing rings.",
+"It's thought to affect around one person in a million.",
+"And scientists only cracked it in two thousand and six, by studying families in northern Pakistan who had never felt pain at all.",
+"It started with one boy who performed in the street.",
+"He walked on burning coals and pushed knives through his arms, and felt nothing.",
+"He died just before his fourteenth birthday, after jumping off a house roof.",
+"Your doctors aren't finished, though.",
+"Because there's one more test nobody thought to run.",
+"They hold a jar of coffee under your nose.",
+"Then an orange.",
+"Then something burnt.",
+"You can't smell any of them.",
+"In two thousand and eleven, researchers discovered that the same broken gate sits in the nerves inside your nose.",
+"No gate...",
+"no smell.",
+"Smoke.",
+"Gas.",
+"Food that's gone off.",
+"It even changes dinner.",
+"Much of what you call flavour is really smell.",
+"So you get sweet, salty, sour and bitter...",
+"and not much else.",
+"Your body is now missing two alarms.",
+"That night, your dad fits three more smoke alarms.",
+"Age seven.",
+"School.",
+"School teaches you the strangest skill of all.",
+"How to fake it.",
+"When other kids fall over, they wince and grab their knees.",
+"So you watch, and you copy.",
+"The families in that two thousand and six study did exactly the same, acting hurt after football tackles, because they knew it was expected.",
+"But you can't fake a limp you don't know you need.",
+"One afternoon, your teacher notices you running a little strangely.",
+"An X-ray shows your shin is broken.",
+"And it isn't the first.",
+"There are older breaks there too, already healed...",
+"that you never knew about.",
+"And that's when things get hard for your parents.",
+"A child with old, unexplained fractures can look like a child who's being hurt at home.",
+"Families like yours have been investigated, before anyone worked out the real cause.",
+"It takes a letter from your consultant to explain.",
+"Your body simply doesn't report damage.",
+"So from now on, there's a routine.",
+"Every night before bed, your parents check you from head to toe.",
+"Skin.",
+"Joints.",
+"Mouth.",
+"Eyes.",
+"Looking for the injuries you can't feel.",
+"And you learn rules to replace the feeling.",
+"If it's bleeding, tell someone.",
+"If it's swelling, tell someone.",
+"If it looks wrong...",
+"tell someone.",
+"Age ten.",
+"The hidden dangers.",
+"Even your eyes are at risk.",
+"When grit gets in, most people blink hard and keep blinking until it's gone.",
+"That reflex runs on pain too.",
+"People born like you are prone to scratches on the cornea, the clear window at the front of the eye...",
+"and they can go unnoticed.",
+"Then there's everything happening inside you.",
+"Pain is how your body reports trouble from within.",
+"A tooth going bad.",
+"An infection spreading.",
+"An appendix about to burst.",
+"You won't get the warning.",
+"You'll just feel...",
+"a little off.",
+"So you learn to read your body like a dashboard.",
+"A fever.",
+"A swelling.",
+"A joint that looks the wrong shape.",
+"Clues, instead of feelings.",
+"And in PE, you're unstoppable.",
+"You never slow down.",
+"You never sit out.",
+"Your coach loves you for it.",
+"That's exactly the problem.",
+"Age fifteen.",
+"The breaking point.",
+"And this is where it all catches up with you.",
+"Every time you land badly, you keep going.",
+"Every twist.",
+"Every knock.",
+"Every jump off a wall.",
+"A normal ankle would beg you to rest.",
+"Yours never asks.",
+"A broken bone still heals.",
+"But it heals the way you leave it...",
+"and you never leave it alone.",
+"Doctors have a name for a joint worn down by injuries that were never felt.",
+"A Sharko joint.",
+"The bone crumbles at the edges, the joint loosens, and it slowly changes shape.",
+"People born like you are expected to have at least one by their mid-teens.",
+"That ankle in the park, the one that bent the wrong way...",
+"was never just one injury.",
+"It was hundreds of small ones, stacked up over years.",
+"So...",
+"what breaks first?",
+"Not your bones.",
+"Not your joints.",
+"The first thing that breaks is the warning.",
+"Everything else just follows.",
+"There is a twist of good news, though.",
+"Ever since two thousand and six, scientists have been trying to copy your broken gate on purpose...",
+"to build a painkiller that switches off Nav one point seven in everyone else.",
+"Nobody has fully cracked it yet.",
+"But the clue came from people like you.",
+"So the next time you stub your toe, and that sharp ow arrives, followed by the slow ache...",
+"maybe say thank you.",
+"That's your alarm.",
+"And it's working.",
+"On Wednesday, it's Christmas Eve.",
+"The shops are packed.",
+"You tap your card at the till...",
+"and every card machine in Britain says the same word.",
+"Declined."
+]
+}

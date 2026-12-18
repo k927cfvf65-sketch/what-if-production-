@@ -18,11 +18,12 @@ const TEAM = [[-3, -6.5], [3.6, -7.2], [-1.2, -9.5], [4.6, -3.2], [-5.2, -1.4], 
 const THEO0 = [-4.2, 0, -4.2];
 export const park = (S) => { FI.school.visible = false; FI.shadowArea(16, [0, 0, -4]); };
 // teammates: older (teen scale), drifting about, or gasping
-export function team(S, mode = 'play', look = P0, n = 7) {
+export function team(S, mode = 'play', look = P0, n = 7, avoid = []) {
   FI.kids.slice(0, n).forEach((K, i) => {
     const [x, z] = TEAM[i], ph = S.T * 0.6 + i * 1.7, run = mode === 'play';
-    const ga = -2.75 + i * 0.42, gr = 2.5 + (i % 3) * 0.55;
-    const pos = run ? [x + Math.sin(ph) * 0.8, 0, z + Math.cos(ph * 0.8) * 0.5] : [P0[0] + Math.sin(ga) * gr, 0, P0[2] + Math.cos(ga) * gr];
+    const ga = -3.55 + i * 0.32, gr = 2.4 + (i % 3) * 0.5;
+    let pos = run ? [x + Math.sin(ph) * 0.8, 0, z + Math.cos(ph * 0.8) * 0.5] : [P0[0] + Math.sin(ga) * gr, 0, P0[2] + Math.cos(ga) * gr];
+    for (const [ax, az, ar] of avoid) { const dx = pos[0] - ax, dz = pos[2] - az, d = Math.hypot(dx, dz); if (d < ar) pos = [ax + dx / (d || 1) * ar, 0, az + dz / (d || 1) * ar]; }
     const ry = run ? Math.cos(ph) > 0 ? 1.4 : -1.4 : Math.atan2(look[0] - pos[0], look[2] - pos[2]);
     pose(K, AGE.teen * (0.95 + (i % 3) * 0.03), { pos, ry, T: S.T + i, walk: run ? S.T * 9 + i : undefined, pose: mode === 'gasp' ? (i % 2 ? 'cheeks' : 'facepalm') : 'relax',
       face: mode === 'gasp' ? 'shocked' : mode === 'watch' ? 'surprised' : 'happy', headPitch: 0.05 });
@@ -150,7 +151,7 @@ shot('o_rule', FI, (S, t) => {
   const su = S.c('super', 3.0);
   const mv = Math.min(t, su), pos = [P0[0] - 3.6 + mv * 0.32, 0, P0[2] - 2.6 + mv * 0.3];
   teen(S, { pos, ry: 0.55, walk: t < su ? S.T * 9 : undefined, pose: t < su ? 'relax' : 'hips', face: t < su ? 'happy' : 'smug', headYaw: 0, look: { x: 0, y: -0.1 } }, 0.35);
-  team(S, 'play');
+  team(S, 'play', P0, 7, [[pos[0] + 0.9, pos[2] + 1.6, 2.6]]);
   FI.ball.visible = true; FI.ball.position.set(pos[0] + 0.2 + (t < su ? Math.sin(S.T * 9) * 0.04 : 0), 0.11, pos[2] + 0.32); FI.ball.rotation.set(S.T * 6, 0, 0);
   return C(S, { p: [pos[0] + 1.25, 0.32, pos[2] + 2.3], p2: [pos[0] + 1.0, 0.28, pos[2] + 1.75], l: [pos[0] + 0.15, 1.05, pos[2]], f: 38, dof: [0.004, 0.008] });
 }, { trans: WHIP(-1), over: (ctx, S, t) => {
@@ -178,8 +179,8 @@ shot('o_catch', FI, (S, t) => {
   park(S);
   const su = CUE('o_rule', 'super', START('o_rule') + 3.0) - START('o_rule'), pos = [P0[0] - 3.6 + su * 0.32, 0, P0[2] - 2.6 + su * 0.3];
   teen(S, { pos, ry: 0.55, pose: 'hips', face: 'smug', look: { x: 0, y: -0.1 } }, 0.5);
-  team(S, 'play');
-  FI.ball.visible = true; FI.ball.position.set(pos[0] + 0.2, 0.11, pos[2] + 0.32);
+  team(S, 'play', P0, 7, [[pos[0] + 0.9, pos[2] + 1.6, 2.6]]);
+  FI.ball.visible = true; FI.ball.position.set(pos[0] - 0.45, 0.11, pos[2] + 0.1);
   return C(S, { p: [pos[0] + 1.6, 1.05, pos[2] + 2.6], p2: [pos[0] + 0.62, 0.22, pos[2] + 0.95], l: [pos[0] + 0.1, 1.0, pos[2]], l2: [pos[0] + 0.1, 0.12, pos[2]], f: 34, f2: 30, e: E.io3, dof: [0.006, 0.012] });
 }, { gamt: 0.25, over: (ctx, S, t) => {
   grade(ctx, 'tension', clamp((t - 0.6) / 1.2));
@@ -225,7 +226,7 @@ sfx('click', at('o_teens', 'joints', 1.4), -30, { a: { f: 700, d: 0.03, noise: 0
 
 // ======================================================================= o_start: back to the very start. Day five. The heel prick.
 const OS = multi(FI);
-export const MUM_SEAT = SOFA_SEAT(0.2), MID_POS = [0.32, 0, 0.78];
+export const MUM_SEAT = SOFA_SEAT(0.2), MID_POS = [0.42, 0, -0.72];
 export function day5(S, o = {}) {                       // Mum on the sofa with the newborn, the midwife on a stool, Dad by the window
   pose(LV.mum, LV.mum.baseScale, { pos: MUM_SEAT, ry: -Math.PI / 2, seated: true, T: S.T, pose: 'hug', face: o.mumFace || 'tender', headPitch: 0.35, look: { x: 0, y: 0.4 } });
   LV.mum.root.updateMatrixWorld(true);
@@ -233,10 +234,10 @@ export function day5(S, o = {}) {                       // Mum on the sofa with 
   pose(LVX.baby, AGE.baby, { pos: [lap.x - 0.02, lap.y - 0.05, lap.z - 0.12], ry: -Math.PI / 2 + 0.25, inBed: true, recline: 1.25, T: S.T, face: o.babyFace || 'neutral', pose: 'relax',
     look: o.babyLook || { x: 0, y: 0.1 }, headPitch: 0.25, headYaw: o.babyYaw ?? -0.3 });
   for (const L of LVX.baby.legs) L.shoe.visible = true;
-  if (o.mid !== false) pose(LVX.midwife, LVX.midwife.baseScale, { pos: o.midPos || MID_POS, ry: o.midRy ?? 2.45, seated: true, T: S.T, pose: o.midPose || 'table', face: o.midFace || 'happy',
+  if (o.mid !== false) pose(LVX.midwife, LVX.midwife.baseScale, { pos: o.midPos || MID_POS, ry: o.midRy ?? 0.75, seated: true, T: S.T, pose: o.midPose || 'table', face: o.midFace || 'happy',
     headPitch: 0.25, look: { x: 0.2, y: 0.3 }, ...(o.mid || {}) });
   if (o.dad !== false) pose(LVX.dad, LVX.dad.baseScale, { pos: [1.75, 0, -1.25], ry: -0.95, T: S.T, pose: 'cross', face: 'happy', headYaw: -0.3, headPitch: 0.15 });
-  LVX.bag.visible = true; LVX.bag.position.set(-0.05, 0, 1.05);
+  LVX.bag.visible = true; LVX.bag.position.set(0.05, 0, -1.05);
 }
 shot('o_start', OS, (S, t) => {
   const cut = Math.min(2.6, S.c('day5', 3.1) - 0.45);
@@ -249,7 +250,7 @@ shot('o_start', OS, (S, t) => {
   }
   OS.use(LV);
   day5(S, { midPose: 'table' });
-  return C(S, { p: [-1.5, 1.4, 1.65], p2: [-1.05, 1.28, 1.35], l: [0.8, 0.62, 0.1], f: 36, f2: 33, t0: cut, dof: [0.004, 0.008] });
+  return C(S, { p: [-1.7, 1.5, 1.6], p2: [-1.3, 1.38, 1.3], l: [0.75, 0.65, -0.2], f: 36, f2: 33, t0: cut, dof: [0.004, 0.008] });
 }, { trans: DISS(0.3), over: (ctx, S, t) => {
   const cut = Math.min(2.6, S.c('day5', 3.1) - 0.45);
   rewind(ctx, t < cut ? clamp((t - 0.2) / 0.3) : clamp(1 - (t - cut) / 0.25), S.T * 3);
