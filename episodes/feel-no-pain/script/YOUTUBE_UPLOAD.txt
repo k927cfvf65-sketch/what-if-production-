@@ -1,11 +1,11 @@
 YOUTUBE UPLOAD SHEET — What If You Were Born Unable to Feel Pain? (prepared 18 Dec 2026)
 
 Upload slot: Monday 21 December 2026, 5pm UK time (growth plan, slot 1, pillar A).
-Render: RENDER_STATS
+Final. Rendered 18 Dec 2026: 8:35 long, 246 MiB, -14.0 LUFS, true peak -1.2 dBTP.
 Narration: your own Fish Audio recording, used in full, at its original speed and in its original order.
 
 FILES
-- Video: build/feel-no-pain_final.mp4 (1920x1080, 60 fps, H.264 + AAC 48 kHz)
+- Video: build/feel-no-pain_final.mp4 (1920x1080, 60 fps, H.264 + AAC 48 kHz, 8:35, 246 MiB)
 - Thumbnail (1280x720): thumbs/feel-no-pain_thumbnail.jpg (grinning in a red hoodie, thumbs up, standing on an ankle bent sideways, two friends gasping, warm orange park, "FEELS NOTHING")
 - Captions: build/feel-no-pain_captions_en.srt (made from the exact word timings)
 
