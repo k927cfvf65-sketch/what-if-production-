@@ -2,7 +2,7 @@
 // Then the rule and the catch (the alarm that was never connected), the promise (worn-out joints by the teens), and the rewind to day five.
 import { W3, THREE, V, C, CK, shot, WHIP, DISS, FADE, sfx, at, atW, place, tagIn, toScreen, worldOf, walk } from '../common.js';
 import { FI, LV, SOFA_SEAT } from './world.js';
-import { AGE, pose, ankle, LVX } from './pset.js';
+import { AGE, pose, ankle, LVX, lapBaby } from './pset.js';
 import * as F from './fx2d.js';
 import { stageCard, alarmLamp, ankleXray, INK, RED } from './pfx.js';
 import { sparkles, headTop } from './zfx.js';
@@ -226,19 +226,17 @@ sfx('click', at('o_teens', 'joints', 1.4), -30, { a: { f: 700, d: 0.03, noise: 0
 
 // ======================================================================= o_start: back to the very start. Day five. The heel prick.
 const OS = multi(FI);
-export const MUM_SEAT = SOFA_SEAT(0.2), MID_POS = [0.42, 0, -0.72];
-export function day5(S, o = {}) {                       // Mum on the sofa with the newborn, the midwife on a stool, Dad by the window
-  pose(LV.mum, LV.mum.baseScale, { pos: MUM_SEAT, ry: -Math.PI / 2, seated: true, T: S.T, pose: 'hug', face: o.mumFace || 'tender', headPitch: 0.35, look: { x: 0, y: 0.4 } });
-  LV.mum.root.updateMatrixWorld(true);
-  const lap = worldOf(LV.mum.hips, [0, 0.08, 0.22]);
-  pose(LVX.baby, AGE.baby, { pos: [lap.x - 0.02, lap.y - 0.05, lap.z - 0.12], ry: -Math.PI / 2 + 0.25, inBed: true, recline: 1.25, T: S.T, face: o.babyFace || 'neutral', pose: 'relax',
-    look: o.babyLook || { x: 0, y: 0.1 }, headPitch: 0.25, headYaw: o.babyYaw ?? -0.3 });
-  for (const L of LVX.baby.legs) L.shoe.visible = true;
-  if (o.mid !== false) pose(LVX.midwife, LVX.midwife.baseScale, { pos: o.midPos || MID_POS, ry: o.midRy ?? 0.75, seated: true, T: S.T, pose: o.midPose || 'table', face: o.midFace || 'happy',
-    headPitch: 0.25, look: { x: 0.2, y: 0.3 }, ...(o.mid || {}) });
-  if (o.dad !== false) pose(LVX.dad, LVX.dad.baseScale, { pos: [1.75, 0, -1.25], ry: -0.95, T: S.T, pose: 'cross', face: 'happy', headYaw: -0.3, headPitch: 0.15 });
-  LVX.bag.visible = true; LVX.bag.position.set(0.05, 0, -1.05);
+export const MUM_SEAT = SOFA_SEAT(0), MID_POS = [-0.15, 0, -0.1];
+// day five, staged in profile: Mum on the sofa (facing -x) with the newborn on her lap, the midwife on a pouffe facing them, Dad behind the sofa
+export function day5(S, o = {}) {
+  lapBaby(LV.mum, LVX.baby, MUM_SEAT, -Math.PI / 2, S, { mumFace: o.mumFace, babyFace: o.babyFace || 'neutral', babyLook: o.babyLook || { x: 0, y: 0.1 }, babyYaw: o.babyYaw ?? 0, recline: 0.75 });
+  if (o.mid !== false) { LVX.pouffe.visible = true; LVX.pouffe.position.set(MID_POS[0] - 0.05, 0, MID_POS[2]);
+    pose(LVX.midwife, LVX.midwife.baseScale, { pos: [MID_POS[0], 0.0, MID_POS[2]], ry: Math.PI / 2, seated: true, T: S.T, pose: o.midPose || 'table', face: o.midFace || 'happy',
+      headPitch: 0.3, look: { x: 0, y: 0.3 }, lean: o.midLean ?? 0.1, ...(o.mid || {}) }); }
+  if (o.dad !== false) pose(LVX.dad, LVX.dad.baseScale, { pos: [1.75, 0, -0.75], ry: -1.9, T: S.T, pose: 'cross', face: 'happy', headPitch: 0.25 });
+  LVX.bag.visible = true; LVX.bag.position.set(-0.55, 0, -0.55);
 }
+export const day5Cam = (S, o = {}) => C(S, { p: [0.35, 1.25, 2.05], p2: [0.35, 1.18, 1.8], l: [0.45, 0.68, -0.15], f: 36, f2: 34, dof: [0.004, 0.008], ...o });
 shot('o_start', OS, (S, t) => {
   const cut = Math.min(2.6, S.c('day5', 3.1) - 0.45);
   if (t < cut) {
@@ -250,7 +248,7 @@ shot('o_start', OS, (S, t) => {
   }
   OS.use(LV);
   day5(S, { midPose: 'table' });
-  return C(S, { p: [-1.7, 1.5, 1.6], p2: [-1.3, 1.38, 1.3], l: [0.75, 0.65, -0.2], f: 36, f2: 33, t0: cut, dof: [0.004, 0.008] });
+  return day5Cam(S, { t0: cut });
 }, { trans: DISS(0.3), over: (ctx, S, t) => {
   const cut = Math.min(2.6, S.c('day5', 3.1) - 0.45);
   rewind(ctx, t < cut ? clamp((t - 0.2) / 0.3) : clamp(1 - (t - cut) / 0.25), S.T * 3);

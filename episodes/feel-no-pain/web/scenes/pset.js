@@ -47,6 +47,25 @@ export function ankle(P, k, side = 1) {
 }
 export const shoeReset = (P) => { for (const L of P.legs) { L.shoe.rotation.set(0, 0, 0); L.shoe.position.set(0, -0.17, 0.035); } };
 
+export const LAP_HOLD = { l: [0.5, -0.6, -0.65], r: [0.5, -0.6, -0.65] };       // hands low, either side of a baby on the lap
+// a camera straight in front of someone's face (their facing ry), d metres away, a little above
+export function faceCam(P, ry, d = 0.6, up = 0.06, side = 0) {
+  P.root.updateMatrixWorld(true); const h = worldOf(P.headG);
+  const fx = Math.sin(ry), fz = Math.cos(ry), sx = Math.cos(ry), sz = -Math.sin(ry);
+  return { p: [h.x + fx * d + sx * side, h.y + up, h.z + fz * d + sz * side], l: [h.x, h.y - 0.01, h.z] };
+}
+// a baby on a seated grown-up's lap, facing the same way, leaning back against them, legs out in front
+export function lapBaby(mum, baby, seat, ry, S, o = {}) {
+  pose(mum, mum.baseScale, { pos: seat, ry, seated: true, T: S.T, pose: o.mumPose || LAP_HOLD, face: o.mumFace || 'tender', headPitch: o.mumPitch ?? 0.3, look: { x: 0, y: 0.5 }, ...(o.mum || {}) });
+  mum.root.updateMatrixWorld(true);
+  const s = o.s || AGE.baby * 1.08, p = worldOf(mum.hips, [0, 0.1 / mum.baseScale, 0.42 / mum.baseScale]);
+  pose(baby, s, { pos: [p.x, p.y - 0.33 * s, p.z], ry, inBed: true, recline: o.recline ?? 0.32, T: S.T, pose: o.babyPose || 'relax', face: o.babyFace || 'neutral',
+    look: o.babyLook || { x: 0, y: 0 }, headPitch: o.babyPitch ?? 0.35, headYaw: o.babyYaw ?? 0, ...(o.baby || {}) });
+  for (const L of baby.legs) L.shoe.visible = true;
+  baby.root.updateMatrixWorld(true);
+  return baby;
+}
+
 // ---------------------------------------------------------------- the blood spot card: four printed circles that fill red one by one
 export function spotCard() {
   const L = PR.liveTex(512, 300);
@@ -73,6 +92,7 @@ export const LVX = {
   card: spotCard(),
   bag: (() => { const g = new THREE.Group(); g.add(at(shadowy(box(0.36, 0.22, 0.18, mat('#2E4A7A', 0.6), 0.04)), 0, 0.11, 0)); g.add(at(box(0.2, 0.02, 0.02, mat('#1f2a44', 0.5), 0.008), 0, 0.235, 0)); return g; })(),
   ceiling: new THREE.Mesh(new THREE.PlaneGeometry(6.0, 5.2), mat('#f3ede2', 0.95)),
+  pouffe: (() => { const g = new THREE.Group(); g.add(at(shadowy(cyl(0.24, 0.26, 0.4, mat('#B0502E', 0.9), 28)), 0, 0.2, 0)); g.add(at(cyl(0.2, 0.2, 0.01, mat('#c9643c', 0.9), 28), 0, 0.405, 0)); return g; })(),
   alarms: [], ladder: new THREE.Group(), drill: new THREE.Group(),
 };
 LVX.ceiling.rotation.x = Math.PI / 2; LVX.ceiling.position.set(0, 2.6, -0.1);
@@ -87,8 +107,8 @@ for (const [x, z] of [[-0.9, -0.6], [0.6, -1.4], [1.6, 0.2]]) {          // thre
   for (const dx of [-0.2, 0.2]) { const r = cyl(0.018, 0.018, 1.9, rail, 8); r.position.set(dx, 0.92, 0); r.rotation.x = -0.18; LVX.ladder.add(r); }
   for (let k = 0; k < 6; k++) { const y = 0.2 + k * 0.3; const s = box(0.42, 0.03, 0.09, rail, 0.01); s.position.set(0, y, Math.sin(-0.18) * -(y - 0.92) + 0.0); LVX.ladder.add(s); }
   LVX.drill.add(at(box(0.05, 0.14, 0.18, mat('#4E9A62', 0.4), 0.02), 0, 0, 0)); const bit = cyl(0.006, 0.006, 0.08, mat('#c9ccd1', 0.2, { metalness: 0.9 }), 8); bit.rotation.x = Math.PI / 2; bit.position.set(0, 0.04, 0.12); LVX.drill.add(bit); }
-for (const o of [LVX.card, LVX.bag, LVX.ceiling, LVX.ladder, LVX.drill, ...LVX.alarms]) LV.scene.add(o);
-augment(LV, { baby: LVX.baby, dad: LVX.dad, midwife: LVX.midwife }, [LVX.card, LVX.bag, LVX.ceiling, LVX.ladder, LVX.drill, ...LVX.alarms]);
+for (const o of [LVX.card, LVX.bag, LVX.ceiling, LVX.ladder, LVX.drill, LVX.pouffe, ...LVX.alarms]) LV.scene.add(o);
+augment(LV, { baby: LVX.baby, dad: LVX.dad, midwife: LVX.midwife }, [LVX.card, LVX.bag, LVX.ceiling, LVX.ladder, LVX.drill, LVX.pouffe, ...LVX.alarms]);
 
 // ======================================================================= KITCHEN: the oven (front of the third cabinet), the hob above it
 export const OVEN = new THREE.Group(); OVEN.position.set(-1.18, 0, -1.69); KI.scene.add(OVEN);

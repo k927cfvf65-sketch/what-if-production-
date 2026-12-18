@@ -1,10 +1,10 @@
 // DAY 5 (the heel prick, the lab, the calm baby, the first jabs), the two nerve lanes, and MONTH 6 (first teeth).
 import { W3, THREE, C, CK, shot, WHIP, DISS, FADE, sfx, at, atW, place, tagIn, toScreen, worldOf, walk, angTo } from '../common.js';
 import { LV, DR, LB, SOFA_SEAT } from './world.js';
-import { AGE, mk, pose, LVX, DRX, LBX } from './pset.js';
+import { AGE, mk, pose, LVX, DRX, LBX, lapBaby, faceCam } from './pset.js';
 import * as F from './fx2d.js';
 import { stageCard, alarmLamp, board, label, nerve, bodyOutline, INK, RED, BLUE, GREEN, AMBER, CREAM } from './pfx.js';
-import { multi, day5, MUM_SEAT, MID_POS } from './s1_open.js';
+import { multi, day5, day5Cam, MUM_SEAT, MID_POS } from './s1_open.js';
 import { sparkles, headTop, headAt } from './zfx.js';
 const { mat, box, cyl, sph, at: at3 } = W3;
 
@@ -25,23 +25,37 @@ export function cryingBaby(c, w, h, T) {
 
 // ======================================================================= DAY 5: the heel prick
 shot('d_every', LV, (S, t) => {
-  const pk = S.c('prick', 2.9), dr = S.c('drops', 4.7), sc = S.c('screen', 8.0);
-  day5(S, { midPose: t > pk - 1.2 ? 'reach' : 'table', midFace: 'tender', babyFace: 'neutral', babyLook: { x: 0.4, y: 0.2 }, dad: t < pk - 0.5 ? undefined : false });
+  const pk = S.c('prick', 2.9), dr = S.c('drops', 4.7);
+  day5(S, { midPose: t > pk - 1.4 ? 'reach' : 'table', midFace: 'tender', babyFace: 'neutral', babyLook: { x: -0.3, y: 0.2 }, midLean: t > pk - 1.4 ? 0.25 : 0.1 });
   const f = footAt(LVX.baby, 0);
   LVX.card.visible = t > dr - 0.6; LVX.card.setFill(clamp((t - dr) / 2.2));
-  if (LVX.card.visible) place(LV.scene, LVX.card, [f.x - 0.16, f.y + 0.02, f.z + 0.02], [-1.25, -1.35, 0, 'YXZ'], 1.0);
-  if (t < pk - 0.7) return C(S, { p: [-1.25, 1.35, 1.35], p2: [-0.9, 1.22, 1.05], l: [0.8, 0.62, -0.15], f: 34, t1: pk - 0.7, dof: [0.004, 0.008] });
-  return C(S, { p: [f.x - 0.62, f.y + 0.2, f.z + 0.42], p2: [f.x - 0.52, f.y + 0.17, f.z + 0.36], l: [f.x - 0.06, f.y, f.z], f: 30, t0: pk - 0.7, dof: [0.008, 0.01] });
+  if (LVX.card.visible) place(LV.scene, LVX.card, [f.x - 0.12, f.y + 0.1, f.z + 0.1], [-0.35, 0, 0, 'YXZ'], 1.25);
+  if (t < pk - 0.7) return day5Cam(S, { t1: pk - 0.7 });
+  return C(S, { p: [f.x - 0.5, f.y + 0.28, f.z + 0.4], p2: [f.x - 0.42, f.y + 0.25, f.z + 0.34], l: [f.x + 0.02, f.y + 0.02, f.z - 0.02], f: 32, t0: pk - 0.7, dof: [0.008, 0.01] });
 }, { trans: DISS(0.3), over: (ctx, S, t) => {
   const pk = S.c('prick', 2.9), sc = S.c('screen', 8.0);
   tag(ctx, 330, 860, 'Every newborn in the UK', 'fact', tagIn(t, 0.5), { rot: -0.04 });
-  if (t > pk - 0.1) { const f = scr(footAt(LVX.baby, 0)); const k = clamp((t - pk) / 0.15);
-    ctx.save(); ctx.fillStyle = '#a3222a'; ctx.beginPath(); ctx.arc(f.x - 18, f.y + 6, 9 * k, 0, TAU); ctx.fill(); ctx.restore();
-    if (t < pk + 0.4) sparkles(ctx, f.x - 18, f.y + 6, 60, (t - pk) / 0.4, 3, 6); }
+  if (t > pk - 0.1) { const f = scr(worldOf(LVX.baby.legs[0].shoe, [0, -0.02, -0.08])); const k = clamp((t - pk) / 0.15);
+    ctx.save(); ctx.fillStyle = '#a3222a'; ctx.beginPath(); ctx.arc(f.x, f.y, 9 * k, 0, TAU); ctx.fill(); ctx.restore();
+    if (t < pk + 0.5) sparkles(ctx, f.x, f.y, 60, (t - pk) / 0.4, 3, 6); }
   tag(ctx, 1450, 260, 'Screening for rare conditions', 'fact', tagIn(t, sc), { rot: 0.04 });
 } });
 sfx('click', at('d_every', 'prick', 0.0), -27, { a: { f: 3200, d: 0.012 } });
 sfx('paper', at('d_every', 'drops', -0.4), -28, { seed: 21 });
+
+// ======================================================================= most babies scream; you don't, you watch her
+shot('d_scream', LV, (S, t) => {
+  const wa = S.c('watch', 3.0);
+  day5(S, { midPose: 'reach', midFace: t > wa ? 'surprised' : 'tender', babyFace: 'neutral', babyLook: { x: -0.45, y: -0.1 }, babyYaw: 0.15, midLean: 0.25 });
+  const a = faceCam(LVX.baby, -Math.PI / 2, 0.75, 0.08, 0.18), b = faceCam(LVX.baby, -Math.PI / 2, 0.6, 0.06, 0.14);
+  return C(S, { p: a.p, p2: b.p, l: a.l, f: 32, dof: [0.012, 0.012] });
+}, { trans: DISS(0.25), over: (ctx, S, t) => {
+  const yo = S.c('you', 1.9);
+  const out = clamp((t - yo + 0.2) / 0.35);
+  if (t < yo + 0.3) { ctx.save(); ctx.translate(-out * 900, 0); polaroid(ctx, 1450, 470, 420, 0.06, (c, w, h) => cryingBaby(c, w, h, S.T), 'most babies', 'cry'); ctx.restore(); }
+  if (t > yo) tag(ctx, 1450, 230, 'Not a sound', 'problem', tagIn(t, yo + 0.3), { rot: 0.04 });
+} });
+sfx('pop', at('d_scream', 'you', 0), -30, { a: { f0: 300, f1: 500, d: 0.06 } });
 
 // ======================================================================= most babies scream; you don't, you watch her
 shot('d_scream', LV, (S, t) => {
@@ -72,11 +86,12 @@ function labScreen(k, done) {
     if (done) { x.save(); x.translate(780, 420); x.rotate(-0.15); x.strokeStyle = '#2f9a52'; x.lineWidth = 10; x.strokeRect(-170, -60, 340, 110); x.fillStyle = '#2f9a52'; x.font = '900 72px Montserrat'; x.textAlign = 'center'; x.fillText('NORMAL', 0, 22); x.restore(); }
   });
 }
-export const labCam = (S, o = {}) => C(S, { p: [0.55, 1.55, 1.35], p2: [0.85, 1.45, 1.05], l: [1.95, 1.05, -0.45], f: 34, dof: [0.004, 0.008], ...o });
+export const labCam = (S, o = {}) => C(S, { p: [2.75, 1.55, 1.25], p2: [2.6, 1.5, 1.0], l: [1.9, 1.05, -0.3], f: 34, dof: [0.004, 0.008], ...o });
+const SCI = { pos: [1.45, 0, 0.42], ry: 2.54 };
 shot('d_lab', LB, (S, t) => {
   const tn = S.c('ten', 2.4);
   LBX.cards.visible = true; labScreen(clamp((t - tn) / 2.8), false);
-  pose(LB.scientist, LB.scientist.baseScale, { pos: [1.35, 0, 0.55], ry: 2.55, T: S.T, pose: 'type', face: 'neutral', headPitch: 0.15, look: { x: 0.2, y: 0.2 } });
+  pose(LB.scientist, LB.scientist.baseScale, { ...SCI, T: S.T, pose: 'type', face: 'neutral', headPitch: 0.15, look: { x: 0.2, y: 0.2 } });
   return labCam(S);
 }, { trans: WHIP(1), over: (ctx, S, t) => {
   tag(ctx, 330, 860, 'The lab', 'fact', tagIn(t, 0.4), { rot: -0.04 });
@@ -87,21 +102,20 @@ for (let i = 0; i < 5; i++) sfx('beep', at('d_lab', 'ten', 0.3 + i * 0.55), -34,
 shot('d_list', LB, (S, t) => {
   const nm = S.c('normal', 2.3);
   LBX.cards.visible = true; labScreen(1, t > nm);
-  pose(LB.scientist, LB.scientist.baseScale, { pos: [1.35, 0, 0.55], ry: 2.55, T: S.T, pose: t > nm ? 'relax' : 'type', face: t > nm ? 'happy' : 'neutral', headPitch: 0.15 });
-  return C(S, { p: [1.25, 1.35, 0.55], p2: [1.45, 1.3, 0.3], l: [2.05, 1.18, -0.55], f: 30, dof: [0.004, 0.008] });
+  pose(LB.scientist, LB.scientist.baseScale, { ...SCI, T: S.T, pose: t > nm ? 'relax' : 'type', face: t > nm ? 'happy' : 'neutral', headPitch: 0.15 });
+  return C(S, { p: [2.4, 1.38, 0.55], p2: [2.3, 1.34, 0.42], l: [1.96, 1.2, -0.28], f: 30, dof: [0.004, 0.008] });
 }, { trans: DISS(0.2), over: (ctx, S, t) => {
   const nm = S.c('normal', 2.3);
   F.sticky(ctx, 330, 300, 'pain: not tested', (t - 0.6) / 0.4, { rot: -0.06 });
-  if (t > nm) stamp(ctx, 1500, 760, 'ALL CLEAR', (t - nm - 0.1) / 0.45, GREEN, -0.1, 0.9);
 } });
 sfx('beep', at('d_list', 'normal', 0.05), -28, { a: { f: 1100, d: 0.12 } });
 
 // ======================================================================= the calmest baby they've ever met
 shot('d_calm', LV, (S, t) => {
-  day5(S, { mid: false, babyFace: 'happy', babyLook: { x: 0.3, y: 0 }, mumFace: 'happy' });
-  pose(LVX.dad, LVX.dad.baseScale, { pos: [0.55, 0, -0.75], ry: 0.6, T: S.T, pose: 'hips', face: 'laugh', headPitch: 0.35, look: { x: 0.2, y: 0.4 } });
-  pose(LV.nana, LV.nana.baseScale, { pos: [0.25, 0, 0.6], ry: 2.3, T: S.T, pose: 'cheeks', face: 'tender', headPitch: 0.3 });
-  return C(S, { p: [-1.4, 1.45, 1.4], p2: [-1.1, 1.38, 1.15], l: [0.75, 0.7, -0.1], f: 34, dof: [0.004, 0.008] });
+  day5(S, { mid: false, dad: false, babyFace: 'happy', babyLook: { x: -0.2, y: -0.2 }, mumFace: 'happy' });
+  pose(LVX.dad, LVX.dad.baseScale, { pos: [1.7, 0, -0.55], ry: -1.9, T: S.T, pose: 'hips', face: 'laugh', headPitch: 0.35, look: { x: 0, y: 0.4 } });
+  pose(LV.nana, LV.nana.baseScale, { pos: [0.1, 0, -0.65], ry: 1.75, T: S.T, pose: 'cheeks', face: 'tender', headPitch: 0.35 });
+  return day5Cam(S, { p: [0.15, 1.35, 2.3], p2: [0.25, 1.3, 2.05] });
 }, { trans: DISS(0.3), over: (ctx, S, t) => {
   tag(ctx, 330, 860, 'The calmest baby ever', 'fact', tagIn(t, 0.6), { rot: -0.04 });
   const h = headTop(LVX.baby, 0.3); for (let i = 0; i < 3; i++) { const k = ((S.T * 0.5 + i / 3) % 1); ctx.save(); ctx.globalAlpha = Math.sin(k * Math.PI) * clamp(t - 0.3); ctx.translate(h.x + (i - 1) * 60, h.y - k * 120); F.ICON.heart(ctx, 46); ctx.restore(); }
@@ -109,30 +123,27 @@ shot('d_calm', LV, (S, t) => {
 sfx('twinkle', at('d_calm', null, 0.5), -30, { seed: 41 });
 
 // ======================================================================= eight weeks: the first jabs
-const SEAT_M = [0.25, 0.05, 0.2], NURSE = [0.95, 0, 0.62];
+const SEAT_M = [0.2, 0, -0.2], NURSE = [0.2, 0, 1.1];
 function jabs(S, t, o = {}) {
-  pose(DRX.mum, DRX.mum.baseScale, { pos: SEAT_M, ry: 0.9, seated: true, T: S.T, pose: 'hug', face: o.mumFace || 'tender', headPitch: 0.3, look: { x: 0, y: 0.4 } });
-  DRX.mum.root.updateMatrixWorld(true);
-  const lap = worldOf(DRX.mum.hips, [0, 0.12, 0.2]);
-  pose(DRX.baby, AGE.baby * 1.05, { pos: [lap.x, lap.y - 0.08, lap.z], ry: 0.9 + 0.6, inBed: true, recline: 0.75, T: S.T, face: o.babyFace || 'neutral', look: o.babyLook || { x: 0.4, y: -0.1 }, headYaw: -0.35 });
-  for (const L of DRX.baby.legs) L.shoe.visible = true;
-  pose(DRX.nurse, DRX.nurse.baseScale, { pos: NURSE, ry: angTo(NURSE, SEAT_M), T: S.T, pose: o.nursePose || 'hold', face: o.nurseFace || 'happy', headPitch: 0.3, look: { x: 0, y: 0.3 } });
+  lapBaby(DRX.mum, DRX.baby, SEAT_M, 0, S, { mumFace: o.mumFace, babyFace: o.babyFace || 'neutral', babyLook: o.babyLook || { x: 0, y: 0 }, recline: 0.7 });
+  pose(DRX.nurse, DRX.nurse.baseScale, { pos: NURSE, ry: Math.PI, T: S.T, pose: o.nursePose || 'hold', face: o.nurseFace || 'happy', headPitch: 0.35, look: { x: 0, y: 0.3 }, lean: 0.15 });
   DRX.syringe.visible = !!o.syr;
-  if (o.syr) { DRX.nurse.root.updateMatrixWorld(true); const h = worldOf(DRX.nurse.arms[1].hand); place(DR.scene, DRX.syringe, [h.x, h.y + 0.02, h.z], [0.3, 0, 0.6]); }
+  if (o.syr) { DRX.nurse.root.updateMatrixWorld(true); const h = worldOf(DRX.nurse.arms[1].hand); place(DR.scene, DRX.syringe, [h.x, h.y + 0.03, h.z], [0.5, 0, 0.3]); }
 }
+const jabCam = (S, o = {}) => C(S, { p: [-2.15, 1.3, 0.55], p2: [-1.9, 1.26, 0.5], l: [0.3, 0.78, 0.42], f: 38, dof: [0.004, 0.008], ...o });
 shot('d_jabs', DR, (S, t) => {
   const hw = S.c('howl', 3.5), st = S.c('stare', 7.1);
-  jabs(S, t, { syr: t > st - 1.2, babyFace: t > st - 0.4 ? 'neutral' : 'happy', babyLook: { x: 0.5, y: -0.15 }, nurseFace: t > st ? 'surprised' : 'happy' });
-  // the baby before you, carried out howling
-  const w = walk(t, hw - 0.6, hw + 3.2, [-0.2, 0, 0.9], [-1.9, 0, 1.6], 9);
+  jabs(S, t, { syr: t > st - 1.2, babyFace: 'neutral', babyLook: { x: 0, y: -0.1 }, nurseFace: t > st ? 'surprised' : 'happy' });
+  // the baby before you, carried out howling across the back of the room
+  const w = walk(t, hw - 0.8, hw + 3.6, [1.55, 0, 1.3], [1.35, 0, -1.6], 9);
   pose(DRX.otherMum, DRX.otherMum.baseScale, { pos: w.pos, ry: w.ry, walk: w.walk, T: S.T, pose: 'hug', face: 'worried', headPitch: 0.25 });
   DRX.otherMum.root.updateMatrixWorld(true);
-  const ch = worldOf(DRX.otherMum.hips, [0, 0.42, 0.22]);
-  pose(DRX.other, AGE.baby, { pos: [ch.x, ch.y - 0.15, ch.z], ry: w.ry + Math.PI / 2, inBed: true, recline: 0.3, T: S.T, face: 'sad', headPitch: -0.2 });
+  const ch = worldOf(DRX.otherMum.hips, [0, 0.36 / 1.14, 0.2 / 1.14]);
+  pose(DRX.other, AGE.baby, { pos: [ch.x, ch.y - 0.2, ch.z], ry: w.ry + Math.PI, inBed: true, recline: 0.25, T: S.T, face: 'sad', headPitch: -0.2 });
   for (const L of DRX.other.legs) L.shoe.visible = true;
-  if (t < st - 0.3) return C(S, { p: [-1.6, 1.5, 2.3], p2: [-1.3, 1.45, 2.0], l: [0.1, 0.8, 0.3], f: 36, t1: st - 0.3, dof: [0.004, 0.008] });
-  const hd = worldOf(DRX.baby.headG);
-  return C(S, { p: [hd.x - 0.25, hd.y + 0.12, hd.z + 0.72], p2: [hd.x - 0.2, hd.y + 0.1, hd.z + 0.6], l: [hd.x, hd.y, hd.z], f: 30, t0: st - 0.3, dof: [0.012, 0.012] });
+  if (t < st - 0.3) return jabCam(S, { t1: st - 0.3 });
+  const a = faceCam(DRX.baby, 0, 0.62, 0.06, -0.12), b = faceCam(DRX.baby, 0, 0.52, 0.05, -0.1);
+  return C(S, { p: a.p, p2: b.p, l: a.l, f: 32, t0: st - 0.3, dof: [0.012, 0.012] });
 }, { trans: WHIP(-1), over: (ctx, S, t) => {
   const hw = S.c('howl', 3.5), st = S.c('stare', 7.1);
   tag(ctx, 330, 230, '8 weeks', 'time', tagIn(t, 0.3), { rot: -0.04 });
@@ -199,7 +210,7 @@ sfx('scribble', atW('d_fire', 'cuts'), -29, { seed: 3 }); sfx('scribble', atW('d
 sfx('crackle', at('d_fire', 'fire', 0), -26, { a: { dur: 0.5 } });
 
 // ======================================================================= the two lanes: fast (the sharp ow) and slow (the dull ache)
-const LANE = { x0: 260, x1: 1660, yF: 430, yS: 690 };
+const LANE = { x0: 270, x1: 1600, yF: 430, yS: 690 };
 function lanesBoard(ctx, S, t, o = {}) {
   const p = o.p ?? 1; if (p <= 0) return;
   if (!board(ctx, 960, 560, 1700, 760, p, { title: o.title ?? 'from your toe to your brain' })) return;
@@ -217,16 +228,16 @@ function lanesBoard(ctx, S, t, o = {}) {
   // ends: a toe and a brain
   ctx.save(); ctx.globalAlpha = lerp(1, 0.4, grey);
   ctx.fillStyle = '#f3d2c0'; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(170, 560, 62, 44, -0.2, 0, TAU); ctx.fill(); ctx.stroke(); label(ctx, 170, 660, 'toe', 50);
-  ctx.fillStyle = '#f2b8c0'; ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU; ctx.lineTo(1760 + Math.cos(a) * (70 + (i % 2) * 10), 560 + Math.sin(a) * (56 + (i % 2) * 8)); } ctx.closePath(); ctx.fill(); ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(1760, 500); ctx.quadraticCurveTo(1730, 560, 1765, 618); ctx.stroke(); label(ctx, 1760, 680, 'brain', 50);
+  ctx.fillStyle = '#f2b8c0'; ctx.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU; ctx.lineTo(1700 + Math.cos(a) * (70 + (i % 2) * 10), 560 + Math.sin(a) * (56 + (i % 2) * 8)); } ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(1700, 500); ctx.quadraticCurveTo(1670, 560, 1705, 618); ctx.stroke(); label(ctx, 1700, 680, 'brain', 50);
   ctx.restore();
   // travellers: a racing car on the fast lane, a snail on the slow lane
   if (o.car !== undefined && o.car >= 0) { const x = lerp(LANE.x0 + 60, LANE.x1 - 60, clamp(o.car)), y = LANE.yF; ctx.save(); ctx.translate(x, y); ctx.fillStyle = RED; ctx.strokeStyle = INK; ctx.lineWidth = 5; rr(ctx, -60, -26, 120, 40, 12); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#9fc2dc'; rr(ctx, -10, -40, 40, 20, 6); ctx.fill(); ctx.stroke(); ctx.fillStyle = INK; for (const dx of [-36, 36]) { ctx.beginPath(); ctx.arc(dx, 16, 14, 0, TAU); ctx.fill(); }
     if (o.car > 0 && o.car < 1) { ctx.strokeStyle = '#fffdf7'; ctx.lineWidth = 5; for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-80 - i * 10, -16 + i * 14); ctx.lineTo(-140 - i * 30, -16 + i * 14); ctx.stroke(); } } ctx.restore(); }
   if (o.snail !== undefined && o.snail >= 0) { const x = lerp(LANE.x0 + 60, LANE.x1 - 60, clamp(o.snail)), y = LANE.yS + 10; ctx.save(); ctx.translate(x, y); ctx.fillStyle = '#c9b48a'; ctx.strokeStyle = INK; ctx.lineWidth = 5; ctx.beginPath(); ctx.ellipse(10, 18, 70, 16, 0, 0, TAU); ctx.fill(); ctx.stroke(); ctx.fillStyle = '#d98a3a'; ctx.beginPath(); ctx.arc(-6, -12, 38, 0, TAU); ctx.fill(); ctx.stroke(); ctx.beginPath(); ctx.arc(-6, -12, 20, 0.5, 5.6); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(62, 10); ctx.lineTo(72, -30); ctx.moveTo(70, 12); ctx.lineTo(90, -24); ctx.stroke(); ctx.restore(); }
-  if (o.ow > 0) burstText(ctx, 1700, 380, 'OW!', o.ow, '#FFD23F', 120);
-  if (o.ache > 0) { ctx.save(); ctx.globalAlpha = clamp(o.ache); ctx.strokeStyle = BLUE; ctx.lineWidth = 8; for (let i = 0; i < 3; i++) { ctx.beginPath(); for (let j = 0; j <= 30; j++) { const xx = 1600 + j * 9, yy = 790 + i * 26 + Math.sin(j * 0.6 + S.T * 4 + i) * 9; j ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); } ctx.stroke(); } label(ctx, 1730, 900, 'ache...', 70, BLUE); ctx.restore(); }
+  if (o.ow > 0) burstText(ctx, 1640, 360, 'OW!', o.ow, '#FFD23F', 120);
+  if (o.ache > 0) { ctx.save(); ctx.globalAlpha = clamp(o.ache); ctx.strokeStyle = BLUE; ctx.lineWidth = 8; for (let i = 0; i < 3; i++) { ctx.beginPath(); for (let j = 0; j <= 30; j++) { const xx = 1520 + j * 9, yy = 790 + i * 26 + Math.sin(j * 0.6 + S.T * 4 + i) * 9; j ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); } ctx.stroke(); } label(ctx, 1650, 900, 'ache...', 70, BLUE); ctx.restore(); }
   if (o.mute > 0) { ctx.save(); ctx.globalAlpha = clamp(o.mute); ctx.translate(1100, 560); ctx.strokeStyle = RED; ctx.lineWidth = 16; ctx.beginPath(); ctx.arc(0, 0, 120, 0, TAU); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-85, -85); ctx.lineTo(85, 85); ctx.stroke(); label(ctx, 0, 190, 'silent', 70, RED); ctx.restore(); }
   ctx.restore();
 }
@@ -259,7 +270,7 @@ shot('d_toe', LV, (S, t) => {
   pose(LVX.dad, LVX.dad.baseScale, { pos: w.pos, ry: Math.PI / 2, walk: w.walk, T: S.T, pose: !hurt ? 'relax' : ache ? 'facepalm' : 'cheeks', face: !hurt ? 'happy' : t < sb + 0.15 ? 'surprised' : ache ? 'sad' : 'shocked',
     lean: hurt ? 0.12 : 0, leanZ: hurt ? Math.sin(t * 8) * 0.04 : 0, bob: hurt && !ache ? Math.abs(Math.sin(t * 9)) * 0.06 : 0, headPitch: hurt ? 0.3 : 0, look: { x: 0, y: hurt ? 0.5 : 0 } });
   if (hurt && !ache) LVX.dad.legs[1].hip.rotation.x = -0.6;
-  return C(S, { p: [-1.35, 1.0, 2.9], p2: [-1.1, 0.95, 2.6], l: [-1.0, 0.9, 0.3], f: 38, dof: [0.004, 0.008] });
+  return C(S, { p: [-1.45, 1.05, 3.6], p2: [-1.25, 1.0, 3.3], l: [-1.15, 0.85, 0.3], f: 42, dof: [0.004, 0.008] });
 }, { trans: WHIP(1), over: (ctx, S, t) => {
   const sb = S.c('stub', 4.1), lt = S.c('later', 8.6);
   LVX.dad.root.updateMatrixWorld(true);
@@ -346,34 +357,24 @@ shot('m_fact', LV, (S, t) => { sitBaby(S, { face: 'happy', pose: 'cheeks' }); re
 sfx('paper', at('m_fact', null, 0.15), -27, { seed: 71 });
 
 shot('m_blood', LV, (S, t) => {
-  const te = S.c('tears', 3.0);
-  LV.mood('night');
-  pose(LV.mum, LV.mum.baseScale, { pos: [-0.2, 0, 0.3], ry: 0.5, T: S.T, pose: 'hug', face: t < 1.2 ? 'tender' : 'worried', headPitch: 0.4, look: { x: 0, y: 0.5 } });
-  LV.mum.root.updateMatrixWorld(true);
-  const ch = worldOf(LV.mum.hips, [0, 0.45, 0.24]);
-  pose(LVX.baby, AGE.baby * 1.12, { pos: [ch.x, ch.y - 0.2, ch.z], ry: 0.5, inBed: true, recline: 0.35, T: S.T, face: 'happy', look: { x: 0, y: -0.2 }, headPitch: -0.2 });
-  for (const L of LVX.baby.legs) L.shoe.visible = true;
-  LV.tvLight.intensity = 0; LV.rig.fills[2].intensity = 1.2;
-  return C(S, { p: [ch.x + 0.25, ch.y + 0.15, ch.z + 1.15], p2: [ch.x + 0.2, ch.y + 0.12, ch.z + 0.95], l: [ch.x, ch.y, ch.z], f: 32, dof: [0.008, 0.01] });
+  LV.mood('night'); LV.rig.fills[2].intensity = 1.4;
+  lapBaby(LV.mum, LVX.baby, MUM_SEAT, -Math.PI / 2, S, { mumFace: t < 1.0 ? 'tender' : 'worried', babyFace: 'happy', babyLook: { x: -0.3, y: -0.2 }, recline: 0.6, s: AGE.baby * 1.15 });
+  const a = faceCam(LVX.baby, -Math.PI / 2, 0.95, -0.05, 0.3), b = faceCam(LVX.baby, -Math.PI / 2, 0.8, -0.06, 0.25);
+  return C(S, { p: a.p, p2: b.p, l: [a.l[0], a.l[1] - 0.1, a.l[2]], f: 34, dof: [0.008, 0.01] });
 }, { trans: FADE(0.4), over: (ctx, S, t) => {
   const te = S.c('tears', 3.0);
-  const s = scr(worldOf(LVX.baby.hips, [0.06, 0.32, 0.2])); const k = clamp((t - 0.8) / 0.4);
-  ctx.save(); ctx.fillStyle = 'rgba(150,25,35,0.85)'; ctx.beginPath(); ctx.arc(s.x, s.y, 14 * k, 0, TAU); ctx.arc(s.x + 16, s.y + 10, 8 * k, 0, TAU); ctx.fill(); ctx.restore();
-  ring(ctx, s.x, s.y, 80, 60, (t - 1.2) / 0.4);
+  const s = scr(worldOf(LVX.baby.hips, [0, 0.3, 0.2])); const k = clamp((t - 0.8) / 0.4);
+  ctx.save(); ctx.fillStyle = 'rgba(150,25,35,0.85)'; ctx.beginPath(); ctx.arc(s.x, s.y, 12 * k, 0, TAU); ctx.arc(s.x + 14, s.y + 9, 7 * k, 0, TAU); ctx.fill(); ctx.restore();
+  ring(ctx, s.x + 6, s.y + 4, 70, 50, (t - 1.2) / 0.4);
   tag(ctx, 1450, 260, 'No tears', 'problem', tagIn(t, te), { rot: 0.04 });
 } });
 sfx('rustle', at('m_blood', null, 0.6), -30, { a: { d: 0.5 } });
 
 shot('m_teething', LV, (S, t) => {
-  LV.mood('night');
-  pose(LV.mum, LV.mum.baseScale, { pos: [-0.2, 0, 0.3], ry: 0.9, T: S.T, pose: 'hug', face: 'tender', headPitch: 0.2, headYaw: 0.5 });
-  LV.mum.root.updateMatrixWorld(true);
-  const ch = worldOf(LV.mum.hips, [0, 0.45, 0.24]);
-  pose(LVX.baby, AGE.baby * 1.12, { pos: [ch.x, ch.y - 0.2, ch.z], ry: 0.9, inBed: true, recline: 0.35, T: S.T, face: 'asleep' });
-  for (const L of LVX.baby.legs) L.shoe.visible = true;
-  pose(LVX.dad, LVX.dad.baseScale, { pos: [0.6, 0, 0.9], ry: -1.6, T: S.T, pose: 'shrug', face: 'confused', headYaw: -0.2 });
-  LV.rig.fills[2].intensity = 1.2;
-  return C(S, { p: [-0.4, 1.45, 2.6], p2: [-0.25, 1.42, 2.4], l: [0.25, 1.0, 0.5], f: 36, dof: [0.004, 0.008] });
+  LV.mood('night'); LV.rig.fills[2].intensity = 1.4;
+  lapBaby(LV.mum, LVX.baby, MUM_SEAT, -Math.PI / 2, S, { mumFace: 'tender', babyFace: 'asleep', recline: 0.6, s: AGE.baby * 1.15 });
+  pose(LVX.dad, LVX.dad.baseScale, { pos: [0.15, 0, -0.55], ry: 1.45, T: S.T, pose: 'shrug', face: 'confused', headYaw: -0.3, headPitch: 0.15 });
+  return day5Cam(S, { p: [0.25, 1.35, 2.35], p2: [0.3, 1.3, 2.15] });
 }, { trans: DISS(0.25), over: (ctx, S, t) => {
   F.sticky(ctx, 1450, 300, 'teething?', (t - 0.4) / 0.4, { rot: 0.06 });
 } });
