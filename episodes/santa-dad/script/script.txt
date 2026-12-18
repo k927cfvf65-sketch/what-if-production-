@@ -1,0 +1,150 @@
+# Marked narration script — What If Santa Was Your Dad? (Sat 19 Dec 2026, Pillar A)
+# Words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# ^tag is a Fish Audio s3-pro delivery tag ([calm] [curious] [matter-of-fact] [thoughtful] [quietly] [pause] [emphasis]);
+#   make_paste.py turns it into [tag] for the paste file. It is not a word and is not aligned.
+# #/ marks a paragraph break in the paste file.
+# VOICE: one narrator for everything (Fish Audio, recorded by the owner). No character clips.
+# Cast: YOU (same kid: red hoodie) · DAD (Santa: big, white beard; red jumper and reading glasses off duty, the red suit on the night)
+#   · MUM · NANA JUNE (sage cardigan, round glasses, white bun) · next door · the teacher · nine reindeer.
+# Stage plates (the MONTH plate, top right): JANUARY · MARCH · JULY · OCTOBER · 1 DECEMBER · CHRISTMAS EVE · CHRISTMAS DAY
+# Sets: the house (living room with a fireplace, kitchen, bedrooms), the street, the back garden with the stable, the school field,
+#   the classroom, the North Pole (ice), the sky over the town.
+# Theme line: the hardest part of being Santa's child isn't the secret. It's sharing your dad with the whole world.
+# == COLD OPEN (matches the thumbnail: a pair of boots sticking out of the fireplace, you on the stairs in pyjamas, wide-eyed)
+[o_stairs] Christmas Eve. <two> Two minutes to midnight. <creep> You creep downstairs for a glass of water... ^pause <stop> and stop.
+#/
+[o_boots] A pair of big black boots is sticking out of the fireplace. <wriggle> Wriggling.
+[o_stuck] ^quietly Your dad is stuck in your own chimney.
+#/
+[o_rule] ^matter-of-fact Your dad is Santa Claus. <not> Not a man in a costume at the shopping centre. <real> The real one.
+#/
+[o_catch] It sounds like the best thing that could ever happen to you. ^thoughtful <actually> It's actually the strangest family on Earth to grow up in... <secret> and you can never tell anyone.
+#/
+[o_promise] By tonight, your dad will need to visit more than four thousand homes every second. <pies> He'll be offered eight million mince pies in Britain alone... ^pause <you> and the only person who can save Christmas will be you.
+#/
+[o_start] So let's go back to the start of the year. <jan> January.
+# == JANUARY
+#/
+[j_label] ^calm Everyone else's dad goes back to work in January. <bed> Yours goes to bed.
+#/
+[j_sleep] He sleeps for nine days straight. <mum> Mum calls it the long nap. <quiet> It's the quietest week of the year in your house.
+#/
+[j_wake] When he finally comes downstairs, he eats four breakfasts... <letters> and starts reading the letters for next Christmas.
+#/
+[j_fact] ^curious Because the letters never really stop. <address> In Britain, Royal Mail even has its own address for them. <grotto> Santa's Grotto, Reindeerland. <every> And every year, hundreds of thousands of children write to it.
+#/
+[j_read] Your dad reads every single one at the kitchen table. <tea> With a cup of tea... <glasses> and a very small pair of glasses.
+#/
+[j_easy] Some letters are easy. <bike> A bike. <dog> A puppy. <ball> A football.
+#/
+[j_hard] ^quietly Some are harder. <grandad> One girl asks for her grandad to get better. <twice> Your dad reads that one twice.
+#/
+[j_diet] ^calm Then the diet starts. <every> Every January, Dad tries to lose the mince pies. <tuesday> Every January, it's over by Tuesday.
+# == MARCH
+#/
+[m_label] March. <garden> The garden.
+#/
+[m_stable] ^matter-of-fact Most families have a shed. <you> You have a stable. <nine> Nine reindeer live at the bottom of your garden... <quiet> and they are not quiet neighbours.
+#/
+[m_antlers] ^curious Here's something most people don't know. <males> Male reindeer lose their antlers in late autumn, before Christmas. <females> Most females keep theirs all winter.
+#/
+[m_girls] ^pause So the reindeer pulling a sleigh on Christmas Eve, with their antlers still on... <probably> are probably girls.
+#/
+[m_nose] And their noses really do go a bit red. <2012> In {2012|twenty twelve}, scientists looked inside two reindeer noses in Norway with a tiny microscope. <packed> They were packed with blood vessels... <quarter> about a quarter more than a human nose. <warm> It stops them freezing.
+#/
+[m_eat] They eat everything. <hedge> The hedge. <washing> The washing. <roses> Mum's roses.
+#/
+[m_next] Next door complains about the smell. ^quietly <present> Every Christmas, they get a very nice present.
+# == JULY
+#/
+[s_label] July. <sports> Sports day.
+#/
+[s_beard] ^calm Your dad can't go anywhere without being recognised. <beard> It's the beard. <so> So at sports day, he wears a cap and sunglasses... <thirty> in thirty degrees.
+#/
+[s_photo] It doesn't work. <three> Three children ask him for a photo before the egg and spoon race. <bike> One of them asks for a bike.
+#/
+[s_pole] ^curious And in the summer holidays, you go to work with him. <north> The North Pole.
+#/
+[s_ice] ^matter-of-fact Here's the strange part. <noland> There's no land at the North Pole at all. <crust> Just a crust of sea ice, a few metres thick... <ocean> floating on an ocean about four kilometres deep.
+#/
+[s_drift] And the ice is always drifting. <workshop> Your dad's workshop is never quite where he left it. <greenland> Some summers, it drifts halfway to Greenland.
+# == OCTOBER
+#/
+[l_label] October. <list> The list.
+#/
+[l_list] ^matter-of-fact Then there's the list. <naughty> Naughty, and nice. <name> And your name is on it, just like everyone else's.
+#/
+[l_homework] So when you forget your homework, your dad doesn't get cross. ^pause <writes> He just writes something down.
+#/
+[l_parents] Parents' evening is the worst. <talk> Your teacher says you talk too much in class. ^quietly <pen> Your dad clicks his pen.
+#/
+[l_hallo] On Halloween, every child on your street dresses up as something. <door> Your dad just opens the front door. ^pause <costume> Nobody believes it's not a costume.
+# == 1 DECEMBER
+#/
+[d_label] December the first. <post> The post.
+#/
+[d_sacks] ^calm By December, the letters arrive in sacks. <hall> The hallway disappears. <climb> You climb over a mountain of envelopes to get to school.
+#/
+[d_toys] The garage is full of toys, right up to the ceiling. <car> The car hasn't been in there since October.
+#/
+[d_mum] Mum wraps presents in front of the telly every night... <tape> and still finds sticky tape in her hair in February.
+#/
+[d_school] At school, someone says Santa isn't real. <looks> Nobody looks at you... ^pause <shrug> but you still have to shrug.
+#/
+[d_wonder] ^thoughtful And for the first time, you start to wonder how he's going to do it.
+# == CHRISTMAS EVE
+#/
+[e_label] Christmas Eve. <maths> The maths.
+[e_kids] ^matter-of-fact There are more than two billion children in the world. <half> Say your dad only has half a billion homes to visit.
+#/
+[e_island] ^curious He does get some help from the planet. <once> Christmas doesn't arrive everywhere at once. <first> The first place on Earth to reach Christmas Day is an island in the Pacific... <called> called Christmas Island.
+#/
+[e_sweep] From there, midnight sweeps west around the world. <fifty> From the first time zone to the last, Christmas Day lasts about fifty hours somewhere on Earth.
+#/
+[e_rate] Say he gets thirty hours of night to work with. <homes> Half a billion homes in thirty hours... ^pause <four> is more than four thousand houses every second.
+#/
+[e_pies] And then there are the mince pies. <families> In Britain alone, about eight million families have children living at home. <each> If each one leaves him a mince pie... <cal> that's about two billion calories.
+#/
+[e_years] ^quietly Enough food for a grown man... <2000> for more than two thousand years.
+#/
+[e_radar] ^curious And somebody is watching him. <america> In America, the military tracks Santa on radar every Christmas Eve. <1955> It started in {1955|nineteen fifty-five}, when a child's phone call went to the wrong number... <hotline> a military hotline.
+#/
+[e_colonel] The colonel who answered played along. <now> Now, volunteers answer hundreds of thousands of calls every year.
+#/
+[e_ready] ^calm At six o'clock, your dad puts on the suit. <nana> Nana June makes him a flask of tea and a round of sandwiches... <journey> for a trip of half a billion houses.
+#/
+[e_off] At seven, the reindeer take off from your back garden. <cat> Next door's cat watches the whole thing.
+# == BACK TO THE CHIMNEY
+#/
+[k_back] ^pause Which brings us back to two minutes to midnight. <chimney> And a dad stuck in a chimney.
+#/
+[k_pies] Too many mince pies. <hours> He's been going for hours... <half> and he's not even halfway round the world.
+#/
+[k_pull] ^thoughtful So you do the only sensible thing. <grab> You grab his boots... <count> count to three... <pull> and pull.
+#/
+[k_pop] He pops out in a cloud of soot. ^quietly <look> He looks at you. <back> You look at him. <door> And then you open the front door.
+#/
+[k_doors] ^calm For the rest of the night, your dad uses doors. <go> And for the first time, you go with him.
+#/
+[k_help] You hold the list. <map> You read the map. <eat> You eat the mince pies.
+#/
+[k_fly] ^quietly You fly over your school. <nana> Over Nana's house. <country> Over the whole country, glowing in the dark.
+# == CHRISTMAS DAY
+#/
+[x_label] Christmas morning.
+#/
+[x_asleep] ^calm Everyone else's dad is opening presents. <yours> Yours is asleep in his armchair... <boots> still in his boots.
+[x_blanket] Mum puts a blanket over him. <eats> Nana June eats his breakfast.
+#/
+[x_present] But there's one present under the tree that didn't come down a chimney. <label> The label just says... ^emphasis Dad.
+#/
+[x_answer] ^thoughtful Because the hardest part of being Santa's child isn't the secret. <share> It's sharing your dad with the whole world.
+#/
+[x_boxing] ^quietly And just once a year, on Boxing Day, before the long nap... <yours> he's all yours.
+# == NEXT
+#/
+[z_q] ^curious So here's my question. <ask> If your dad was Santa, what's the first thing you'd ask him for? <comments> Tell me in the comments.
+#/
+[z_next] ^calm And on Wednesday... <eve> it's Christmas Eve. <tap> You tap your card at the till... <every> and every card machine in Britain says the same word. ^pause <declined> Declined.
