@@ -76,6 +76,7 @@ export function shot(id, set, fn, o = {}) {
     draw(ctx, S) {
       if (set.reset) set.reset();
       const c = fn(S, S.t) || {};
+      if (set.onCam && c.pos) set.onCam(c);
       ctx.drawImage(W3.render(set.scene, c), 0, 0);
       const g = c.grade || o.grade || set.grade || 'day';
       if (g !== 'none') grade(ctx, g, c.gamt ?? o.gamt ?? 0.35);
