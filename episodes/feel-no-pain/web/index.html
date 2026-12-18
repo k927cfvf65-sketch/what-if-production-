@@ -9,6 +9,7 @@
   window.W3D_LOADED = new Promise(r => (window.__w3dResolve = r));
   window.SCENES_READY = new Promise(r => (window.__scenesResolve = r));
   window.PRELOAD = () => window.SCENES_READY;
+  window.FADE_IN = 0;   // open on a hard cut: the first frame matches the thumbnail
 </script>
 <script type="importmap">{"imports":{"three":"/engine/web/vendor/three/build/three.module.js","three/addons/":"/engine/web/vendor/three/examples/jsm/"}}</script>
 </head>

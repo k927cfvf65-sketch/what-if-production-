@@ -262,7 +262,8 @@ function renderFrame(T) {
   if (window.OVERLAY) window.OVERLAY(ctx, T, sh, def);         // counter plate, time-skip strip, fact cards (lib_v2)
   if (!def.noGrain) POST.grain(ctx, T, def.grain ?? 0.05);
   if (def.captions !== false && !(def.capUntil !== undefined && lt > def.capUntil)) drawCaption(ctx, T, { y: def.capY });
-  const f = Math.min(clamp(T / 0.5), clamp((TL.duration - T) / 1.0));
+  const fi = window.FADE_IN ?? 0.5;                            // an episode can open on a hard cut (FADE_IN = 0)
+  const f = Math.min(fi > 0 ? clamp(T / fi) : 1, clamp((TL.duration - T) / 1.0));
   if (f < 1) { ctx.fillStyle = `rgba(0,0,0,${1 - f})`; ctx.fillRect(0, 0, W, H); }
 }
 window.renderFrame = renderFrame;
