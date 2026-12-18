@@ -29,16 +29,17 @@ shot('d_every', LV, (S, t) => {
   day5(S, { midPose: t > pk - 1.4 ? 'reach' : 'table', midFace: 'tender', babyFace: 'neutral', babyLook: { x: -0.3, y: 0.2 }, midLean: t > pk - 1.4 ? 0.25 : 0.1 });
   const f = footAt(LVX.baby, 0);
   LVX.card.visible = t > dr - 0.6; LVX.card.setFill(clamp((t - dr) / 2.2));
-  if (LVX.card.visible) place(LV.scene, LVX.card, [f.x - 0.12, f.y + 0.1, f.z + 0.1], [-0.35, 0, 0, 'YXZ'], 1.25);
+  if (LVX.card.visible) place(LV.scene, LVX.card, [f.x - 0.05, f.y + 0.15, f.z + 0.12], [-0.35, 0, 0, 'YXZ'], 1.25);
   if (t < pk - 0.7) return day5Cam(S, { t1: pk - 0.7 });
-  return C(S, { p: [f.x - 0.5, f.y + 0.28, f.z + 0.4], p2: [f.x - 0.42, f.y + 0.25, f.z + 0.34], l: [f.x + 0.02, f.y + 0.02, f.z - 0.02], f: 32, t0: pk - 0.7, dof: [0.008, 0.01] });
+  // from the open front of the room, so the midwife's arm never comes between the camera and the heel
+  return C(S, { p: [f.x + 0.2, f.y + 0.62, f.z + 1.05], p2: [f.x + 0.16, f.y + 0.55, f.z + 0.9], l: [f.x - 0.06, f.y + 0.04, f.z - 0.02], f: 34, t0: pk - 0.7, dof: [0.008, 0.01] });
 }, { trans: DISS(0.3), over: (ctx, S, t) => {
   const pk = S.c('prick', 2.9), sc = S.c('screen', 8.0);
   tag(ctx, 330, 860, 'Every newborn in the UK', 'fact', tagIn(t, 0.5), { rot: -0.04 });
   if (t > pk - 0.1) { const f = scr(worldOf(LVX.baby.legs[0].shoe, [0, -0.02, -0.08])); const k = clamp((t - pk) / 0.15);
     ctx.save(); ctx.fillStyle = '#a3222a'; ctx.beginPath(); ctx.arc(f.x, f.y, 9 * k, 0, TAU); ctx.fill(); ctx.restore();
     if (t < pk + 0.5) sparkles(ctx, f.x, f.y, 60, (t - pk) / 0.4, 3, 6); }
-  tag(ctx, 1450, 260, 'Screening for rare conditions', 'fact', tagIn(t, sc), { rot: 0.04 });
+  tag(ctx, 1180, 230, 'Screening for rare conditions', 'fact', tagIn(t, sc), { rot: 0.04 });
 } });
 sfx('click', at('d_every', 'prick', 0.0), -27, { a: { f: 3200, d: 0.012 } });
 sfx('paper', at('d_every', 'drops', -0.4), -28, { seed: 21 });
