@@ -33,11 +33,12 @@ export function knitTex(key, col, band = '#f4efe6', o = {}) {
 
 // dress a person in a top: { col, tex } (sleeves follow col). Remembers the original look so undress() puts it back.
 export function dress(P, look) {
-  const sl = P.arms[0].sh.children[0].material;
-  if (!P._orig) P._orig = { map: P.torso.material.map, col: sl.color.clone() };
+  const G = parts(P);
+  if (!P._orig) P._orig = { map: P.torso.material.map, col: G.mat.color.clone() };
   P.torso.material.map = look ? look.tex : P._orig.map; P.torso.material.needsUpdate = true;
   const c = look ? new THREE.Color(look.col) : P._orig.col;
-  P.arms.forEach(a => { a.sh.children[0].material.color.copy(c); }); if (P._grow) P._grow.mat.color.copy(c);
+  G.mat.color.copy(c); G.cuff.color.copy(c).offsetHSL(0, 0, -0.06);
+  G.hood.forEach(h => (h.visible = !look || !!look.hood));
 }
 
 function parts(P) {
@@ -46,7 +47,10 @@ function parts(P) {
   const m2 = sleeve.clone(); m2.color.copy(sleeve.color);
   // arms share one material in makePerson; give the rig its own so dress() can recolour all of them together
   P.arms.forEach(a => { a.sh.children[0].material = m2; const fo = a.el.children[0]; fo.material = m2; });
-  const G = { mat: m2 };
+  const cuffM = P.arms[0].el.children[1].material.clone(); P.arms.forEach(a => { a.el.children[1].material = cuffM; });
+  // a hoodie's hood and drawstrings (hips children 1..5, added right after the torso) hide under other tops
+  const hood = P.o.kind === 'hoodie' ? P.hips.children.slice(1, 6) : [];
+  const G = { mat: m2, cuff: cuffM, hood };
   G.delts = P.arms.map(a => { const d = shadowy(sph(0.07, m2, 24, 16)); a.sh.add(d); return d; });
   G.chest = shadowy(sph(0.2, m2, 32, 20)); G.chest.position.set(0, 0.34, 0.0); P.hips.add(G.chest);
   G.traps = shadowy(sph(0.16, m2, 24, 14)); G.traps.position.set(0, 0.47, -0.03); P.hips.add(G.traps);

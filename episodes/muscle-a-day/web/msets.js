@@ -112,8 +112,8 @@ export function hallSet() {
     swapSky(o.sky, ev ? dusk : dy ? day : night);
     o.rig.sun.color.set(dy ? '#fff2dc' : '#9fb4ff'); o.rig.sun.intensity = dy ? 3.2 : 1.0;
     o.rig.hemi.color.set(dy ? '#eaf2ff' : '#9fb0e8'); o.rig.hemi.intensity = dy ? 1.1 : 0.45;
-    o.rig.fills[0].intensity = dy ? 0.8 : 1.4; o.porch.intensity = dy ? 0 : 3.0; o.lampGlow.visible = !dy;
-    o.winMat.color.copy(C3('#ffd48a').multiplyScalar(dy ? 0.75 : 1.7)); o.lights.visible = true; o.hallLight.intensity = dy ? 1.4 : 2.6;
+    o.rig.fills[0].intensity = dy ? 0.8 : 1.4; o.porch.intensity = dy ? 0 : 7.0; o.lampGlow.visible = !dy;
+    o.winMat.color.copy(C3('#ffd48a').multiplyScalar(dy ? 0.75 : 1.7)); o.lights.visible = true; o.hallLight.intensity = dy ? 4.0 : 9.0;
     scene.environmentIntensity = dy ? 0.35 : 0.12; o.grade = dy ? 'day' : 'night';
   };
   o.reset = () => { o.mood('evening'); o.setDoor(0); o.ceil.visible = true; for (const P of Object.values(o.people)) P.root.visible = false; };

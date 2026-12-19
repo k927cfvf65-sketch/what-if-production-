@@ -22,8 +22,8 @@ shot('o_wake', HL, (S, t) => {
   dress(HL.you, TOPS.pyjamas);
   kid(HL.you, { pos: p, ry: Math.PI - (1 - u) * 0.35, T: S.T, walk: moving ? t * 9 : undefined, face: t > ti + 0.3 ? 'worried' : t > st ? 'happy' : 'sleepy', pose: t > ti ? { l: [0.35, -0.2, -0.9], r: [0.35, -0.2, -0.9] } : 'relax',
     headPitch: look ? -0.45 : 0, headYaw: look ? 0.2 : 0 }, 0.05);
-  if (t < ti) return C(S, { p: [-0.9, 1.15, 0.35], p2: [-0.7, 1.05, 0.45], l: [1.0, 1.6, 2.1], l2: [1.0, 1.0, 1.0], f: 46, t1: ti, dof: [0.002, 0.004] });
-  return C(S, { p: [0.1, 1.2, -0.1], p2: [0.25, 1.15, 0.05], l: [1.0, 0.95, 0.85], f: 34, t0: ti, dof: [0.002, 0.006] });
+  if (t < ti) return C(S, { p: [0.25, 1.2, 0.1], p2: [0.3, 1.1, 0.15], l: [1.16, 1.6, 2.4], l2: [1.1, 1.0, 1.0], f: 50, t1: ti, dof: [0.002, 0.004] });
+  return C(S, { p: [-0.6, 1.25, 0.25], p2: [-0.5, 1.2, 0.3], l: [1.0, 0.95, 0.85], f: 36, t0: ti, dof: [0.002, 0.006] });
 }, { trans: undefined, vig: 0.38, over: (ctx, S, t) => {
   const ti = S.c('tight', 4.6);
   tag(ctx, 120, 210, 'Christmas morning', 'time', tagIn(t, 0.3), { rot: -0.03 });
@@ -56,7 +56,9 @@ shot('o_again', BR, (S, t) => {
   for (const [k, c] of Object.entries(BR.clocks)) c.visible = false; BR.clock.visible = !night; if (night) BR.clocks['0:00'].visible = true;
   const up = t < an ? 0 : t < af ? 1 : 2, sit = night ? 0 : clamp(((t - (up === 0 ? 0 : up === 1 ? an : af)) - 0.1) / 0.5);
   dress(BR.you, TOPS.pyjamas);
-  kid(BR.you, { pos: [-0.95, 0.19, -1.55], ry: 0, T: S.T, seated: true, lean: lerp(-1.3, 0, E.io2(sit)), face: night ? 'asleep' : sit > 0.6 ? 'happy' : 'sleepy', pose: sit > 0.6 ? 'stretch' : 'down' }, M[1] + up * 0.012);
+  // asleep: lying on top of the mattress, head on the pillow; awake: sitting up against the headboard, stretching
+  if (night) kid(BR.you, { pos: [-0.95, 0.62, -0.55], ry: 0, lean: -1.5, T: S.T, face: 'asleep', pose: 'down' }, M[1] + up * 0.012);
+  else kid(BR.you, { pos: [-0.95, 0.24, -1.6], ry: 0, T: S.T, seated: true, face: sit > 0.6 ? 'happy' : 'sleepy', pose: sit > 0.4 ? 'stretch' : 'down' }, M[1] + up * 0.012);
   BR.duvet.position.set(0, 0.62, 0.18);
   return C(S, { p: [0.65, 1.25, 0.9], p2: [0.5, 1.2, 0.75], l: [-0.9, 0.8, -1.4], f: 42, dof: [0.002, 0.004] });
 }, { trans: DISS(0.4), over: (ctx, S, t) => {
@@ -144,7 +146,7 @@ shot('o_promise', PROM, (S, t) => {
     return C(S, { p: [0.2, 1.15, 1.4], p2: [0.35, 1.05, 1.25], l: [1.6, 0.6, -0.4], f: 42, t0: ch, t1: dr, dof: [0.002, 0.005] });
   }
   PROM.use(HL); HL.mood('evening'); HL.setDoor(1); dress(HL.you, TOPS.xmas);
-  kid(HL.you, { pos: [0, 0, 0.32], ry: Math.PI, T: S.T, face: 'shocked', pose: POSE.wide, headYaw: Math.sin(S.T * 3) * 0.1 }, 1);
+  kid(HL.you, { pos: [0, 0, -0.1], ry: Math.PI, T: S.T, face: 'shocked', pose: POSE.wide, headYaw: Math.sin(S.T * 3) * 0.1 }, 1);
   return C(S, { p: [0.6, 1.2, -3.6], p2: [0.5, 1.25, -3.2], l: [0, 1.35, 0], f: 42, t0: dr, dof: [0.002, 0.004] });
 }, { trans: WHIP(1), over: (ctx, S, t) => {
   const ch = S.c('chair', 4.0), dr = S.c('door', 7.6);

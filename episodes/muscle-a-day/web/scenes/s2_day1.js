@@ -25,7 +25,7 @@ const LX = {};
 function xmasDay(S, o = {}) {
   dress(LV.you, TOPS.pyjamas);
   kid(LV.you, { pos: o.youPos || [-1.15, 0, -0.75], ry: o.youRy ?? 0.6, T: S.T, face: o.face || 'happy', pose: o.pose || 'hold', headYaw: o.yaw || 0 }, o.m ?? M[1]);
-  pose(LV.people.mum, { pos: [0.6, 0, 0.35], ry: -1.2, T: S.T, face: o.mumFace || 'happy', pose: 'relax', headYaw: o.mumYaw ?? -0.2 });
+  pose(LV.people.mum, { pos: [0.25, 0, -1.35], ry: 0.2, T: S.T, face: o.mumFace || 'happy', pose: 'relax', headYaw: o.mumYaw ?? -0.4 });
   pose(LV.people.nana, { pos: [1.0, 0.11, -0.55], ry: -1.57, T: S.T, seated: true, face: 'tender', pose: 'table', headYaw: -0.3 });
 }
 
@@ -59,10 +59,10 @@ shot('a_baby', LV, (S, t) => {
   const mo = S.c('more', 8.6);
   LX.basket.visible = true; LX.basket.position.set(-0.3, 0, 0.55); LX.basket.rotation.y = 0.3;
   pose(LX.baby, { pos: [-0.3 + Math.sin(0.3) * -0.05, 0.16, 0.55 + 0.08], ry: 0.3, lean: -1.42, T: S.T, face: (Math.floor(S.T / 3) % 3) ? 'asleep' : 'happy', pose: 'down' });
-  pose(LX.aunt, { pos: [0.35, 0, 0.9], ry: -1.9, T: S.T, face: 'tender', pose: 'beg', headPitch: -0.4 });
+  pose(LX.aunt, { pos: [0.2, 0, 0.05], ry: -0.8, T: S.T, face: 'tender', pose: 'beg', headPitch: -0.4 });
   xmasDay(S, { youPos: [-1.0, 0, 0.3], youRy: 1.0, face: t > mo ? 'smug' : 'happy', pose: 'relax', yaw: t > mo ? 0.6 : -0.3 });
-  pose(LV.people.mum, { pos: [0.2, 0, 0.0], ry: -2.6, T: S.T, face: 'tender', pose: 'relax', headPitch: -0.35 });
-  return C(S, { p: [1.0, 1.25, 2.8], p2: [0.75, 1.15, 2.45], l: [-0.35, 0.55, 0.45], f: 42, dof: [0.002, 0.004] });
+  pose(LV.people.mum, { pos: [0.85, 0, -0.55], ry: -0.81, T: S.T, face: 'tender', pose: 'relax', headPitch: -0.35 });
+  return C(S, { p: [0.5, 1.3, 2.9], p2: [0.4, 1.2, 2.55], l: [-0.35, 0.5, 0.45], f: 42, dof: [0.002, 0.004] });
 }, { trans: WHIP(1), over: (ctx, S, t) => {
   const mo = S.c('more', 8.6), ev = S.c('every', 11.0);
   if (t > 1.0 && t < mo) tag(ctx, 120, 210, 'Newborn baby', 'fact', tagIn(t, 1.0), { rot: -0.03 });
@@ -99,7 +99,7 @@ shot('a_fact', LV, (S, t) => {
 }, { trans: DISS(0.4), vig: 0.5, over: (ctx, S, t) => {
   const av = S.c('avg', 3.6), wh = S.c('whole', 7.6), wk = S.c('weeks', 9.6);
   darkBg(ctx, 0.5 * clamp(t / 0.4));
-  if (board(ctx, 760, 540, 1100, 760, (t - 0.1) / 0.5, { rot: -0.012 })) {
+  if (board(ctx, 700, 560, 1000, 740, (t - 0.1) / 0.5, { rot: -0.012 })) {
     // a stack of 111 papers growing
     const n = Math.floor(111 * E.out3(clamp((t - 0.4) / 2.0)));
     for (let i = 0; i < Math.min(n, 40); i++) { ctx.fillStyle = i % 2 ? '#fbf8f1' : '#efe9dc'; ctx.strokeStyle = 'rgba(42,29,20,0.4)'; ctx.lineWidth = 2; ctx.save(); ctx.translate(-300 + Math.sin(i * 1.7) * 6, 230 - i * 9); ctx.rotate(Math.sin(i * 2.3) * 0.03); rr(ctx, -120, -8, 240, 14, 3); ctx.fill(); ctx.stroke(); ctx.restore(); }
@@ -145,7 +145,7 @@ export function brakeDiagram(ctx, x, y, s, p, T, o = {}) {
   if (!o.gone) {
     const bx = -440, broken = o.broken || 0;
     ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(bx + 60, 60); ctx.lineTo(gx - 150, 40 + broken * 40); ctx.stroke();
-    ctx.fillStyle = AMBER; ctx.save(); ctx.translate(bx, 80); ctx.rotate(-broken * 0.4); rr(ctx, -60, -50, 120, 100, 14); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = AMBER; ctx.save(); ctx.translate(bx, 80); ctx.rotate(-broken * 0.4); rr(ctx, -78, -50, 156, 100, 14); ctx.fill(); ctx.stroke();
     label(ctx, 0, 12, 'BRAKE', 34, INK, 'center', 'Montserrat', 900); ctx.restore();
     if (o.name) label(ctx, bx + 10, 196 + 40, 'MYOSTATIN', 44, RED, 'center', 'Montserrat', 900);
   }
@@ -192,7 +192,7 @@ shot('a_boy', LV, (S, t) => {
     c.fillStyle = '#fffdf7'; c.beginPath(); c.arc(-132, -8, 6, 0, TAU); c.arc(-108, -8, 6, 0, TAU); c.fill();
     // chunky little legs
     c.fillStyle = '#f2e6d0'; for (const dy of [-18, 22]) { c.beginPath(); c.ellipse(140, 30 + dy, 52, 22, 0, 0, TAU); c.fill(); c.stroke(); }
-    label(c, 0, -190, 'Berlin, 2004', 66, RED, 'center', 'Caveat', 700);
+    label(c, 0, -190, 'A baby boy in Berlin', 66, RED, 'center', 'Caveat', 700);
     label(c, 0, -120, 'no working myostatin', 48, INK, 'center', 'Caveat', 700);
   }, '');
   if (t > tw) {
