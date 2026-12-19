@@ -150,7 +150,7 @@ sfx('pop', at('t_other', 'wages', 0.05), -28, { seed: 631 }); sfx('pop', at('t_o
 // ======================================================================= t_sort: shops tape their account number to the till. Pay for bread like paying back a friend. Slow. But it works.
 shot('t_sort', SH, (S, t) => {
   const fr = S.c('friend', 3.52), sl = S.c('slow', 6.53), wk = S.c('works', 7.34);
-  SHX.bare(0.85); SHX.cm.setState('declined');
+  SHX.bare(0.85); SHX.cm.setState('declined'); SHX.cm.glow.intensity = 0.08;
   ACC.visible = true; ACC.position.set(1.3, 1.02, -1.1); ACC.rotation.set(0, -Math.PI / 2 + 0.05, 0);
   pose(SHX.keeper, { pos: [2.3, 0, -1.1], ry: -Math.PI / 2, T: S.T, face: t > wk ? 'happy' : 'neutral', pose: t < 1.6 ? 'reach' : t > wk ? 'present' : 'table' });
   pose(SH.you, { pos: [0.9, 0, 0.1], ry: 2.58, T: S.T, face: t > wk ? 'happy' : t > sl ? 'neutral' : 'neutral', pose: t > fr - 0.3 ? 'phone' : 'relax', headPitch: t > fr && t < wk ? 0.3 : 0 });

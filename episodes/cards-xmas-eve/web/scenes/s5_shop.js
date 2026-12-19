@@ -128,7 +128,7 @@ const TINW = [WARD[0] + 0.15 * 1, 2.15, WARD[2] + 0.05];
 const SHADES = []; NR.scene.traverse(m => { if (m.isMesh && m.material && m.material.emissiveIntensity === 3.0 && m.geometry.type === 'CylinderGeometry') SHADES.push(m); });
 const dimLamp = (on) => SHADES.forEach(m => (m.material.emissiveIntensity = on ? 1.0 : 3.0));
 // a tin packed with bundles of notes (for the reveal), on the tin's top
-const FILL = new THREE.Group(); NR.tin.add(FILL); FILL.visible = false;
+export const FILL = new THREE.Group(); NR.tin.add(FILL); FILL.visible = false;
 { const band = new THREE.MeshStandardMaterial({ color: '#C9473A', roughness: 0.5 }), r = mulberry(77);
   for (let layer = 0; layer < 2; layer++) for (let row = 0; row < 4; row++) for (let col = 0; col < 2; col++) {
     if (layer === 1 && (row + col) % 2) continue;
