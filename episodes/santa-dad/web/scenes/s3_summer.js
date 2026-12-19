@@ -193,4 +193,4 @@ shot('l_hallo', SN, (S, t) => {
 } });
 for (let i = 0; i < 6; i++) sfx('footstep', at('l_hallo', null, 0.5 + i * 0.5), -36, { a: { surface: 'stone' }, seed: 431 + i });
 sfx('click', at('l_hallo', 'door', 0.0), -27, { a: { f: 900, d: 0.05, noise: 0.6 } }); sfx('whoosh', at('l_hallo', 'door', 0.1), -31, { a: { d: 0.6, lo: 300, hi: 900 } });
-sfx('applause', at('l_hallo', 'costume', 0.2), -33, { a: { dur: 1.6 } });
+sfx('applause', at('l_hallo', 'costume', 0.2), -33, { a: { d: 1.6 } });

@@ -271,8 +271,8 @@ shot('z_next', SN, (S, t) => {
   snowfall(ctx, S.T, 0.8);
   const ev = 1.9, dc = 3.6;
   if (t < ev + 0.3) { ctx.save(); ctx.globalAlpha = 1 - clamp((t - ev + 0.2) / 0.4);
-    tag(ctx, 380, 220, 'Next video: Wednesday', 'time', tagIn(t, 0.2), { rot: -0.04 });
-    tag(ctx, 380, 330, 'Christmas Eve', 'time', tagIn(t, 0.7), { rot: 0.03 }); ctx.restore(); }
+    tag(ctx, 290, 200, 'Coming Wednesday', 'time', tagIn(t, 0.2), { rot: -0.04 });
+    tag(ctx, 290, 310, 'Christmas Eve', 'time', tagIn(t, 0.7), { rot: 0.03 }); ctx.restore(); }
   if (t > ev) { darkBg(ctx, 0.5 * clamp((t - ev) / 0.4)); const r = mulberry(61), n = Math.floor(E.out2(clamp((t - ev) / 1.6)) * 30);
     for (let i = 0; i < 30; i++) { const x = 190 + (i % 10) * 172 + (r() - 0.5) * 30, y = 260 + Math.floor(i / 10) * 230 + (r() - 0.5) * 24; if (i >= n) continue; machine2d(ctx, x, y, 0.8, t > dc + i * 0.012, (t - ev - i * 0.05) / 0.3); } }
   if (t > dc) { grade(ctx, 'tension', clamp((t - dc) / 0.3) * 0.6); stamp(ctx, 960, 480, 'DECLINED', (t - dc - 0.2) / 0.35, '#ff5a4a', -0.06, 2.0); }
