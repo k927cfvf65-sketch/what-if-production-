@@ -79,7 +79,7 @@ shot('a_baby', LV, (S, t) => {
     if (t > ev) stamp(ctx, 1560, 860, 'EVERY DAY', (t - ev) / 0.5, RED, -0.1, 0.9);
   }
 } });
-sfx('coo', at('a_baby', null, 1.2), -32); sfx('whoosh', at('a_baby', 'more', -0.2), -24); sfx('pop', at('a_baby', 'more', 0.3), -26); sfx('pop', at('a_baby', 'more', 1.2), -24); sfx('stamp', at('a_baby', 'every', 0.2), -20);
+sfx('whoosh', at('a_baby', 'more', -0.2), -24); sfx('pop', at('a_baby', 'more', 0.3), -26); sfx('pop', at('a_baby', 'more', 1.2), -24); sfx('stamp', at('a_baby', 'every', 0.2), -20);
 
 // ======================================================================= a_fact: Scientists once pooled more than a hundred weight-training studies... about one and a half kilos of muscle... over the whole study. Weeks, or months, of lifting.
 export function lifter(ctx, x, y, s, T, up = 1) {

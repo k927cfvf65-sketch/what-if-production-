@@ -142,7 +142,7 @@ shot('d_doctor', DR, (S, t) => {
     tag(ctx, 1150, 300, 'The back of your heel', 'problem', tagIn(t, hl + 0.3), { rot: 0.03 });
   }
 } });
-sfx('tape', at('d_doctor', null, 0.4), -26); sfx('tape', at('d_doctor', 'again', 0.0), -26); sfx('hmm', at('d_doctor', 'frown', 0.1), -34); sfx('ache', at('d_doctor', 'heel', 0.3), -26);
+sfx('tape', at('d_doctor', null, 0.4), -26); sfx('tape', at('d_doctor', 'again', 0.0), -26); sfx('thunk', at('d_doctor', 'heel', 0.3), -28);
 
 // ======================================================================= d_tendon: Tendons are the tough cords that tie your muscles to your bones. And tendons adapt much more slowly than muscle.
 export function legDiagram(ctx, x, y, s, p, T, o = {}) {

@@ -648,3 +648,238 @@ def keytap(seed=50):
     t = t_(0.05)
     x = hp(r.standard_normal(t.size), 1800) * np.exp(-t / 0.003) * 0.6 + np.sin(2 * np.pi * r.uniform(280, 360) * t) * np.exp(-t / 0.008) * 0.4
     return x * 0.35
+
+
+# ---------------------------------------------------------------- foley for "a pound of muscle every day" (house, school, pool)
+def _norm(x, peak=0.7):
+    m = np.abs(x).max()
+    return x / m * peak if m > 0 else x
+
+
+def _wander(n, r, f=6.0):
+    """slow random wander in -1..1 (low-passed noise)"""
+    w = lp(r.standard_normal(n), f, 1)
+    return w / (np.abs(w).max() + 1e-9)
+
+
+def creak(f=160, d=0.7, seed=60):
+    """Wooden creak (stairs, bed, chair, a door frame): a stick-slip pulse train whose rate wanders, through wood resonances."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    fr = f * (1 + 0.28 * _wander(n, r, 5) + 0.15 * np.sin(2 * np.pi * r.uniform(1.0, 2.2) * t))
+    ph = np.cumsum(np.maximum(fr, 20)) / SR
+    x = (np.diff(np.floor(ph), prepend=0) > 0).astype(float) * (0.55 + 0.45 * r.random(n))
+    y = bp(x, 250, 2400, 2) + 0.8 * bp(x, f * 3.1, f * 3.6, 2) + 0.5 * bp(x, f * 7.2, f * 8.0, 2)
+    e = np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.5
+    return _norm(y * e, 0.7)
+
+
+def bend(d=1.2, seed=61):
+    """Metal bar bending: a low groaning creak with a little ring."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    g = creak(f=70, d=d, seed=seed)
+    ring = sum(np.sin(2 * np.pi * fq * t + r.uniform(0, 6)) * a for fq, a in ((310, 0.5), (497, 0.3), (861, 0.2))) * np.exp(-t / 0.5)
+    return _norm(g + 0.25 * ring * np.minimum(1, t / 0.05), 0.7)
+
+
+def stretch(d=0.6, seed=62):
+    """Fabric under strain: a grainy band of noise sliding upwards."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    x = r.standard_normal(n) * (0.4 + 0.6 * (r.random(n) < 0.08))
+    lo = bp(x, 600, 1400); hi = bp(x, 1800, 4200)
+    k = np.clip(t / d, 0, 1)
+    y = lo * (1 - k) + hi * k
+    e = np.minimum(1, t / 0.12) * np.exp(-np.maximum(0, t - d * 0.7) / 0.08)
+    return _norm(y * e, 0.55)
+
+
+def rip(d=0.45, seed=63):
+    """Fabric tearing: a dense burst of small crackles, bright, quick."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    dens = np.clip(1 - t / d, 0, 1) ** 0.5 * 0.35
+    x = (r.random(n) < dens).astype(float) * r.standard_normal(n)
+    y = bp(x, 900, 7000, 2) + 0.3 * bp(r.standard_normal(n), 1500, 5000) * dens
+    e = np.minimum(1, t / 0.01) * np.exp(-t / (d * 0.6))
+    return _norm(y * e, 0.8)
+
+
+def hiss(d=1.6, seed=64):
+    """A gas-lift chair sinking: a steady airy hiss that tails away."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    y = bp(r.standard_normal(n), 2500, 9000, 2)
+    e = np.minimum(1, t / 0.05) * np.clip(1 - (t / d) ** 2, 0, 1)
+    return _norm(y * e, 0.45)
+
+
+def _bubble(r, f0=None, d=0.06):
+    t = t_(d); f0 = f0 or r.uniform(350, 1400)
+    f = f0 * (1 + 2.5 * t / d)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / (d / 3))
+
+
+def bubbles(d=2.0, seed=65, density=9.0):
+    """Underwater bubbles rising: small upward-chirping blips."""
+    r = rng(seed); n = secs(d); y = np.zeros(n)
+    for _ in range(int(d * density)):
+        b = _bubble(r); i = int(r.uniform(0, max(1, n - b.size)))
+        y[i:i + b.size] += b * r.uniform(0.3, 1.0)
+    return _norm(y, 0.5)
+
+
+def water(d=1.5, seed=66):
+    """Water pouring into a tank: a low gurgle plus bubbles."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    base = lp(r.standard_normal(n), 700) * (0.6 + 0.4 * _wander(n, r, 9))
+    y = base + 0.8 * bubbles(d, seed + 1, 18)[:n]
+    e = np.minimum(1, t / 0.08) * np.exp(-np.maximum(0, t - d * 0.75) / 0.15)
+    return _norm(y * e, 0.55)
+
+
+def underwater(d=8.0, seed=67):
+    """Under the water: a muffled low wash with now and then a few bubbles."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    y = lp(pink(n, r), 380) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.23 * t + 1.0))
+    y = y / (np.abs(y).max() + 1e-9) + 0.4 * bubbles(d, seed + 3, 3)[:n]
+    return _norm(fade(y, 0.4, 0.6), 0.5)
+
+
+def splash(seed=68):
+    """Jumping into a pool: a broadband crash, then droplets."""
+    r = rng(seed); d = 1.1; n = secs(d); t = np.arange(n) / SR
+    crash = (bp(r.standard_normal(n), 300, 6000) * np.exp(-t / 0.18) + lp(r.standard_normal(n), 500) * np.exp(-t / 0.35))
+    drops = np.zeros(n)
+    for _ in range(14):
+        b = _bubble(r, r.uniform(900, 2400), 0.03); i = int(r.uniform(0.15, 0.95) * n)
+        drops[i:i + b.size] += b[:n - i] * r.uniform(0.2, 0.6)
+    return _norm(crash * np.minimum(1, t / 0.006) + 0.5 * drops, 0.85)
+
+
+def rumble(seed=69, d=1.3):
+    """A hungry tummy: a low gurgle with a couple of squeaky upward slides."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    g = bp(r.standard_normal(n), 60, 260) * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * r.uniform(3, 6) * t)))
+    sq = np.zeros(n)
+    for _ in range(2):
+        dd = r.uniform(0.18, 0.3); tt = t_(dd); f = r.uniform(140, 200) * (1 + 1.6 * tt / dd)
+        s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / dd) ** 2; i = int(r.uniform(0.1, 0.6) * n)
+        sq[i:i + s.size] += s[:n - i] * 0.35
+    e = np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.7
+    return _norm((g + sq) * e, 0.65)
+
+
+def knit(d=2.0, seed=70):
+    """Knitting needles: light clicks, about six a second, alternating pitch."""
+    r = rng(seed); n = secs(d); y = np.zeros(n); k = 0; tt = 0.05
+    while tt < d - 0.05:
+        c = click(f=3200 if k % 2 else 2600, d=0.012, seed=seed + k, noise=0.3) * r.uniform(0.4, 0.8)
+        i = secs(tt); y[i:i + c.size] += c[:n - i]; tt += r.uniform(0.12, 0.2); k += 1
+    return _norm(y, 0.4)
+
+
+def whistle(seed=71, d=0.7):
+    """A PE teacher's whistle: a bright tone with a pea trill, two short blasts."""
+    r = rng(seed); y = np.zeros(secs(d * 2 + 0.15))
+    for j, dd in enumerate((d * 0.45, d)):
+        t = t_(dd); f = 2900 + 40 * np.sin(2 * np.pi * 5 * t)
+        tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.65 + 0.35 * np.sin(2 * np.pi * 32 * t))
+        tone += 0.15 * bp(r.standard_normal(t.size), 2500, 4000)
+        tone *= np.minimum(1, t / 0.01) * np.clip((dd - t) / 0.03, 0, 1)
+        i = secs(0 if j == 0 else d * 0.45 + 0.12); y[i:i + tone.size] += tone
+    return _norm(y, 0.6)
+
+
+def spring(seed=72):
+    """A cartoon boing (the scales' needle swinging up)."""
+    t = t_(0.6); f = 180 * (1 + 0.35 * np.sin(2 * np.pi * 14 * t) * np.exp(-t / 0.25)) * (1 + 0.6 * t)
+    return _norm(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.22) * np.minimum(1, t / 0.004), 0.6)
+
+
+def snore(d=2.6, seed=73):
+    """A gentle snore: a breath in with a soft flutter, a breath out."""
+    r = rng(seed); n = secs(d); t = np.arange(n) / SR
+    k = (t % (d / 1.0)) / d
+    fl = 1 + 0.6 * np.sin(2 * np.pi * 34 * t)
+    inn = bp(r.standard_normal(n), 120, 900) * fl * np.sin(np.pi * np.clip(k / 0.55, 0, 1)) ** 2
+    out = bp(r.standard_normal(n), 300, 1600) * 0.35 * np.sin(np.pi * np.clip((k - 0.6) / 0.35, 0, 1)) ** 2
+    return _norm(inn + out, 0.5)
+
+
+def heartbeat(seed=74):
+    """Lub-dub."""
+    a = thump(f0=62, f1=40, d=0.16, seed=seed, click_amt=0.05); b = thump(f0=70, f1=44, d=0.13, seed=seed + 1, click_amt=0.05) * 0.7
+    y = np.zeros(secs(0.5)); y[:a.size] += a; i = secs(0.17); y[i:i + b.size] += b
+    return _norm(lp(y, 300), 0.8)
+
+
+def moo(seed=75):
+    """A cow: a buzzy low call through an 'oo' formant, falling a little."""
+    r = rng(seed); d = 1.3; t = t_(d)
+    f = 132 * (1 - 0.12 * t / d) * (1 + 0.01 * np.sin(2 * np.pi * 5.5 * t))
+    ph = np.cumsum(f) / SR; saw = 2 * (ph % 1) - 1
+    y = bp(saw, 200, 420, 2) + 0.6 * bp(saw, 600, 900, 2) + 0.05 * bp(r.standard_normal(t.size), 300, 2000)
+    e = np.minimum(1, t / 0.15) * np.clip((d - t) / 0.35, 0, 1)
+    return _norm(y * e, 0.6)
+
+
+def clink(seed=76):
+    """Plates and cutlery: a short bright inharmonic ting."""
+    r = rng(seed); t = t_(0.35); f0 = r.uniform(2300, 3000)
+    y = sum(np.sin(2 * np.pi * f0 * m * t + r.uniform(0, 6)) * a * np.exp(-t / dd) for m, a, dd in ((1, 1, 0.12), (1.62, 0.6, 0.08), (2.37, 0.4, 0.05)))
+    return _norm(y * np.minimum(1, t / 0.002), 0.45)
+
+
+def clank(seed=77):
+    """Gym weights: a dull metal knock."""
+    r = rng(seed); t = t_(0.5)
+    y = sum(np.sin(2 * np.pi * f * t + r.uniform(0, 6)) * a * np.exp(-t / dd) for f, a, dd in ((240, 1, 0.2), (387, 0.6, 0.14), (655, 0.4, 0.08), (1210, 0.2, 0.05)))
+    th = np.zeros(t.size); k = thump(f0=90, f1=50, d=0.2, seed=seed)[:t.size]; th[:k.size] = k
+    return _norm(y * np.minimum(1, t / 0.002) + 0.5 * th, 0.7)
+
+
+def chew(d=4.0, seed=78):
+    """Someone eating: soft crunches and chews, a few a second."""
+    r = rng(seed); n = secs(d); y = np.zeros(n); tt = 0.1
+    while tt < d - 0.2:
+        dd = r.uniform(0.06, 0.12); b = bp(r.standard_normal(secs(dd)), 400, 2600) * env(secs(dd), 0.005, dd / 3)
+        i = secs(tt); y[i:i + b.size] += b[:n - i] * r.uniform(0.3, 1.0); tt += r.uniform(0.22, 0.38)
+    return _norm(y, 0.35)
+
+
+def ring(seed=79, n=2):
+    """A UK phone ringing at the other end: two-tone bursts (400+450 Hz)."""
+    y = np.zeros(secs(n * 3.0))
+    for k in range(n):
+        for j in range(2):
+            t = t_(0.4); b = (np.sin(2 * np.pi * 400 * t) + np.sin(2 * np.pi * 450 * t)) * 0.5 * np.minimum(1, t / 0.01) * np.clip((0.4 - t) / 0.01, 0, 1)
+            i = secs(k * 3.0 + j * 0.6); y[i:i + b.size] += b
+    return _norm(bp(y, 300, 3400), 0.35)
+
+
+def dial(seed=80, n=6):
+    """Dialling a number: short dual tones."""
+    r = rng(seed); lo = (697, 770, 852, 941); hi = (1209, 1336, 1477)
+    y = np.zeros(secs(n * 0.16 + 0.2))
+    for k in range(n):
+        t = t_(0.09); b = (np.sin(2 * np.pi * lo[r.integers(4)] * t) + np.sin(2 * np.pi * hi[r.integers(3)] * t)) * 0.5
+        i = secs(k * 0.16); y[i:i + b.size] += b * np.minimum(1, t / 0.005)
+    return _norm(y, 0.3)
+
+
+def poof(seed=81):
+    """A soft puff of smoke."""
+    r = rng(seed); t = t_(0.5)
+    return _norm(lp(r.standard_normal(t.size), 1800) * np.minimum(1, t / 0.01) * np.exp(-t / 0.12) + 0.5 * whoosh(0.5, 200, 1500, seed=seed)[:t.size], 0.6)
+
+
+def gun(seed=82):
+    """A starter's pistol, kept soft: a sharp crack with a short tail."""
+    r = rng(seed); t = t_(0.6)
+    y = hp(r.standard_normal(t.size), 800) * np.exp(-t / 0.02) + lp(r.standard_normal(t.size), 1200) * np.exp(-t / 0.15) * 0.4
+    return _norm(y * np.minimum(1, t / 0.0008), 0.7)
+
+
+def run(d=4.0, seed=83):
+    """Little cartoon running feet: quick light taps."""
+    r = rng(seed); n = secs(d); y = np.zeros(n); tt = 0.0; k = 0
+    while tt < d - 0.1:
+        s = footstep('wood', seed=seed + k) * r.uniform(0.4, 0.8); i = secs(tt); y[i:i + s.size] += s[:n - i]; tt += 0.14; k += 1
+    return _norm(y, 0.4)
