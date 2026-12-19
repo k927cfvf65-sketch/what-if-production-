@@ -732,7 +732,7 @@ window.OVERLAY = function (ctx, T) {
   if (PL && (!PL.show || PL.show.some(([a, b]) => T >= a && T <= b))) {
     let cur = PL.keys[0], prev = null;
     for (const k of PL.keys) if (T >= k.t) { prev = cur; cur = k; }
-    const fp = prev && prev !== cur ? clamp((T - cur.t) / 0.45) : 1;
+    const fp = prev && prev !== cur ? Math.min(3, Math.max(0, (T - cur.t) / 0.45)) : 3;  // runs past 1 so long words finish flipping
     const app = PL.show ? Math.min(...PL.show.filter(([a, b]) => T >= a && T <= b).map(([a, b]) => Math.min((T - a) / 0.35, (b - T) / 0.25))) : 1;
     plate(ctx, PL.x ?? W - 46, PL.y ?? 40, PL.labels.map((l, i) => ({ label: l, value: cur.vals[i] })), prev ? prev.vals : null, fp, clamp(app));
   }

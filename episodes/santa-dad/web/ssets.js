@@ -45,7 +45,7 @@ export function santaDad() {
   // small reading glasses (on the end of the nose), a summer cap and sunglasses
   const gm = new THREE.MeshStandardMaterial({ color: '#d8b36a', roughness: 0.3, metalness: 0.9 });
   P.reading = new THREE.Group(); P.headG.add(P.reading);
-  for (const sx of [-1, 1]) { const rim = new THREE.Mesh(new THREE.TorusGeometry(0.036, 0.006, 8, 24), gm); rim.position.set(sx * 0.052, -0.085, R * 1.0); rim.rotation.y = sx * 0.3; P.reading.add(rim); }
+  for (const sx of [-1, 1]) { const rim = new THREE.Mesh(new THREE.TorusGeometry(0.036, 0.006, 8, 24), gm); rim.position.set(sx * 0.06, -0.035, R * 1.0); rim.rotation.y = sx * 0.3; P.reading.add(rim); }
   P.cap = new THREE.Group(); P.headG.add(P.cap);
   { const cm = mat('#4F86C6', 0.7); const c = shadowy(new THREE.Mesh(new THREE.SphereGeometry(R * 1.05, 32, 16, 0, TAU, 0, 1.25), cm)); c.rotation.x = 0.1; P.cap.add(c); const pk = box(R * 1.1, 0.02, R * 0.85, cm, 0.01); pk.position.set(0, R * 0.42, R * 1.05); pk.rotation.x = -0.25; P.cap.add(pk); }
   P.shades = new THREE.Group(); P.headG.add(P.shades);

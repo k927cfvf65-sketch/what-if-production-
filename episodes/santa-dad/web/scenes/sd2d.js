@@ -53,6 +53,8 @@ export const DOO = {
     c.fillStyle = '#e8c08a'; c.beginPath(); c.arc(0, 0, 0.24 * s, 0, TAU); c.fill(); c.fillStyle = '#f6efe2'; c.beginPath(); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU - Math.PI / 2, r = (i % 2 ? 0.05 : 0.13) * s; c.lineTo(Math.cos(a) * r, Math.sin(a) * r); } c.closePath(); c.fill(); },
   house(c, s, lit = 1) { c.fillStyle = '#c9a27a'; c.strokeStyle = INK; c.lineWidth = s * 0.05; c.beginPath(); c.moveTo(-0.3 * s, 0.32 * s); c.lineTo(-0.3 * s, -0.04 * s); c.lineTo(0, -0.32 * s); c.lineTo(0.3 * s, -0.04 * s); c.lineTo(0.3 * s, 0.32 * s); c.closePath(); c.fill(); c.stroke();
     c.fillStyle = lit ? '#ffd27a' : '#6a7a8a'; c.fillRect(-0.18 * s, 0.02 * s, 0.13 * s, 0.13 * s); c.fillRect(0.05 * s, 0.02 * s, 0.13 * s, 0.13 * s); },
+  kid(c, s, lit, i = 0) { const cols = ['#C9473A', '#4F86C6', '#E0A93A', '#4E9A62', '#7a5aa8']; c.fillStyle = cols[i % 5]; c.beginPath(); c.ellipse(0, 0.18 * s, 0.2 * s, 0.22 * s, 0, 0, TAU); c.fill(); c.fillStyle = '#1a1614'; c.beginPath(); c.arc(0, -0.17 * s, 0.17 * s, 0, TAU); c.fill(); },
+  phone(c, s) { c.fillStyle = '#2a2a2e'; c.beginPath(); c.moveTo(-0.3 * s, 0.25 * s); c.lineTo(-0.22 * s, -0.05 * s); c.lineTo(0.22 * s, -0.05 * s); c.lineTo(0.3 * s, 0.25 * s); c.closePath(); c.fill(); c.beginPath(); c.ellipse(0, -0.15 * s, 0.36 * s, 0.1 * s, 0, 0, TAU); c.fill(); c.fillStyle = '#e9e2d0'; c.beginPath(); c.arc(0, 0.1 * s, 0.1 * s, 0, TAU); c.fill(); },
   heart(c, s) { c.fillStyle = RED; c.beginPath(); c.moveTo(0, 0.3 * s); c.bezierCurveTo(-0.5 * s, -0.05 * s, -0.25 * s, -0.42 * s, 0, -0.18 * s); c.bezierCurveTo(0.25 * s, -0.42 * s, 0.5 * s, -0.05 * s, 0, 0.3 * s); c.fill(); },
 };
 // a child's letter card with a doodle and a line of writing; tick 0..1
@@ -255,7 +257,7 @@ export function counter(ctx, x, y, val, k, p, o = {}) {
 // a field of tiny icons that fills in (k 0..1): n icons in a grid inside a box
 export function iconField(ctx, x, y, w, h, n, k, doo, o = {}) {
   const cols = Math.ceil(Math.sqrt(n * w / h)), rows = Math.ceil(n / cols), cw = w / cols, ch = h / rows, m = Math.floor(n * clamp(k)), r = mulberry(o.seed || 3);
-  for (let i = 0; i < n; i++) { const c = i % cols, rr_ = Math.floor(i / cols); const jit = r(); if (i >= m) continue; ctx.save(); ctx.translate(x - w / 2 + (c + 0.5) * cw, y - h / 2 + (rr_ + 0.5) * ch); const s = Math.min(cw, ch) * 0.9 * (o.s || 1) * E.outBack(clamp((k * n - i) / 6)); ctx.rotate((jit - 0.5) * 0.3); DOO[doo](ctx, s, 1); ctx.restore(); }
+  for (let i = 0; i < n; i++) { const c = i % cols, rr_ = Math.floor(i / cols); const jit = r(); if (i >= m) continue; ctx.save(); ctx.translate(x - w / 2 + (c + 0.5) * cw, y - h / 2 + (rr_ + 0.5) * ch); const s = Math.min(cw, ch) * 0.9 * (o.s || 1) * E.outBack(clamp((k * n - i) / 6)); ctx.rotate((jit - 0.5) * 0.3); DOO[doo](ctx, s, 1, i); ctx.restore(); }
 }
 // a thermometer with a temperature (for 30 degrees) and a sun
 export function hotDay(ctx, x, y, p, T) {

@@ -100,7 +100,7 @@ export const LVX = {};
 }
 const youPJ = SS.youPJ(), dadLV = SS.santaDad();
 augment(LV, { dad: dadLV, kid: youPJ }, [LVX.blanket, LVX.plate, LVX.dadGift, LVX.wrap, LVX.tape, LVX.letters, ...LVX.sacks, LVX.list]);
-LV.after = () => { LV.desk.visible = false; LV.laptop.visible = false; LV.chart.visible = false; LVX.embers.intensity = 0; LVX.treat.visible = true; LVX.pie.visible = true; dadLV.setOutfit('suit'); dadLV.hat.visible = true; LVX.chair.visible = true; };
+LV.after = () => { dadLV.reading.visible = false; LV.desk.visible = false; LV.laptop.visible = false; LV.chart.visible = false; LVX.embers.intensity = 0; LVX.treat.visible = true; LVX.pie.visible = true; dadLV.setOutfit('suit'); dadLV.hat.visible = true; LVX.chair.visible = true; };
 // Dad stuck in the chimney: only his legs and boots hang out of the opening. w = how hard he wriggles (0..1)
 export function chimneyDad(T, w = 1, drop = 0) {
   const P = LV.dad; P.root.visible = true; P.root.scale.setScalar(P.baseScale);
@@ -112,7 +112,7 @@ export function chimneyDad(T, w = 1, drop = 0) {
 // ================================================================ BEDROOM: Dad asleep for nine days (scaled to fit the bed)
 export const BED = { x: -0.95, z: -1.35 };
 const dadBR = SS.santaDad(); augment(BR, { dad: dadBR });
-BR.after = () => { dadBR.setOutfit('pyjamas'); };
+BR.after = () => { dadBR.setOutfit('pyjamas'); BR.duvet.scale.set(1, 1, 1); };
 export const calendarCard = new THREE.Group();
 
 // ================================================================ KITCHEN: Dad at the table, letters, breakfasts, tea, glasses, notebook, flask
@@ -126,6 +126,7 @@ export const KIX = {};
   KIX.letter = card('letter_easy', [['Dear Santa,', 40, 0.18], ['please can I have', 34, 0.42], ['a bike', 46, 0.66], ['from Amy  x', 32, 0.88]], 0.21, 0.29, { bg: '#fbf8f1', ink: '#2a3a8a', w: 300, h: 420 }); sc.add(KIX.letter);
   KIX.letterHard = card('letter_hard', [['Dear Santa,', 40, 0.16], ['please can my', 36, 0.38], ['grandad get', 36, 0.56], ['better', 44, 0.74], ['love Mia', 32, 0.9]], 0.21, 0.29, { bg: '#fbf8f1', ink: '#2a3a8a', w: 300, h: 420 }); sc.add(KIX.letterHard);
   KIX.note = CP.notebook({ col: '#2a2a2e' }); sc.add(KIX.note);
+  KIX.note.setPage('names', (x, w, h) => { x.fillStyle = '#2a3a6a'; x.font = '700 34px Caveat'; ['Amy - nice', 'Josh - nice', 'Leo - hmm', 'Sam - nice', 'Mia - nice', 'You - homework?'].forEach((t, i) => x.fillText(t, i < 3 ? 24 : w / 2 + 20, 56 + (i % 3) * 68)); });
   KIX.pen = penMesh(); sc.add(KIX.pen);
   KIX.flask = new THREE.Group(); KIX.flask.add(at(shadowy(cyl(0.05, 0.05, 0.28, mat('#4E9A62', 0.4), 18)), 0, 0.14, 0)); KIX.flask.add(at(cyl(0.052, 0.052, 0.06, mat('#c9ccd1', 0.25, { metalness: 0.8 }), 18), 0, 0.31, 0)); sc.add(KIX.flask);
   KIX.sarnies = new THREE.Group(); for (let i = 0; i < 3; i++) { const s = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.035, 3), mat(i % 2 ? '#e9d3a8' : '#f1e2c0', 0.85)); s.rotation.y = i * 0.3; s.position.set(i * 0.05, 0.02 + i * 0.036, 0); KIX.sarnies.add(s); } sc.add(KIX.sarnies);
@@ -135,7 +136,7 @@ export const KIX = {};
 }
 const dadKI = SS.santaDad();
 augment(KI, { dad: dadKI }, [KIX.letters, KIX.plates, KIX.tea, KIX.letter, KIX.letterHard, KIX.note, KIX.pen, KIX.flask, KIX.sarnies, KIX.scales, KIX.pies]);
-KI.after = () => { dadKI.setOutfit('jumper'); };
+KI.after = () => { dadKI.setOutfit('jumper'); dadKI.reading.visible = false; KIX.pies.children[0].position.set(-0.1, 0.012, 0); KIX.letters.scale.setScalar(1); };
 
 // ================================================================ CLASSROOM: parents' evening (Dad and you at the teacher's desk) and the 'not real' moment
 const dadCL = SS.santaDad(); augment(CL, { dad: dadCL });
@@ -168,7 +169,7 @@ export const FIX = { eggs: [0, 1, 2].map(() => { const g = new THREE.Group(); co
 FI.extras.push(...FIX.eggs);
 
 // ================================================================ GARDEN, POLE, TOWN have their own cast (ssets.js)
-for (const set of [GD, NP]) { for (const P of Object.values(set.people)) P.baseScale = P.root.scale.x; }
+for (const set of [GD, NP, TW]) { for (const P of Object.values(set.people)) P.baseScale = P.root.scale.x; }
 
 // ---------------------------------------------------------------- screen helpers
 export const headTop = (P, up = 0.36) => toScreen(worldOf(P.headG, [0, up, 0]));
