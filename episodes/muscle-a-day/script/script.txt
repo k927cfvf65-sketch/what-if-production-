@@ -1,0 +1,130 @@
+# Marked narration script — What If You Gained a Pound of Muscle Every Day? (Fri 25 Dec 2026, Pillar A)
+# Words must match the narration take exactly (same words, same order).
+# [shot_id] starts a shot · <cue> marks a word inside a shot · |n| inserts n s of silence
+# {SHOWN|spoken words} shows SHOWN in the captions while the spoken words are aligned to the take.
+# ^tag is a Fish Audio s3-pro delivery tag ([calm] [curious] [matter-of-fact] [thoughtful] [quietly] [pause] [emphasis]);
+#   make_paste.py turns it into [tag] for the paste file. It is not a word and is not aligned.
+# #/ marks a paragraph break in the paste file.
+# VOICE: one narrator for everything (Fish Audio, recorded by the owner). No character clips.
+# Picks up from the end of Wednesday's episode ("And on Friday... you wake up with an extra pound of muscle.").
+# Goes out on Christmas Day, so the story starts on Christmas morning (day 1) and ends a year later, on Christmas Eve (day 365).
+# Cast: YOU (same kid: red hoodie; starts the year at about six stone) · MUM · NANA JUNE (sage cardigan, round glasses,
+#   white bun; knits) · the doctor · the PE teacher · neighbours (extras).
+# Stage plates (the DAY plate, top right, with a weight counter under it): DAY 1 · DAY 7 · DAY 30 · DAY 100 · DAY 180 · DAY 365
+# Sets: the house (bedroom, kitchen, living room, stairs, the front door), the street in snow, the school gym, the doctor's room,
+#   the shopping centre lift, a farm field (the cattle), a hospital nursery (the 2004 case, drawn simply).
+# Recurring motifs: the bathroom scales, Nana's knitting (each jumper bigger than the last), the front door.
+# Theme line: muscle is the fast part of you. Everything that has to hold it together is slow.
+# == COLD OPEN (matches the thumbnail: the kid, huge, wedged in the front doorway in a Christmas jumper, snow outside)
+[o_wake] Christmas morning. <stairs> You come downstairs in your new Christmas pyjamas... <tight> and they're already tight.
+#/
+[o_scale] ^matter-of-fact Everyone puts on a pound at Christmas. <yours> ^emphasis Yours is muscle.
+#/
+[o_again] And tomorrow morning, <another> you'll wake up with another one. <after> And the morning after that.
+[o_rule] One more pound of muscle, every single day, for a whole year. <gym> No gym. <shakes> No protein shakes. <happens> It just happens.
+#/
+[o_catch] It sounds like a superpower. ^thoughtful <race> It's actually a race... <rest> between your muscles and every other part of you that has to keep up.
+#/
+[o_promise] By the end of January, your school blazer won't go on. <chair> By summer, your chair gives up... ^pause <door> and by next Christmas, you won't fit through your own front door.
+#/
+[o_start] So... <what> what breaks first? <here> Let's start right here. <day1> Day one.
+# == DAY 1 · CHRISTMAS DAY
+#/
+[a_label] ^calm A pound of muscle is about the size of a small bottle of water. <spread> Spread over your whole body, nobody even notices.
+#/
+[a_baby] ^curious Even a newborn baby, the fastest-growing person in any house, only puts on about a hundred and fifty to two hundred grams a week. <more> You're putting on more than twice that... <every> every single day.
+#/
+[a_fact] ^matter-of-fact Scientists once pooled more than a hundred weight-training studies. <avg> On average, the men in them gained about one and a half kilos of muscle... <whole> over the whole study. <weeks> Weeks, or months, of lifting.
+[a_you] That's about three pounds. <sunday> You'll have it by Sunday.
+#/
+[a_brake] ^curious So why can't anyone else do this? <brake> Because your body has a brake on muscle. <name> A protein called myostatin.
+#/
+[a_cattle] Some cattle are born with a broken version of that brake. <double> They grow so much muscle that farmers call them double-muscled.
+[a_boy] And in {2004|two thousand and four}, doctors in Berlin described a baby boy born with no working myostatin at all. <twice> His muscles were about twice the usual size.
+#/
+[a_story] ^quietly In this story, your brake hasn't just broken. <gone> It's gone.
+# == DAY 7 · NEW YEAR'S EVE
+#/
+[b_label] Day seven. New Year's Eve. <half> You've put on half a stone.
+[b_hoodie] Your favourite hoodie splits down the back during the countdown. <nana> Nana June says she'll knit you a new jumper. <bigger> A bigger one.
+#/
+[b_hungry] And you are hungry. ^emphasis Properly hungry.
+#/
+[b_fact] ^matter-of-fact Muscle is about three-quarters water and one-fifth protein. <protein> So every pound you grow needs about ninety grams of protein. <ri> That's nearly twice what an adult is meant to eat in a whole day... <top> on top of everything else you eat.
+#/
+[b_cal] And building it takes energy. <nobody> Nobody knows the exact number, <est> but the best estimates come out somewhere around fifteen hundred to two thousand calories for every new pound.
+[b_meals] So you eat breakfast, lunch and dinner... <again> and then all three again.
+#/
+[b_shop] ^pause Mum does the big shop on New Year's Day. <gone> By the second of January, it's gone.
+# == DAY 30
+#/
+[c_label] Day thirty. <stone> More than two stone of new muscle.
+[c_blazer] At school, your blazer won't go over your shoulders any more. <shoes> Your shoes still fit. <only> They're the only thing that does.
+#/
+[c_strong] But you are strong. <bags> You carry the whole week's shopping home in one trip. <jars> You open every jar in the house. <pe> In PE, the teacher asks you to stop doing pull-ups... <bar> because the bar is bending.
+[c_creak] Your bed creaks when you roll over. <stairs> The stairs creak when you come down them. <house> The whole house has started to creak.
+#/
+[c_knees] ^thoughtful And here's the first little warning. <study> When researchers measured people's knees as they walked, <four> they found that every pound of body weight adds about four pounds of force on the knee... <step> with every step.
+[c_thirty] You've added thirty pounds. <120> That's about a hundred and twenty extra pounds of force going through your knees, every time you put a foot down.
+#/
+[c_fine] For now, your knees cope. <young> You're young. <tough> Knees are tough.
+# == DAY 100
+#/
+[d_label] Day one hundred. <april> Early April.
+[d_weight] You started the year at about six stone. <now> Now you weigh about the same as the average grown man in England.
+[d_share] ^matter-of-fact Most adults are about forty percent muscle. <three> You're now nearly three-quarters muscle.
+#/
+[d_burn] ^matter-of-fact And all that muscle has to be kept alive. <rest> Even sitting still, a kilo of muscle burns about thirteen calories a day. <nothing> That sounds like nothing...
+[d_hundred] but a hundred pounds of it burns about six hundred calories a day... <sofa> just lying on the sofa.
+[d_heart] Your heart is a muscle too, <not> but it isn't the one that's growing. <pump> It just has to push blood around every new pound.
+#/
+[d_doctor] The doctor measures you, <frown> frowns, <again> and measures you again. <heel> Then she asks about the ache in the back of your heel.
+#/
+[d_tendon] ^thoughtful Tendons are the tough cords that tie your muscles to your bones. <slow> And tendons adapt much more slowly than muscle.
+[d_teens] Scientists have measured this in teenage athletes. <ahead> Their muscles got stronger faster than their tendons... <strain> so the tendons were taking more and more of the strain.
+#/
+[d_yours] ^quietly Your muscles are a hundred days ahead. <catch> Your tendons are still trying to catch up.
+# == DAY 180
+#/
+[e_label] Day one hundred and eighty. <summer> Midsummer.
+[e_size] You've gained nearly thirteen stone. <wool> Nana June's new jumper took four balls of wool... <sleeve> for one sleeve.
+#/
+[e_chair] ^pause And something finally breaks. <chair> Your desk chair. <tested> Office chairs in Europe are tested for people up to a hundred and ten kilos. <past> You're past that.
+[e_sink] It doesn't snap. <slow> It just slowly sinks... <floor> until you're sitting on the floor.
+#/
+[e_lift] At the shopping centre, the lift sign assumes every person weighs seventy-five kilos. <half> So as far as the lift is concerned... <people> you're more than one and a half people.
+#/
+[e_pool] It's a hot June weekend, so you go swimming... <sink> and you sink. <fat> Fat floats. <muscle> Muscle is denser than water, so it doesn't. <walk> You walk along the bottom of the pool like it's the pavement.
+#/
+[e_bones] ^curious And under all that muscle, your bones are being pulled harder than ever. <stronger> Bones do get stronger when you load them... <slowly> but slowly. <ten> Most of an adult skeleton is only replaced about once every ten years.
+#/
+[e_race] Your muscles are winning the race... <everything> against everything that holds them together.
+# == DAY 365 · CHRISTMAS EVE AGAIN
+#/
+[f_label] Day three hundred and sixty-five. <xmas> Christmas Eve, again.
+[f_total] Three hundred and sixty-five pounds of new muscle. <stone> That's twenty-six stone.
+#/
+[f_gorilla] You're heavier than the average wild silverback gorilla. <new> ^quietly And four-fifths of you didn't exist last Christmas.
+#/
+[f_food] ^matter-of-fact Just keeping all that new muscle alive burns about two thousand calories a day... <before> before you build a single new pound.
+[f_water] And because muscle is mostly water, <bath> there's more water in your new muscle than in a full bath.
+#/
+[f_bed] You sleep on two mattresses pushed together on the floor. <uniform> Your school uniform comes from a shop that makes clothes for rugby players. <still> It's still tight.
+#/
+[f_door] That evening, you go to step outside into the snow. <wide> A typical front door in England is about eighty-four centimetres wide. <shoulders> ^pause Your shoulders are not.
+[f_stuck] You turn sideways. <stuck> You're stuck.
+# == THE ANSWER
+#/
+[g_what] ^pause So... <what> what breaks first?
+#/
+[g_not] Not your muscles. <work> Your muscles work perfectly.
+[g_first] The first things to break are everything else. <clothes> Your clothes, in a week. <chair> Your chair, by summer. <inside> And inside you, the slow parts... <tendons> your tendons, your knees, your bones... <keep> that can't grow fast enough to keep up.
+#/
+[g_point] ^thoughtful Muscle is the fast part of you. <hold> Everything that has to hold it together is slow. <brake> Maybe that's why your body keeps a brake on muscle... <time> so the rest of you has time to catch up.
+#/
+[g_end] ^quietly Nana June starts knitting one last jumper. <builder> And Mum phones a builder about a bigger front door.
+# == NEXT
+#/
+[z_q] ^curious So here's my question. <stop> If you could make it stop on any day you chose... <which> which day would you pick? <comments> Tell me in the comments.
+#/
+[z_next] ^calm See you on Sunday.

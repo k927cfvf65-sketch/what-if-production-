@@ -1,0 +1,17 @@
+RECORDING STEPS — What If You Gained a Pound of Muscle Every Day? (one narrator, Fish Audio s3-pro)
+
+1. Use voiceover_NARRATOR_FISH_AUDIO.txt (the whole script, about 7,200 characters).
+   If Fish Audio won't take it in one go, use PART_1, PART_2 and PART_3 in that order. Same voice and settings for all three.
+2. Leave the square-bracket tags in: [calm] [curious] [matter-of-fact] [thoughtful] [quietly] [pause] [emphasis]. They are
+   delivery directions, not words.
+3. Don't change any words. If one paragraph comes out wrong (a misread word, a weird pause), regenerate just that paragraph
+   and keep the same words.
+4. Words to listen for:
+   - "Yours is muscle." at the start should land with a little weight. It's the hook.
+   - "myostatin" is MY-oh-STAT-in.
+   - "Nana June" is two words, with a little weight on June.
+   - "stone" is the British weight (six stone, half a stone, twenty-six stone).
+   - Years and numbers are written out ("two thousand and four", "a hundred and ten kilos") so they're read correctly.
+   - "Your shoulders are not." and "You're stuck." are small payoffs; they work best said flatly.
+5. Export WAV if you can (MP3 at the highest quality is fine too) and upload the file(s) here.
+   With parts, name them so the order is clear (part1, part2, part3).

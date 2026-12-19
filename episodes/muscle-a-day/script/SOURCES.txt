@@ -1,0 +1,78 @@
+SOURCES — What If You Gained a Pound of Muscle Every Day? (checked 19 Dec 2026; figures rounded)
+
+The story is fiction: a child who, from Christmas morning, wakes up every day with one more pound (454 g) of skeletal muscle,
+for 365 days, with no training. Everyone in it (you, Mum, Nana June, the doctor, the PE teacher) is made up. Nothing like this
+can happen to a real person. Every fact the narrator states is real, as listed below. Story arithmetic is shown where it is ours.
+
+Story numbers (ours): 1 pound = 0.454 kg. You start the year at about six stone (84 lb, 38 kg). Day 7 = 7 lb (half a stone);
+day 30 = 30 lb (2 st 2 lb); day 100 = 184 lb in total (83.5 kg); day 180 = 180 lb gained (12 st 12 lb) and 264 lb in total
+(about 120 kg); day 365 = 365 lb gained (26 st 1 lb, 166 kg) and about 204 kg in total. 365 / 449 = 81% ("four-fifths").
+Day 1 is Friday 25 December 2026, so day 3 is Sunday, day 7 is New Year's Eve, day 100 is 3 April, day 180 is 22 June
+("midsummer") and day 365 is Christmas Eve 2027.
+
+Size of a pound of muscle: fresh skeletal muscle has a density of about 1.06 g/cm3 (Ward and Lieber, J Biomech 2005;
+Leonard et al., Scientific Reports 2021). 454 g / 1.06 = about 430 ml, "about the size of a small bottle of water" (500 ml).
+
+Newborn growth: in the first three months, babies usually gain about 150 to 200 g a week (HSE Ireland, "Weight gain in breastfed
+babies"; NHS guidance says babies gain weight fastest in their first six months). 454 g a day is more than twice that each day.
+
+About 1.5 kg of muscle in weight-training studies: Benito et al., "A Systematic Review with Meta-Analysis of the Effect of
+Resistance Training on Whole-Body Muscle Growth in Healthy Adult Males", Int J Environ Res Public Health 2020;17(4):1285.
+111 studies (1,927 men, programmes from 2 weeks to a year): resistance training increased muscle mass by 1.53 kg on average
+(95% CI 1.30 to 1.76). 1.53 kg = about 3.4 lb; "about three pounds".
+
+Myostatin, the brake on muscle: myostatin (GDF-8) limits muscle growth (McPherron, Lawler and Lee, Nature 1997).
+Double-muscled cattle: Belgian Blue cattle carry an 11-base deletion in the myostatin gene (McPherron and Lee, PNAS 1997;
+Grobet et al., Nature Genetics 1997; Kambadur et al., Genome Research 1997).
+The boy in Berlin: Schuelke et al., "Myostatin mutation associated with gross muscle hypertrophy in a child", N Engl J Med
+2004;350:2682-8 (Charité, Berlin). Both copies of his myostatin gene carried a mutation and no myostatin was found in his blood;
+ultrasound showed his muscles were about twice the size of other babies'.
+
+Muscle is about 75% water and 20% protein (Frontera and Ochala, "Skeletal muscle: a brief review of structure and function",
+Calcif Tissue Int 2015). 20% of 454 g = about 90 g of protein per pound. The UK reference intake for protein on food labels is 50 g a
+day for an average adult (retained Regulation (EU) No 1169/2011, Annex XIII). 90 / 50 = 1.8, "nearly twice".
+The same review: skeletal muscle is about 40% of total body weight ("most adults are about forty percent muscle").
+Day 100 (ours): 40% of 84 lb = 34 lb of muscle at the start, plus 100 lb = 134 of 184 lb, 73%, "nearly three-quarters".
+
+Energy to build a pound of muscle: there is no single agreed figure. A 2026 bottom-up model (Nikolaidis et al., preprint, not yet
+peer reviewed) puts it at about 3,481 kcal per kg of wet muscle (about 1,580 kcal per pound); FAO/WHO/UNU (Energy and protein
+requirements) estimate about 4 to 5 kcal per gram of new tissue (about 1,800 to 2,300 kcal per pound). The script says
+"the best estimates come out somewhere around fifteen hundred to two thousand calories for every new pound".
+
+Muscle at rest burns about 13 kcal per kg per day (Elia 1992; evaluated by Wang et al., Am J Clin Nutr 2010;92:1369-77).
+100 lb = 45 kg x 13 = about 590 kcal a day ("about six hundred"). 365 lb = 166 kg x 13 = about 2,150 kcal a day ("about two thousand").
+
+Knees: Messier et al., "Weight loss reduces knee-joint loads in overweight and obese older adults with knee osteoarthritis",
+Arthritis Rheum 2005;52:2026-32: each pound of body weight lost cut the load on the knee by about four pounds per step.
+The script applies the same ratio the other way ("every pound of body weight adds about four pounds of force on the knee with
+every step"). 30 lb x 4 = 120 lb.
+
+Average man in England: 85.8 kg in 2022 (Health Survey for England 2022, Part 2, adult overweight and obesity, NHS England 2024).
+Day 100 total 83.5 kg, "about the same".
+
+Tendons adapt more slowly than muscle: tendons have lower tissue turnover and adapt more slowly to load than muscle; in a two-year
+study of adolescent volleyball athletes, muscle strength grew faster than tendon stiffness in mid-adolescence, raising tendon stress
+(Mersmann et al., "Muscle and tendon adaptation in adolescent athletes: a longitudinal study", Scand J Med Sci Sports 2017;
+Mersmann et al., Frontiers in Physiology 2017).
+
+Office chairs: EN 1335-2:2018 (Office furniture, office work chair, safety requirements) sets its requirements for people weighing
+up to 110 kg. Day 180 total about 120 kg.
+
+Lifts: EN 81-20 relates a lift's rated load to its passenger number at 75 kg per person. 120 / 75 = 1.6, "more than one and a half people".
+
+Bone: remodelling continues throughout life, and most of the adult skeleton is replaced about every 10 years (US Surgeon General,
+"Bone Health and Osteoporosis", 2004, NCBI Bookshelf).
+
+Swimming: fat is less dense than water (about 0.92 kg per litre) and muscle is denser (about 1.06 kg per litre), so a body that is
+mostly muscle sinks.
+
+Silverback gorillas: wild adult males weigh about 136 to 227 kg; one study of 19 wild males found an average of 169 kg
+(Smithsonian's National Zoo; Animal Diversity Web). Day 365 total about 204 kg.
+
+Water in the new muscle (ours): 166 kg x 75% = about 124 litres. A full bath uses about 80 litres (Waterwise and Water UK;
+Consumer Council for Water, "How much water do you use?").
+
+Front doors: there is no legal standard size, but the most common UK front door is 1981 mm tall by 838 mm wide ("about eighty-four
+centimetres") (UK door manufacturers' size guides).
+
+Sunday's episode is not named in this script; the last line only says "See you on Sunday."
