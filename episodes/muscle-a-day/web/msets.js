@@ -213,11 +213,14 @@ export function cow(o = {}) {
   body.rotation.z = Math.PI / 2; body.scale.set(1, 1, bd / bh); body.position.set(0, 0.98, 0); body.castShadow = true; g.add(body);
   for (const [x, y, r] of [[0.42, 0.95, br * 1.04], [0.7, 1.06, br * 0.78]]) { const s = sph(r, hide, 18, 14); s.position.set(x, y, 0); s.scale.z = bd / bh; g.add(s); }
   const rump = sph(br * 0.98, hide, 18, 14); rump.position.set(-0.5, 1.02, 0); rump.scale.z = bd / bh; g.add(rump);
-  if (big) for (const [x, y, z, r] of [[-0.5, 1.05, -0.2, 0.36], [-0.5, 1.05, 0.2, 0.36], [0.45, 1.15, -0.22, 0.32], [0.45, 1.15, 0.22, 0.32], [-0.62, 0.85, -0.22, 0.3], [-0.62, 0.85, 0.22, 0.3]]) { const s = sph(r, hide, 18, 14); s.position.set(x, y, z); g.add(s); }
+  // double-muscled: two firm bulges each side (rump and shoulder), not a cloud of lumps, so it still reads as a cow
+  if (big) for (const [x, y, z, r] of [[-0.5, 1.0, -0.2, 0.3], [-0.5, 1.0, 0.2, 0.3], [0.42, 1.02, -0.2, 0.27], [0.42, 1.02, 0.2, 0.27]]) { const s = sph(r, hide, 18, 14); s.position.set(x, y, z); s.scale.set(1.25, 0.9, 0.8); g.add(s); }
   const leg = mat('#d9d4cc', 0.8);
-  for (const [x, z] of [[-0.55, -0.2], [-0.55, 0.2], [0.55, -0.2], [0.55, 0.2]]) { g.add(at(cyl(0.08 + big * 0.03, 0.06, 0.7, leg, 10), x, 0.35, z)); g.add(at(cyl(0.07, 0.07, 0.08, mat('#2a2420', 0.6), 10), x, 0.04, z)); }
+  for (const [x, z] of [[-0.55, -0.2], [-0.55, 0.2], [0.55, -0.2], [0.55, 0.2]]) { g.add(at(cyl(0.1 + big * 0.04, 0.075, 0.7, leg, 12), x, 0.35, z)); g.add(at(cyl(0.085, 0.09, 0.1, mat('#2a2420', 0.6), 12), x, 0.05, z)); }
   const head = new THREE.Group(); head.position.set(0.88, 1.12, 0); g.add(head);
+  head.scale.setScalar(1.25); head.position.y = 1.18;
   head.add(at(box(0.42, 0.36, 0.34, hide, 0.12), 0.1, 0, 0)); head.add(at(box(0.18, 0.22, 0.3, mat('#e8b0a8', 0.6), 0.08), 0.32, -0.08, 0));
+  for (const s of [-1, 1]) { const hn = cyl(0.025, 0.04, 0.14, mat('#efe6cf', 0.5), 8); hn.position.set(0.0, 0.22, s * 0.13); hn.rotation.x = -s * 0.6; head.add(hn); }
   for (const s of [-1, 1]) { const e = box(0.08, 0.04, 0.16, hide, 0.02); e.position.set(0.02, 0.12, s * 0.24); head.add(e); const eye = sph(0.03, glossBlack, 10, 8); eye.position.set(0.24, 0.06, s * 0.15); head.add(eye); }
   const tail = cyl(0.02, 0.02, 0.6, leg, 6); tail.position.set(-0.76, 0.85, 0); tail.rotation.z = 0.2; g.add(tail);
   g.userData.head = head; return g;

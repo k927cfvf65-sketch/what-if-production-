@@ -61,15 +61,15 @@ shot('f_gorilla', LV, (S, t) => {
   const nw = S.c('new', 3.6);
   darkBg(ctx, 0.5 * clamp(t / 0.3));
   if (t < nw + 0.2) {
-    if (board(ctx, 960, 540, 1240, 640, t / 0.45, { rot: -0.01 })) {
+    if (board(ctx, 700, 600, 1040, 640, t / 0.45, { rot: -0.01 })) {   // left of the fact card (top right)
       const tilt = -0.1 * E.outBack(clamp((t - 0.9) / 0.8));
       ctx.save(); ctx.translate(0, 150); ctx.rotate(tilt); ctx.strokeStyle = INK; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-430, 0); ctx.lineTo(430, 0); ctx.stroke();
       gorilla(ctx, 270, -100, 0.85); bodyOutline(ctx, -280, -150, 0.36, 1, { fill: '#B8322A' }); ctx.restore();
       ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(-40, 260); ctx.lineTo(40, 260); ctx.lineTo(0, 160); ctx.closePath(); ctx.fill();
-      label(ctx, -280, -250, 'you: about 204 kg', 46, RED, 'center', 'Montserrat', 900); label(ctx, 280, -250, 'silverback: about 169 kg', 40, INK, 'center', 'Montserrat', 900);
+      label(ctx, -260, -250, 'you: 204 kg', 46, RED, 'center', 'Montserrat', 900); label(ctx, 260, -250, 'gorilla: 169 kg', 42, INK, 'center', 'Montserrat', 900);
       ctx.restore();
     }
-  } else if (board(ctx, 960, 540, 820, 640, (t - nw - 0.2) / 0.4, { rot: 0.01 })) {
+  } else if (board(ctx, 760, 580, 820, 640, (t - nw - 0.2) / 0.4, { rot: 0.01 })) {
     pie(ctx, 0, -30, 220, 0.8, clamp((t - nw - 0.3) / 0.9), RED); label(ctx, 0, 270, '4/5 of you is new since last Christmas', 48, INK, 'center', 'Caveat', 700);
     ctx.restore();
   }
