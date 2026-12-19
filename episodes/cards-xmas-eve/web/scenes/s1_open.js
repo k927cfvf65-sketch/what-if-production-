@@ -186,7 +186,7 @@ shot('o_promise', MP, (S, t) => {
   tag(ctx, 330, 200, 'By New Year\'s Eve', 'time', tagIn(t, 0.2), { rot: -0.04 });
   if (t < bs - 0.15 && t > am) tag(ctx, 1500, 860, 'Cash machines: empty', 'problem', tagIn(t, am + 0.2), { rot: 0.03 });
   if (t > bs && t < nn - 0.15) tag(ctx, 1500, 860, 'Buses: no way on', 'problem', tagIn(t, bs + 0.2), { rot: -0.03 });
-  if (t > nn) { tag(ctx, 1500, 860, 'The richest person on your street', 'fact', tagIn(t, nn + 0.3), { rot: 0.03 }); }
+  if (t > nn) { tag(ctx, 1150, 860, 'The richest person on your street', 'fact', tagIn(t, nn + 0.3), { rot: 0.03 }); }
 } });
 sfx('whoosh', at('o_promise', 'bus', -0.15), -26, { a: { d: 0.3, lo: 300, hi: 3000, peak: 0.7 } }); sfx('whoosh', at('o_promise', 'nana', -0.15), -26, { a: { d: 0.3, lo: 300, hi: 3000, peak: 0.7 } });
 sfx('beep', at('o_promise', 'atm', 1.0), -28, { a: { f: 520, d: 0.2 } }); sfx('twinkle', at('o_promise', 'nana', 0.4), -28, { seed: 51 });

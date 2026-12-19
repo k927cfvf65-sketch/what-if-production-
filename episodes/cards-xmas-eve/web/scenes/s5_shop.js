@@ -11,7 +11,7 @@ const TILLW = [1.65, 0.87, -1.1];                                    // the till
 const KEEP = [2.3, 0, -1.1];
 // the shop: shelves nearly bare, the last stock in place, the keeper at the till and a queue along the counter
 function shop(S, o = {}) {
-  SHX.bare(o.bare ?? 0.9);
+  SHX.bare(o.bare ?? 0.9); SHX.cm.setState('declined');
   SHX.cran.forEach((j, i) => { j.visible = o.cran !== false; j.position.set(-1.25 + i * 0.2, 1.27, -2.13); j.rotation.set(0, 0.3 * i, 0); });
   SHX.mince.visible = o.mince !== false; SHX.mince.position.set(-0.45, 0.82, -2.12); SHX.mince.rotation.set(0, 0.15, 0);
   pose(SHX.keeper, { pos: KEEP, ry: -Math.PI / 2, T: S.T, face: 'neutral', pose: 'table', ...(o.keeper || {}) });
@@ -43,7 +43,6 @@ shot('c_sign', SN, (S, t) => {
   const cs = S.c('cash', 5.39);
   snow(ctx, S.T, 0.6, 60);
   if (t > 1.0 && t < cs - 0.1) { const s = scr(SNX.cashSign); ring(ctx, s.x, s.y, 120, 90, (t - 1.2) / 0.5); tag(ctx, s.x + 150, s.y - 170, 'Marker pen', 'fact', tagIn(t, 1.6), { rot: -0.03 }); }
-  if (t > cs) tag(ctx, 1450, 860, 'Cash only', 'problem', tagIn(t, cs + 0.3), { rot: 0.03 });
 } });
 sfx('footstep', at('c_sign', null, 0.2), -36, { seed: 411 }); sfx('footstep', at('c_sign', null, 0.7), -36, { seed: 412 }); sfx('footstep', at('c_sign', null, 1.2), -36, { seed: 413 });
 sfx('whoosh', at('c_sign', 'cash', -0.12), -28, { a: { d: 0.25, lo: 400, hi: 2500, peak: 0.6 } }); sfx('thump', at('c_sign', 'cash', 0.05), -24, { a: { f0: 90, f1: 45, d: 0.2 } });
@@ -51,11 +50,12 @@ sfx('whoosh', at('c_sign', 'cash', -0.12), -28, { a: { d: 0.25, lo: 400, hi: 250
 // ======================================================================= c_queue: inside, nearly bare. Two jars of cranberry sauce. A box of mince pies. A queue with empty pockets
 shot('c_queue', SH, (S, t) => {
   const cr = S.c('cranberry', 3.1), pi = S.c('pies', 5.24), em = S.c('empty', 6.99);
-  shop(S, { q: (i) => ({ face: t > em ? 'sad' : 'neutral', pose: t > em + 0.3 && i % 2 === 0 ? 'shrug' : 'down', headYaw: t > em ? 0.3 : 0 }) });
+  const QC = [1.55, 1.55, 3.4];                                       // the queue turns to camera at 'empty'
+  shop(S, { q: (i) => { const x = 0.85 - i * 0.12, z = -0.75 + i * 0.6; return t > em - 0.1 ? { face: 'sad', pose: i % 2 === 0 ? 'shrug' : 'down', ry: Math.atan2(QC[0] - x, QC[2] - z) + (i % 2 ? 0.25 : -0.2) } : { face: 'neutral' }; } });
   if (t < cr - 0.1) return C(S, { p: [-0.2, 1.6, 2.4], p2: [-0.6, 1.55, 1.9], l: [-1.2, 1.1, -2.2], f: 40, dof: [0.002, 0.004] });
   if (t < pi - 0.1) return C(S, { p: [-1.05, 1.3, -1.15], p2: [-1.1, 1.29, -1.25], l: [-1.15, 1.3, -2.15], f: 32, t0: cr, dof: [0.006, 0.01] });
   if (t < em - 0.1) return C(S, { p: [-0.35, 0.95, -1.25], p2: [-0.38, 0.94, -1.35], l: [-0.45, 0.88, -2.15], f: 32, t0: pi, dof: [0.006, 0.01] });
-  return C(S, { p: [-0.9, 1.45, 2.4], p2: [-0.7, 1.45, 2.2], l: [0.9, 1.05, -0.2], f: 38, t0: em, dof: [0.003, 0.006] });
+  return C(S, { p: QC, p2: [1.5, 1.53, 3.25], l: [0.5, 1.1, 0.2], f: 36, t0: em, dof: [0.003, 0.006] });
 }, { trans: DISS(0.3), vig: 0.35, over: (ctx, S, t) => {
   const cr = S.c('cranberry', 3.1), pi = S.c('pies', 5.24), em = S.c('empty', 6.99);
   if (t > 0.5 && t < cr - 0.1) tag(ctx, 330, 230, 'Nearly bare', 'problem', tagIn(t, 0.6), { rot: -0.03 });
@@ -69,14 +69,14 @@ sfx('pop', at('c_queue', 'cranberry', 0.1), -30, { seed: 423 }); sfx('pop', at('
 // ======================================================================= c_change: she's running out of change. Everything costs a round number. Mince pies... a fiver
 shot('c_change', SH, (S, t) => {
   const ch = S.c('change', 2.85), rd = S.c('round', 4.79), fv = S.c('fiver', 7.24);
-  shop(S, { mince: t < fv - 0.1, keeper: { face: t > ch ? 'sad' : 'neutral', pose: t > fv - 0.1 ? 'present' : 'table', headPitch: t > ch && t < rd ? 0.4 : 0 } });
+  shop(S, { n: 0, mince: t < fv - 0.1, keeper: { face: t > ch ? 'sad' : 'neutral', pose: t > fv - 0.1 ? 'point' : 'table', headPitch: t > ch && t < rd ? 0.4 : 0 } });
   SHX.drawer.visible = true;
   const left = t < ch ? 6 : Math.max(1, 6 - Math.floor((t - ch) * 2.4));
   SHX.coinsIn.forEach((c, i) => (c.visible = i < left)); SHX.notesIn.visible = true;
-  if (t > fv - 0.1) inHand(SHX.keeper, SHX.held.mince, 1, [0, -0.06, 0.08], [0, 0, 0.2]);
-  if (t < ch - 0.1) return C(S, { p: [0.4, 1.55, 0.9], p2: [0.55, 1.52, 0.6], l: [2.1, 1.25, -1.1], f: 38, dof: [0.003, 0.006] });
+  if (t > fv - 0.1) { const m = SHX.held.mince; m.visible = true; m.position.set(1.45, 0.93, -0.72); m.rotation.set(0, 0.5, 0); }
+  if (t < ch - 0.1) return C(S, { p: [0.55, 1.5, -0.35], p2: [0.65, 1.48, -0.4], l: [2.2, 1.25, -1.0], f: 34, dof: [0.003, 0.006] });
   if (t < fv - 0.1) return C(S, { p: [1.15, 1.45, -0.75], p2: [1.2, 1.42, -0.82], l: [1.68, 0.9, -1.02], f: 32, t0: ch, dof: [0.005, 0.009] });
-  return C(S, { p: [0.55, 1.5, 0.3], p2: [0.62, 1.5, 0.15], l: [2.2, 1.3, -1.1], f: 34, t0: fv, dof: [0.004, 0.007] });
+  return C(S, { p: [0.15, 1.62, 0.0], p2: [0.25, 1.6, -0.05], l: [1.85, 1.0, -0.85], f: 36, t0: fv, dof: [0.003, 0.006] });
 }, { trans: DISS(0.3), vig: 0.35, over: (ctx, S, t) => {
   const ch = S.c('change', 2.85), rd = S.c('round', 4.79), fv = S.c('fiver', 7.24);
   if (t > ch && t < fv - 0.1) tag(ctx, 330, 230, 'Running out of change', 'problem', tagIn(t, ch + 0.2), { rot: -0.03 });
@@ -92,7 +92,7 @@ shot('c_change', SH, (S, t) => {
       ctx.restore();
     });
   }
-  if (t > fv) { const h = handAt(SHX.keeper, 1); stamp(ctx, h.x - 40, h.y - 210, '£5', (t - fv - 0.15) / 0.35, RED, -0.08, 1.3); }
+  if (t > fv) { const h = scr(SHX.held.mince); stamp(ctx, h.x + 330, h.y - 170, '£5', (t - fv - 0.15) / 0.35, RED, -0.08, 1.3); }
 } });
 for (let i = 0; i < 5; i++) sfx('coin', at('c_change', 'change', 0.1 + i * 0.42), -32, { seed: 431 + i });
 sfx('pen', at('c_change', 'round', 0.3), -30, { seed: 437 }); sfx('pen', at('c_change', 'round', 0.65), -30, { seed: 438 }); sfx('pen', at('c_change', 'round', 1.0), -30, { seed: 439 });
@@ -124,19 +124,33 @@ sfx('thump', at('c_fact', 'yesterday', 0.2), -26, { a: { f0: 90, f1: 45, d: 0.2 
 
 // ======================================================================= c_nana: and then there's Nana June. A biscuit tin on top of her wardrobe. She's never told anyone what's in it
 const TINW = [WARD[0] + 0.15 * 1, 2.15, WARD[2] + 0.05];
+// the lamp shade behind Nana's armchair flares on camera: dim it for her shots (restored on every reset)
+const SHADES = []; NR.scene.traverse(m => { if (m.isMesh && m.material && m.material.emissiveIntensity === 3.0 && m.geometry.type === 'CylinderGeometry') SHADES.push(m); });
+const dimLamp = (on) => SHADES.forEach(m => (m.material.emissiveIntensity = on ? 1.0 : 3.0));
+// a tin packed with bundles of notes (for the reveal), on the tin's top
+const FILL = new THREE.Group(); NR.tin.add(FILL); FILL.visible = false;
+{ const band = new THREE.MeshStandardMaterial({ color: '#C9473A', roughness: 0.5 }), r = mulberry(77);
+  for (let layer = 0; layer < 2; layer++) for (let row = 0; row < 4; row++) for (let col = 0; col < 2; col++) {
+    if (layer === 1 && (row + col) % 2) continue;
+    const b = new THREE.Group(); for (let k = 0; k < 4; k++) { const n = PR.note(row * 2 + col + k); n.rotation.x = -Math.PI / 2; n.position.y = k * 0.0025; b.add(n); }
+    const bd = new THREE.Mesh(new THREE.BoxGeometry(0.018, 0.013, 0.07), band); bd.position.y = 0.005; b.add(bd);
+    b.scale.setScalar(0.72); b.position.set(-0.052 + col * 0.104 + (r() - 0.5) * 0.01, 0.092 + layer * 0.011, -0.078 + row * 0.052 + (r() - 0.5) * 0.008); b.rotation.y = (r() - 0.5) * 0.25 + layer * 0.5; FILL.add(b);
+  } }
+{ const r0 = NR.reset; NR.reset = () => { r0(); dimLamp(false); NR.tin.lid.visible = true; NR.tin.scale.setScalar(1.6); NR.tinNotes.position.y = 0.01; FILL.visible = false; }; }
 shot('c_nana', NR, (S, t) => {
   const tn = S.c('tin', 2.2), nv = S.c('never', 5.23);
-  pose(NR.nana, { pos: [1.2, 0.17, -0.9], ry: -0.6, seated: true, T: S.T, face: t > nv ? 'smug' : 'tender', pose: 'table', headYaw: t > tn && t < nv ? 0.5 : 0, headPitch: t > tn && t < nv ? -0.35 : 0 });
+  dimLamp(true);
+  pose(NR.nana, { pos: [1.09, 0.1, -0.74], ry: -0.6, seated: true, T: S.T, face: t > nv ? 'smug' : 'tender', pose: 'table', headYaw: t > tn && t < nv ? 0.5 : 0, headPitch: t > tn && t < nv ? -0.35 : 0 });
   if (t < tn - 0.1) return C(S, { p: [-0.4, 1.3, 1.6], p2: [-0.25, 1.28, 1.35], l: [1.1, 0.95, -0.9], f: 38, dof: [0.003, 0.006] });
   if (t < nv - 0.1) return C(S, { p: [-0.55, 1.75, 0.2], p2: [-0.62, 1.82, 0.05], l: TINW, f: 34, t0: tn, dof: [0.005, 0.009] });
-  return C(S, { p: [0.15, 1.2, 0.75], p2: [0.25, 1.2, 0.6], l: [1.15, 1.05, -0.95], f: 34, t0: nv, dof: [0.005, 0.009] });
+  return C(S, { p: [-0.05, 1.3, 1.0], p2: [0.05, 1.3, 0.85], l: [1.05, 1.05, -0.8], f: 34, t0: nv, dof: [0.005, 0.009] });
 }, { trans: WHIP(1), vig: 0.4, over: (ctx, S, t) => {
   const tn = S.c('tin', 2.2), nv = S.c('never', 5.23);
   if (t < tn - 0.1) tag(ctx, 330, 230, 'Nana June', 'fact', tagIn(t, 0.4), { rot: -0.03 });
   if (t > tn && t < nv - 0.1) { const s = toScreen(new THREE.Vector3(...TINW)); ring(ctx, s.x, s.y, 210, 130, (t - tn - 0.2) / 0.5); }
   if (t > nv) {                                                     // question marks over the tin, in her head
-    const h = headTop(NR.nana, 0.3);
-    for (let i = 0; i < 3; i++) { const p = clamp((t - nv - 0.3 - i * 0.25) / 0.3); if (p <= 0) continue; ctx.save(); ctx.translate(h.x - 80 + i * 80, h.y - 40 - i * 30 + Math.sin(S.T * 3 + i) * 6); ctx.scale(E.outBack(p), E.outBack(p)); ctx.font = '900 90px Rubik, Montserrat'; ctx.textAlign = 'center'; ctx.lineWidth = 12; ctx.strokeStyle = '#120c08'; ctx.strokeText('?', 0, 0); ctx.fillStyle = '#FFD23F'; ctx.fillText('?', 0, 0); ctx.restore(); }
+    const h = headAt(NR.nana);
+    for (let i = 0; i < 3; i++) { const p = clamp((t - nv - 0.3 - i * 0.25) / 0.3); if (p <= 0) continue; ctx.save(); ctx.translate(h.x + 230 + i * 90, h.y + 40 - i * 70 + Math.sin(S.T * 3 + i) * 6); ctx.scale(E.outBack(p), E.outBack(p)); ctx.font = '900 90px Rubik, Montserrat'; ctx.textAlign = 'center'; ctx.lineWidth = 12; ctx.strokeStyle = '#120c08'; ctx.strokeText('?', 0, 0); ctx.fillStyle = '#FFD23F'; ctx.fillText('?', 0, 0); ctx.restore(); }
   }
 } });
 sfx('whoosh', at('c_nana', null, -0.1), -26, { a: { d: 0.3, lo: 300, hi: 3000, peak: 0.7 } }); sfx('clock', at('c_nana', null, 0.3), -34, { seed: 441 });
@@ -145,9 +159,8 @@ sfx('twinkle', at('c_nana', 'tin', 0.3), -30, { seed: 442 });
 // ======================================================================= c_notes: it's notes. Years of them.
 shot('c_notes', NR, (S, t) => {
   const yr = S.c('years', 1.38);
-  NR.tin.lid.position.set(0.24, 0.02, 0.1); NR.tin.lid.rotation.set(0, 0, 0.35);
-  NR.tinNotes.visible = true;
-  return C(S, { p: [TINW[0] + 0.05, TINW[1] + 0.62, TINW[2] + 0.32], p2: [TINW[0] + 0.04, TINW[1] + 0.5, TINW[2] + 0.26], l: [TINW[0], TINW[1] - 0.05, TINW[2]], f: 34, dof: [0.006, 0.01] });
+  NR.tin.lid.visible = false; NR.tinNotes.visible = false; FILL.visible = true;
+  return C(S, { p: [TINW[0] + 0.03, 2.52, TINW[2] + 0.48], p2: [TINW[0] + 0.02, 2.48, TINW[2] + 0.4], l: [TINW[0], TINW[1] - 0.08, TINW[2]], f: 30, dof: [0.006, 0.01] });
 }, { trans: DISS(0.25), vig: 0.45, over: (ctx, S, t) => {
   const yr = S.c('years', 1.38);
   // a soft glow out of the tin
@@ -161,13 +174,13 @@ for (let i = 0; i < 4; i++) sfx('paper', at('c_notes', 'years', 0.1 + i * 0.15),
 
 // ======================================================================= c_rich: tonight, the richest person on your street is wearing fluffy slippers
 shot('c_rich', NR, (S, t) => {
-  NR.tin.lid.position.set(0.24, 0.02, 0.1); NR.tin.lid.rotation.set(0, 0, 0.35); NR.tinNotes.visible = true;
-  NR.wardrobe.add(NR.tin);                                            // stays on top; Nana stands in front, smiling
-  pose(NR.nana, { pos: [-0.75, 0, -1.2], ry: 0.25, T: S.T, face: 'happy', pose: 'hips', headPitch: -0.05 });
+  NR.tin.lid.visible = false; NR.tinNotes.visible = false; FILL.visible = true;
+  pose(NR.nana, { pos: [-0.75, 0, -1.2], ry: 0.25, T: S.T, face: 'happy', pose: 'hold', headPitch: 0.1 });
+  inHand(NR.nana, NR.tin, 1, [-0.1, -0.02, 0.1], [0.25, 0, 0]); NR.tin.scale.setScalar(1.2);
   const k = E.io2(clamp((t - 0.3) / 2.6));
   return C(S, { p: [-0.35, lerp(0.32, 1.35, k), 0.5], l: [-0.75, lerp(0.12, 1.25, k), -1.2], f: 34, dof: [0.004, 0.008] });
 }, { trans: DISS(0.3), vig: 0.4, over: (ctx, S, t) => {
   if (t > 0.2 && t < 2.2) { const P = NR.nana; P.root.updateMatrixWorld(true); const s = toScreen(worldOf(P.root, [0, 0.05, 0.12])); tag(ctx, s.x + 160, s.y - 120, 'Fluffy slippers', 'fact', tagIn(t, 0.3), { rot: -0.03 }); }
-  if (t > 2.6) tag(ctx, 1460, 860, 'The richest person on your street', 'fact', tagIn(t, 2.7), { rot: 0.03 });
+  if (t > 2.6) tag(ctx, 1150, 860, 'The richest person on your street', 'fact', tagIn(t, 2.7), { rot: 0.03 });
 } });
 sfx('twinkle', at('c_rich', null, 2.7), -28, { seed: 461 });
