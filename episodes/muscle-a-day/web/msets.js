@@ -181,12 +181,12 @@ export function liftSet() {
     x.fillStyle = '#d9dde2'; x.fillRect(0, 0, w, h); x.strokeStyle = '#7a8088'; x.lineWidth = 8; x.strokeRect(6, 6, w - 12, h - 12);
     x.fillStyle = '#1a1d22'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.font = '900 92px Montserrat'; x.fillText('600 kg', w / 2, h * 0.36); x.font = '800 64px Montserrat'; x.fillText('8 PERSONS', w / 2, h * 0.72);
   }) }));
-  o.plate.position.set(1.22, 1.5, -2.49); scene.add(o.plate);
-  const btn = box(0.12, 0.26, 0.03, steel, 0.01); btn.position.set(1.22, 1.08, -2.48); scene.add(btn);
-  for (const y of [1.14, 1.02]) { const b = new THREE.Mesh(new THREE.CircleGeometry(0.03, 16), basic('#ffd36a', 1.6)); b.position.set(1.22, y, -2.46); scene.add(b); }
+  o.plate.position.set(1.58, 1.5, -2.49); scene.add(o.plate);   // clear of the open doors (they reach x 1.18)
+  const btn = box(0.12, 0.26, 0.03, steel, 0.01); btn.position.set(1.58, 1.08, -2.48); scene.add(btn);
+  for (const y of [1.14, 1.02]) { const b = new THREE.Mesh(new THREE.CircleGeometry(0.03, 16), basic('#ffd36a', 1.6)); b.position.set(1.58, y, -2.46); scene.add(b); }
   // planters, a bench, shop fronts either side (plain colours, no names)
   for (const x of [-2.6, 2.6]) { scene.add(at(cyl(0.32, 0.26, 0.6, mat('#e0dad0', 0.6), 20), x, 0.3, -1.9)); const pl = W3.at(new THREE.Group(), x, 0.6, -1.9); for (let i = 0; i < 9; i++) { const l = sph(0.2, mat('#4f8a4a', 0.8), 10, 8); l.position.set(Math.cos(i) * 0.18, 0.2 + (i % 3) * 0.16, Math.sin(i) * 0.18); pl.add(l); } scene.add(pl); }
-  for (const [x, col] of [[-6.2, '#E0A93A'], [-4.4, '#4F86C6'], [4.4, '#C9473A'], [6.2, '#4E9A62']]) {
+  for (const [x, col] of [[-6.2, '#E0A93A'], [-4.4, '#4F86C6'], [4.6, '#C9473A'], [6.4, '#4E9A62']]) {
     const f = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 2.4), basic('#f4ecd8', 1.25)); f.position.set(x, 1.3, -2.49); scene.add(f);
     scene.add(at(box(1.8, 0.4, 0.1, mat(col, 0.5), 0.02), x, 2.75, -2.44));
   }

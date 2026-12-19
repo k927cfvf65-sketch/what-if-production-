@@ -96,7 +96,7 @@ shot('g_end', GE, (S, t) => {
   if (t < bd) {
     GE.use(NR);
     pose(NR.nana, { pos: [1.09, 0.1, -0.74], ry: -0.6, seated: true, T: S.T, face: 'tender', pose: 'hold', headPitch: -0.3, armsAdd: { r: [0, Math.sin(S.T * 8) * 0.08, 0], l: [0, Math.sin(S.T * 8 + 1) * 0.08, 0] } });
-    return C(S, { p: [-0.2, 1.2, 1.4], p2: [0.0, 1.15, 1.2], l: [1.05, 0.7, -0.7], f: 40, t1: bd, dof: [0.002, 0.004] });
+    return C(S, { p: [-0.2, 1.2, 1.4], p2: [0.0, 1.15, 1.2], l: [1.05, 0.86, -0.7], f: 40, t1: bd, dof: [0.002, 0.004] });
   }
   GE.use(HL); HL.mood('evening'); HL.setDoor(1); dress(HL.you, TOPS.xmas);
   kid(HL.you, { pos: [0, 0, -0.04], ry: Math.PI / 2, T: S.T, face: 'worried', pose: POSE.wide, headYaw: -1.0 }, 1);

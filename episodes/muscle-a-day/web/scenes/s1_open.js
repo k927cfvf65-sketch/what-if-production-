@@ -64,9 +64,10 @@ shot('o_again', BR, (S, t) => {
 }, { trans: DISS(0.4), over: (ctx, S, t) => {
   const an = S.c('another', 1.6), af = S.c('after', 3.8);
   const h = headTop(BR.you, 0.4);
-  lbPop(ctx, h.x + 30, h.y - 30, (t - 0.2) / 0.4, '+1 lb', { fade: an - 0.9 - 0.2 + 0.5, size: 44 });
-  lbPop(ctx, h.x + 30, h.y - 30, (t - an) / 0.4, '+2 lb', { fade: af - 0.9 - an + 0.5, size: 48 });
-  lbPop(ctx, h.x + 30, h.y - 30, (t - af) / 0.4, '+3 lb', { size: 52 });
+  const py = Math.max(150, h.y - 30);   // keep the pop inside the frame when you sit up
+  lbPop(ctx, h.x + 30, py, (t - 0.2) / 0.4, '+1 lb', { fade: an - 0.9 - 0.2 + 0.5, size: 44 });
+  lbPop(ctx, h.x + 30, py, (t - an) / 0.4, '+2 lb', { fade: af - 0.9 - an + 0.5, size: 48 });
+  lbPop(ctx, h.x + 30, py, (t - af) / 0.4, '+3 lb', { size: 52 });
   F.calendar(ctx, 1560, 300, clamp(t / 0.4), 'DEC', 2026, t < an ? 25 : t < af ? 26 : 27, 1, { w: 330 });
 } });
 sfx('beep', at('o_again', 'another', 0.0), -30, { a: { f: 1200, d: 0.08 } }); sfx('pop', at('o_again', 'another', 0.05), -24); sfx('beep', at('o_again', 'after', 0.0), -30, { a: { f: 1200, d: 0.08 } }); sfx('pop', at('o_again', 'after', 0.05), -23);

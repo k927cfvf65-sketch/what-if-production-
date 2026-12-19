@@ -68,7 +68,7 @@ shot('e_sink', BR, (S, t) => {
   const k = E.io2(clamp((t - sl + 0.3) / (fl - sl + 0.6)));
   chairAt(k);
   kid(BR.you, { pos: [1.65, 0.6 - 0.42 * k, -0.35], ry: -Math.PI / 2 + 0.25, seated: true, T: S.T, face: k > 0.15 ? (k > 0.9 ? 'sad' : 'shocked') : 'neutral', pose: k > 0.1 ? 'shrug' : 'type' }, M[180]);
-  return C(S, { p: [0.1, 1.1, 1.4], p2: [0.25, 0.95, 1.25], l: [1.6, 0.85, -0.35], l2: [1.6, 0.65, -0.35], f: 42, dof: [0.002, 0.004] });
+  return C(S, { p: [-0.35, 1.25, 1.75], p2: [-0.2, 1.1, 1.6], l: [1.6, 1.0, -0.35], l2: [1.6, 0.78, -0.35], f: 42, dof: [0.002, 0.004] });
 }, { trans: WHIP(-1), over: (ctx, S, t) => {
   const fl = S.c('floor', 3.6);
   if (t > 0.2 && t < 1.6) tag(ctx, 120, 210, 'No snap', 'fact', tagIn(t, 0.2), { rot: -0.03 });
@@ -80,14 +80,15 @@ sfx('hiss', at('e_sink', 'slow', -0.2), -20, { a: { d: 2.6 } }); sfx('thump', at
 shot('e_lift', LF, (S, t) => {
   const hf = S.c('half', 6.4), pp = S.c('people', 8.6);
   LF.setDoors(E.io2(clamp((t - 0.8) / 1.2)));
-  kid(LF.you, { pos: [-0.25, 0, -0.9], ry: t > pp ? lerp(Math.PI + 0.2, 0.3, E.io2(clamp((t - pp) / 0.5))) : Math.PI + 0.2, T: S.T, face: t > pp ? 'confused' : 'neutral', pose: 'relax', headYaw: t > 2 && t < hf ? -0.6 : 0, headPitch: t > 2 && t < hf ? 0.15 : 0 }, M[180]);
-  pose(LF.people.mum, { pos: [0.6, 0, -0.6], ry: Math.PI - 0.4, T: S.T, face: 'neutral', pose: 'relax' });
+  kid(LF.you, { pos: [-0.55, 0, -0.9], ry: t > pp ? lerp(Math.PI + 0.2, 0.3, E.io2(clamp((t - pp) / 0.5))) : Math.PI + 0.2, T: S.T, face: t > pp ? 'confused' : 'neutral', pose: 'relax', headYaw: t > 2 && t < hf ? -0.6 : 0, headPitch: t > 2 && t < hf ? 0.15 : 0 }, M[180]);
+  pose(LF.people.mum, { pos: [-1.5, 0, -0.35], ry: Math.PI - 0.3, T: S.T, face: 'neutral', pose: 'relax' });
   pose(LF.people.a0, { pos: [-3.4, 0, 0.8], ry: 0.9, T: S.T, walk: S.T * 8, face: 'neutral', pose: 'relax' });
-  if (t < hf) return C(S, { p: [0.4, 1.5, 1.6], p2: [0.7, 1.5, 0.6], l: [0.4, 1.3, -2.4], l2: [1.2, 1.45, -2.5], f: 40, t1: hf, dof: [0.002, 0.004] });
-  return C(S, { p: [0.2, 1.4, 2.8], p2: [0.15, 1.35, 2.6], l: [0.0, 1.0, -1.0], f: 40, t0: hf, dof: [0.002, 0.004] });
+  // first the load plate (camera to the right, clear of you and Mum), then you beside the lift with the board on the left
+  if (t < hf) return C(S, { p: [1.4, 1.5, 1.4], p2: [1.45, 1.5, 0.4], l: [0.8, 1.3, -2.4], l2: [1.58, 1.45, -2.5], f: 40, t1: hf, dof: [0.002, 0.004] });
+  return C(S, { p: [-0.6, 1.4, 2.9], p2: [-0.65, 1.35, 2.7], l: [-1.3, 1.05, -1.0], f: 40, t0: hf, dof: [0.002, 0.004] });
 }, { trans: DISS(0.35), over: (ctx, S, t) => {
   const hf = S.c('half', 6.4), pp = S.c('people', 8.6);
-  if (t < hf) { tag(ctx, 120, 210, 'Shopping centre', 'time', tagIn(t, 0.3), { rot: -0.03 }); if (t > 2.6) label(ctx, 1300, 860, '600 kg ÷ 8 = 75 kg each', 58, '#fffdf7', 'center', 'Caveat', 700); }
+  if (t < hf) { tag(ctx, 120, 210, 'Shopping centre', 'time', tagIn(t, 0.3), { rot: -0.03 }); if (t > 2.6) label(ctx, 960, 800, '600 kg ÷ 8 = 75 kg each', 62, INK, 'center', 'Caveat', 700); }
   else {
     // you, as the lift sees you: one person and a bit
     const k = clamp((t - pp) / 0.8);
