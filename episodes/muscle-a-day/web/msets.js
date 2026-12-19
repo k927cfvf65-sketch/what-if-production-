@@ -126,8 +126,8 @@ export function poolSet() {
   const scene = new THREE.Scene(); scene.background = C3('#16242e');
   const o = { scene };
   const tile = (k, a, b) => mat('#ffffff', 0.35, { map: tex('pooltile' + k, 256, 256, (x, w, h) => { x.fillStyle = a; x.fillRect(0, 0, w, h); x.strokeStyle = b; x.lineWidth = 3; for (let i = 0; i <= w; i += 32) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, h); x.stroke(); x.beginPath(); x.moveTo(0, i); x.lineTo(w, i); x.stroke(); } }, { repeat: [8, 3] }) });
-  const tm = tile('a', '#bfe6f0', '#9ccfdc');
-  const floor = box(9.2, 0.1, 2.8, mat('#ffffff', 0.35, { map: tex('poolfloor', 512, 256, (x, w, h) => { x.fillStyle = '#bfe6f0'; x.fillRect(0, 0, w, h); x.strokeStyle = '#9ccfdc'; x.lineWidth = 2; for (let i = 0; i <= w; i += 24) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, h); x.stroke(); } for (let i = 0; i <= h; i += 24) { x.beginPath(); x.moveTo(0, i); x.lineTo(w, i); x.stroke(); }
+  const tm = tile('a', '#9fd2e2', '#78b6ca');
+  const floor = box(9.2, 0.1, 2.8, mat('#ffffff', 0.35, { map: tex('poolfloor', 512, 256, (x, w, h) => { x.fillStyle = '#9fd2e2'; x.fillRect(0, 0, w, h); x.strokeStyle = '#78b6ca'; x.lineWidth = 2; for (let i = 0; i <= w; i += 24) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, h); x.stroke(); } for (let i = 0; i <= h; i += 24) { x.beginPath(); x.moveTo(0, i); x.lineTo(w, i); x.stroke(); }
     x.fillStyle = '#2a4a7a'; x.fillRect(0, h * 0.45, w, 14); x.fillRect(w - 20, h * 0.3, 14, h * 0.4); }) }), 0);
   floor.position.set(0, -2.15, -0.3); scene.add(floor);
   scene.add(at(box(9.2, 2.2, 0.1, tm, 0), 0, -1.05, -1.65)); scene.add(at(box(0.1, 2.2, 2.8, tm, 0), -4.55, -1.05, -0.3)); scene.add(at(box(0.1, 2.2, 2.8, tm, 0), 4.55, -1.05, -0.3));
@@ -135,7 +135,7 @@ export function poolSet() {
   scene.add(at(box(12, 0.1, 3.5, mat('#ffffff', 0.5, { map: T2.tile('#e8e4dc', '#cfc8bc') }), 0), 0, -0.05, -3.45));
   scene.add(at(box(12, 0.12, 0.4, mat('#f2f0ea', 0.4), 0.02), 0, -0.04, -1.75));
   scene.add(at(box(14, 6, 0.2, mat('#ffffff', 0.9, { map: T2.paint('#dfe9ec') }), 0), 0, 3.0, -5.2));
-  o.winMat = basic('#eaf6ff', 1.35);
+  o.winMat = basic('#eaf6ff', 1.15);
   for (let i = -3; i <= 3; i++) { const g = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.8), o.winMat); g.position.set(i * 1.9, 3.6, -5.09); scene.add(g); }
   // a sign on the wall (depths)
   const sign = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.5), mat('#ffffff', 0.5, { map: tex('deepsign', 512, 160, (x, w, h) => { x.fillStyle = '#1f4f8a'; x.fillRect(0, 0, w, h); x.fillStyle = '#fff'; x.font = '900 84px Montserrat'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('DEEP END 2 m', w / 2, h / 2 + 4); }) }));
@@ -144,17 +144,17 @@ export function poolSet() {
   const fl = [mat('#C9473A', 0.5), mat('#f4f4f4', 0.5)];
   for (let i = 0; i < 44; i++) { const f = cyl(0.05, 0.05, 0.12, fl[Math.floor(i / 4) % 2], 12); f.rotation.z = Math.PI / 2; f.position.set(-4.4 + i * 0.2, -0.1, -0.9); scene.add(f); }
   // water: a translucent block with a bright surface
-  o.water = new THREE.Mesh(new THREE.BoxGeometry(9.0, 2.0, 2.6), new THREE.MeshPhysicalMaterial({ color: '#5fb8d8', transparent: true, opacity: 0.32, roughness: 0.1, metalness: 0, depthWrite: false }));
+  o.water = new THREE.Mesh(new THREE.BoxGeometry(9.0, 2.0, 2.6), new THREE.MeshPhysicalMaterial({ color: '#2f8fc0', transparent: true, opacity: 0.42, roughness: 0.1, metalness: 0, depthWrite: false }));
   o.water.position.set(0, -1.1, -0.3); o.water.renderOrder = 5; scene.add(o.water);
-  o.surf = new THREE.Mesh(new THREE.PlaneGeometry(9.0, 2.6, 60, 18), new THREE.MeshPhysicalMaterial({ color: '#8fd8ee', transparent: true, opacity: 0.45, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false }));
+  o.surf = new THREE.Mesh(new THREE.PlaneGeometry(9.0, 2.6, 60, 18), new THREE.MeshPhysicalMaterial({ color: '#6cc4e4', transparent: true, opacity: 0.45, roughness: 0.05, side: THREE.DoubleSide, depthWrite: false }));
   o.surf.rotation.x = -Math.PI / 2; o.surf.position.set(0, -0.1, -0.3); o.surf.renderOrder = 6; scene.add(o.surf);
   const sp = o.surf.geometry.attributes.position, base = sp.array.slice();
   o.ripple = (T) => { for (let i = 0; i < sp.count; i++) { const x = base[i * 3], y = base[i * 3 + 1]; sp.array[i * 3 + 2] = Math.sin(x * 2.1 + T * 1.6) * 0.02 + Math.sin(y * 3.3 - T * 1.2) * 0.015; } sp.needsUpdate = true; };
   // the glass front edge
   const rim = box(9.2, 0.06, 0.06, mat('#cfd8dc', 0.3, { metalness: 0.6 }), 0.01); rim.position.set(0, -0.05, 1.02); scene.add(rim);
   const rimB = rim.clone(); rimB.position.y = -2.15; scene.add(rimB);
-  o.rig = lightRig(scene, { sun: { dir: [0.2, 1.0, 0.4], col: '#ffffff', int: 2.4, target: [0, -1, -0.3], area: 6 }, sky: ['#eaf6ff', '#4a7a8a', 1.1],
-    fill: [{ pos: [0, 1.5, 2.5], col: '#e8f6ff', int: 2.0, dist: 8 }, { pos: [0, -1.2, 0.6], col: '#7fd0f0', int: 1.6, dist: 5 }] });
+  o.rig = lightRig(scene, { sun: { dir: [0.2, 1.0, 0.4], col: '#ffffff', int: 1.9, target: [0, -1, -0.3], area: 6 }, sky: ['#eaf6ff', '#3a6a7a', 0.85],
+    fill: [{ pos: [0, 1.5, 2.5], col: '#e8f6ff', int: 1.5, dist: 8 }, { pos: [0, -1.2, 0.6], col: '#5fc0e8', int: 1.1, dist: 5 }] });
   o.people = people(scene, { you: () => CAST.you(), friend: () => CAST.kid(1), swim2: () => CAST.kid(4) });
   o.you = o.people.you;
   o.mood = () => {}; o.grade = 'day';
@@ -208,7 +208,11 @@ export function cow(o = {}) {
     else { x.fillStyle = '#f2efe8'; x.fillRect(0, 0, w, h); const r = mulberry(3); for (let i = 0; i < 7; i++) { x.fillStyle = '#1e1c1c'; x.beginPath(); x.ellipse(r() * w, r() * h, 30 + r() * 30, 22 + r() * 22, r() * 3, 0, TAU); x.fill(); } }
   }) });
   const bw = 1.5, bh = 0.62 + big * 0.12, bd = 0.58 + big * 0.2;
-  g.add(at(box(bw, bh, bd, hide, 0.22, 5), 0, 0.98, 0));
+  // body: a rounded barrel (a capsule on its side) with a deeper chest at the front and a neck into the head, so it reads as an animal
+  const br = bh / 2, body = new THREE.Mesh(new THREE.CapsuleGeometry(br, bw - 2 * br, 8, 20), hide);
+  body.rotation.z = Math.PI / 2; body.scale.set(1, 1, bd / bh); body.position.set(0, 0.98, 0); body.castShadow = true; g.add(body);
+  for (const [x, y, r] of [[0.42, 0.95, br * 1.04], [0.7, 1.06, br * 0.78]]) { const s = sph(r, hide, 18, 14); s.position.set(x, y, 0); s.scale.z = bd / bh; g.add(s); }
+  const rump = sph(br * 0.98, hide, 18, 14); rump.position.set(-0.5, 1.02, 0); rump.scale.z = bd / bh; g.add(rump);
   if (big) for (const [x, y, z, r] of [[-0.5, 1.05, -0.2, 0.36], [-0.5, 1.05, 0.2, 0.36], [0.45, 1.15, -0.22, 0.32], [0.45, 1.15, 0.22, 0.32], [-0.62, 0.85, -0.22, 0.3], [-0.62, 0.85, 0.22, 0.3]]) { const s = sph(r, hide, 18, 14); s.position.set(x, y, z); g.add(s); }
   const leg = mat('#d9d4cc', 0.8);
   for (const [x, z] of [[-0.55, -0.2], [-0.55, 0.2], [0.55, -0.2], [0.55, 0.2]]) { g.add(at(cyl(0.08 + big * 0.03, 0.06, 0.7, leg, 10), x, 0.35, z)); g.add(at(cyl(0.07, 0.07, 0.08, mat('#2a2420', 0.6), 10), x, 0.04, z)); }

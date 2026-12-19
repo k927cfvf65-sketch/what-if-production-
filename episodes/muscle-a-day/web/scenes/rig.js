@@ -52,7 +52,7 @@ function parts(P) {
   const hood = P.o.kind === 'hoodie' ? P.hips.children.slice(1, 6) : [];
   const G = { mat: m2, cuff: cuffM, hood };
   G.delts = P.arms.map(a => { const d = shadowy(sph(0.07, m2, 24, 16)); a.sh.add(d); return d; });
-  G.chest = shadowy(sph(0.2, m2, 32, 20)); G.chest.position.set(0, 0.34, 0.0); P.hips.add(G.chest);
+  G.chest = shadowy(sph(0.2, P.torso.material, 32, 20)); G.chest.position.set(0, 0.34, 0.0); P.hips.add(G.chest);   // torso material: a jumper's pattern carries over the chest
   G.traps = shadowy(sph(0.16, m2, 24, 14)); G.traps.position.set(0, 0.47, -0.03); P.hips.add(G.traps);
   G.base = { sh: P.arms.map(a => a.sh.position.clone()), hip: P.legs.map(l => l.hip.position.clone()), neck: P.neck.position.y, el: P.arms[0].el.position.y, rs: P.root.scale.x };
   P._grow = G; return G;
