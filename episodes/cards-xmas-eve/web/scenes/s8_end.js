@@ -10,8 +10,8 @@ import { FILL } from './s5_shop.js';
 
 const scr = (obj, off = [0, 0, 0]) => { obj.updateMatrixWorld(true); return toScreen(worldOf(obj, off)); };
 const carry = (P, obj, side = 1, dy = -0.04, s = 1, ry = 0) => { P.root.updateMatrixWorld(true); const h = worldOf(P.arms[side].tip); if (obj.parent !== P.root.parent) P.root.parent.add(obj); obj.visible = true; obj.position.set(h.x, h.y + dy, h.z); obj.rotation.set(0, P.root.rotation.y + ry, 0); obj.scale.setScalar(s); return obj; };
-const tabBook = () => { SHX.tab.visible = true; SHX.tab.position.set(1.6, 0.875, -0.45); SHX.tab.rotation.set(0, -Math.PI / 2 + 0.2, 0); };
 const TABROWS = [['Mrs P', '£3.20'], ['No. 10', '£6.00'], ['Your mum', '£12.50'], ['Bus driver', '£2.00'], ['No. 12', '£4.75'], ['You', '£1.50']];
+const tabBook = () => { SHX.tab.visible = true; SHX.tab.position.set(1.6, 0.875, -0.45); SHX.tab.rotation.set(0, -Math.PI / 2 + 0.2, 0); SHX.tab.setPage('tab6', CP.PAGE.tab(TABROWS.map(([a, b]) => [a, b, false]), 'Tab')); };
 // the tab book page (2D, handwritten); strike: index of a crossed-out row (or -1)
 function tabPage(ctx, x, y, p, rows, strike = -1, sk = 0, title = 'Tab') {
   if (!board(ctx, x, y, 620, 620, p, { title, rot: -0.03, fill: '#fbf6e6' })) return;
@@ -87,7 +87,7 @@ shot('n_1970', PB, (S, t) => {
 }, { trans: FADE(0.5), grade: 'memory', vig: 0.5, over: (ctx, S, t) => {
   const ir = S.c('ireland', 1.96), sx = S.c('six', 5.53);
   tag(ctx, 330, 230, 'This really happened', 'fact', tagIn(t, 0.3), { rot: -0.03 });
-  if (t > ir) { tag(ctx, 330, 330, 'Ireland, 1970', 'time', tagIn(t, ir + 0.1), { rot: 0.03 }); stamp(ctx, 760, 470, 'BANKS ON STRIKE', (t - ir - 0.6) / 0.35, RED, -0.07, 0.9); }
+  if (t > ir) { tag(ctx, 330, 330, 'Ireland, 1970', 'time', tagIn(t, ir + 0.1), { rot: 0.03 }); stamp(ctx, 960, 790, 'BANKS ON STRIKE', (t - ir - 0.6) / 0.35, RED, -0.07, 0.9); }
 } });
 sfx('whoosh', at('n_1970', null, -0.2), -28, { a: { d: 0.6, lo: 200, hi: 1200, peak: 0.6 } }); sfx('thump', at('n_1970', 'ireland', 0.65), -24, { a: { f0: 90, f1: 45, d: 0.2 } }); sfx('clock', at('n_1970', 'six', 0.0), -32, { seed: 731 });
 

@@ -93,7 +93,7 @@ shot('a_fact', HS, (S, t) => {
   snow(ctx, S.T, 0.5, 50);
   // notes flying out of the machine and up
   const a = ATM_S([0, 1.66, 0.1]); const r = mulberry(5);
-  for (let i = 0; i < 8; i++) { const k = ((t * 0.45 + i / 8) % 1); ctx.save(); ctx.globalAlpha = Math.sin(k * Math.PI); F.note2d(ctx, a.x + (r() - 0.5) * 60 - k * (200 + r() * 300), a.y - k * (300 + r() * 200), 1.3 + r() * 0.3, (r() - 0.5) * 1.2 + k * 1.5); ctx.restore(); }
+  for (let i = 0; i < 8; i++) { const k = ((t * 0.45 + i / 8) % 1); ctx.save(); ctx.globalAlpha = Math.sin(k * Math.PI); F.banknote2d(ctx, a.x + (r() - 0.5) * 60 - k * (200 + r() * 300), a.y - k * (300 + r() * 200), 0.9 + r() * 0.25, (r() - 0.5) * 1.2 + k * 1.5); ctx.restore(); }
   if (t > bs) tag(ctx, 330, 860, 'One of the busiest days for cash', 'fact', tagIn(t, bs + 0.1), { rot: -0.03 });
 } });
 for (let i = 0; i < 4; i++) sfx('rustle', at('a_fact', null, 0.9 + i * 2.2), -34, { seed: 221 + i });
@@ -159,7 +159,7 @@ shot('a_hold', HS, (S, t) => {
     ctx.save(); ctx.fillStyle = 'rgba(16,10,6,0.8)'; rr(ctx, x - 130, y - 220, 260, 440, 24); ctx.fill();
     ctx.fillStyle = 'rgba(255,253,247,0.15)'; rr(ctx, x - 90, y - 170, 180, 330, 12); ctx.fill();
     ctx.fillStyle = k > 0.3 ? GREEN : RED; rr(ctx, x - 90, y + 160 - 330 * k, 180, 330 * k, 12); ctx.fill();
-    for (let i = 0; i < Math.floor(k * 10); i++) F.note2d(ctx, x, y + 140 - i * 32, 0.7, 0);
+    for (let i = 0; i < Math.floor(k * 10); i++) F.banknote2d(ctx, x, y + 135 - i * 30, 1.05, 0);
     label(ctx, x, y + 200, 'notes inside', 42, '#fffdf7', 'center', 'Caveat', 700); ctx.restore();
   } else {
     darkBg(ctx, 0.45 * clamp((t - pp) / 0.4));

@@ -1,4 +1,12 @@
 // 2D extras drawn over the 3D frame (scrapbook layer): music notes, tears, sketch cards, tallies, smoke, flashes.
+// a plain banknote (no real design): pale green paper, a darker roundel and the value
+export function banknote2d(ctx, x, y, s = 1, rot = 0, val = '10') {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  ctx.fillStyle = '#b9d0a8'; ctx.strokeStyle = '#4e7a4e'; ctx.lineWidth = 4; ctx.beginPath(); ctx.roundRect(-70, -32, 140, 64, 6); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#4e7a4e'; ctx.beginPath(); ctx.arc(0, 0, 18, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#e6efd8'; ctx.font = '900 16px Montserrat'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(val, 0, 1);
+  ctx.restore();
+}
 export function note2d(ctx, x, y, s = 1, rot = 0, col = '#fffdf7') {
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
   ctx.fillStyle = col; ctx.strokeStyle = col; ctx.lineWidth = 6; ctx.lineCap = 'round';

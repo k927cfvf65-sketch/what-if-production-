@@ -30,7 +30,7 @@ shot('h_phone', SM, (S, t) => {
   if (t < wt) { inHand(a, SM.held.phone, 1, [0, -0.02, 0.06], [0.6, 0, 0]); SM.held.phone.setScreen('declined', CP.SCR.declined); }
   pose(b, { pos: t < wt ? [x + 0.9, 0, 1.1] : [x + 0.72, 0, 0.3], ry: t < wt ? Math.PI : -Math.PI / 2 + 0.3, T: S.T, pose: t > wt ? { l: [1.0, 0.2, -0.5], r: [0.1, 0, -0.1] } : 'relax', face: t > wt + 1.0 ? 'shocked' : 'determined', headPitch: 0.2 });
   if (t > wt) { inHand(b, SM.held.watch, 0, [0, -0.01, 0], [0, 0, Math.PI / 2]); SM.held.watch.scale.setScalar(1.3); }
-  SM.tills[2].cm.setState(t > wt + 0.9 ? 'declined' : t > wt ? 'wait' : t > 0.9 ? 'declined' : 'wait', '£23.10', t * 2); SM.tills[2].cm.glow.intensity *= 0.3;
+  SM.tills[2].cm.setState(t > wt + 0.9 ? 'declined' : t > wt ? 'wait' : t > 0.9 ? 'declined' : 'wait', '£23.10', t * 2); SM.tills.forEach(T => (T.cm.glow.intensity = 0));
   // the reindeer jumper man, shaking his card
   const dx = TILL_X[3];
   pose(SM.deer, { pos: [dx + 0.75, 0, 0.15], ry: -Math.PI / 2 + 0.4, T: S.T, pose: t > sh ? { l: [0.2, 0, -0.2], r: [1.4 + Math.sin(t * 22) * 0.25, 0.2, -0.6] } : 'relax', face: t > sh ? 'determined' : 'sad', headPitch: 0.15 });

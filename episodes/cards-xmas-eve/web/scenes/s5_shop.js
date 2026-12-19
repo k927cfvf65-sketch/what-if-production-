@@ -34,7 +34,7 @@ sfx('paper', at('c_label', null, 0.05), -24, { seed: 401 }); sfx('thump', at('c_
 shot('c_sign', SN, (S, t) => {
   const cs = S.c('cash', 5.39);
   SN.mood('night'); SNX.cashSign.visible = true;
-  const w = walk(t, 0, 3.2, [4.2, 0.14, -0.4], [1.2, 0.14, -1.6], 11);
+  const w = walk(t, 0, 3.2, [4.4, 0.14, -0.3], [2.05, 0.14, -1.7], 11);
   pose(SN.you, { pos: w.pos, ry: t < 3.2 ? w.ry : -2.6, walk: w.walk, T: S.T, face: t > cs ? 'surprised' : 'neutral' });
   pose(SN.mum, { pos: [w.pos[0] + 0.6, 0.14, w.pos[2] + 0.35], ry: t < 3.2 ? w.ry : -2.75, walk: w.walk, T: S.T, face: t > cs ? 'sad' : 'neutral' });
   if (t < cs - 0.1) return C(S, { p: [3.8, 1.55, 3.6], p2: [3.0, 1.5, 2.8], l: [0.6, 1.25, -2.6], f: 40, dof: [0.003, 0.006] });
