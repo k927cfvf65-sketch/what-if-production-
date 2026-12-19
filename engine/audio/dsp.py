@@ -506,3 +506,145 @@ def pc_hum(dur, seed=26):
         i = int(r.uniform(0, n - 600))
         ticks[i:i + 500] += bp(r.standard_normal(500), 2000, 6000) * np.exp(-np.arange(500) / 60) * r.uniform(0.05, 0.25)
     return np.vstack([fan + ticks, fan + ticks * 0.7])
+
+
+# ---------------------------------------------------------------- shop and street foley (v3 Christmas episodes)
+def _partials(fs, amps, decays, d):
+    t = t_(d)
+    return sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t / dc) for f, a, dc in zip(fs, amps, decays))
+
+
+def bell(seed=40):
+    """Shop door bell on a spring: two or three small inharmonic strikes as it swings."""
+    r = rng(seed)
+    f = r.uniform(2100, 2500)
+    out = np.zeros(secs(1.4))
+    for k, (at, a) in enumerate(((0.0, 1.0), (r.uniform(0.11, 0.15), 0.55), (r.uniform(0.26, 0.32), 0.3))):
+        x = _partials([f, f * 2.41, f * 4.07], [1.0, 0.45, 0.2], [0.35, 0.18, 0.07], 1.0) * a
+        x += 0.25 * a * hp(r.standard_normal(secs(1.0)), 3000) * np.exp(-t_(1.0) / 0.003)
+        i = secs(at)
+        out[i:i + x.size] += x[:out.size - i]
+    return fade(out, 0.001, 0.2) * 0.16
+
+
+def chime(seed=41):
+    """Soft two-note 'payment sent' chime (a fifth apart)."""
+    r = rng(seed)
+    f = r.uniform(1300, 1400)
+    out = np.zeros(secs(0.9))
+    for at, ff in ((0.0, f), (0.12, f * 1.5)):
+        x = _partials([ff, ff * 2, ff * 3], [1.0, 0.25, 0.08], [0.25, 0.12, 0.05], 0.75)
+        i = secs(at)
+        out[i:i + x.size] += x[:out.size - i]
+    return fade(out, 0.004, 0.1) * 0.14
+
+
+def tick(seed=42):
+    """One clock or counter tick: a crisp click with a small wooden body."""
+    r = rng(seed)
+    t = t_(0.04)
+    x = hp(r.standard_normal(t.size), 2500) * np.exp(-t / 0.0025) + 0.5 * np.sin(2 * np.pi * r.uniform(1400, 1800) * t) * np.exp(-t / 0.006)
+    return x * 0.3
+
+
+def clock(seed=43, n=4):
+    """A wall clock: tick, tock, tick, tock (about 2 s)."""
+    out = np.zeros(secs(n * 0.5 + 0.1))
+    for k in range(n):
+        x = tick(seed + k)
+        if k % 2:
+            x = lp(x, 2400) * 1.3                           # the tock is a little darker
+        i = secs(k * 0.5)
+        out[i:i + x.size] += x
+    return out
+
+
+def coin(seed=44):
+    """A coin set down on a counter: a bright metal ring and one small bounce."""
+    r = rng(seed)
+    f = r.uniform(4200, 5600)
+    out = np.zeros(secs(0.5))
+    for at, a in ((0.0, 1.0), (r.uniform(0.06, 0.09), 0.4)):
+        x = _partials([f, f * 1.47, f * 2.31], [1.0, 0.6, 0.3], [0.06, 0.04, 0.02], 0.3) * a
+        x += 0.4 * a * hp(r.standard_normal(x.size), 3500) * np.exp(-t_(0.3) / 0.002)
+        i = secs(at)
+        out[i:i + x.size] += x[:out.size - i]
+    return fade(out, 0.001, 0.05) * 0.15
+
+
+def crowd(dur=6.0, seed=45):
+    """A waiting crowd: murmur with a soft swell in and out."""
+    x = murmur(dur, seed, 1.5, 2400)
+    n = x.shape[1]
+    e = np.minimum(1, np.minimum(np.arange(n) / secs(1.2), (n - np.arange(n)) / secs(1.5)))
+    return x * e * 3.0
+
+
+def door(seed=46):
+    """A shop door opening: latch click, a short swish of air, a soft thud as it settles."""
+    r = rng(seed)
+    out = np.zeros(secs(0.8))
+    c = click(1900, 0.02, seed, 0.6)
+    out[:c.size] += c
+    sw = bp(r.standard_normal(secs(0.35)), 300, 2500) * env(secs(0.35), 0.12, 0.2) * 0.12
+    i = secs(0.06)
+    out[i:i + sw.size] += sw
+    th = thump(120, 60, 0.25, seed, 0.1) * 0.5
+    i = secs(0.42)
+    out[i:i + th.size] += th[:out.size - i]
+    return out
+
+
+def drawer(seed=47):
+    """A till drawer sliding out: a short rumble, a stop and the little bell inside."""
+    r = rng(seed)
+    out = np.zeros(secs(1.0))
+    sl = lp(r.standard_normal(secs(0.16)), 1200) * env(secs(0.16), 0.02, 0.06) * 0.3
+    out[:sl.size] += sl
+    th = thump(140, 80, 0.15, seed, 0.3) * 0.6
+    i = secs(0.15)
+    out[i:i + th.size] += th
+    b = _partials([3100, 3100 * 2.4], [1.0, 0.3], [0.2, 0.08], 0.6) * 0.12
+    out[i:i + b.size] += b[:out.size - i]
+    return out
+
+
+def laugh(seed=48, voices=3):
+    """A small group laughing together, a little way off: voiced 'ha' syllables on an /a/ vowel."""
+    r = rng(seed)
+    out = np.zeros((2, secs(1.6)))
+    for v in range(voices):
+        f0 = r.uniform(140, 260)
+        start = r.uniform(0, 0.25)
+        nsyl = int(r.integers(4, 7))
+        rate = r.uniform(4.5, 6.0)
+        pan = r.uniform(-0.6, 0.6)
+        for k in range(nsyl):
+            d = r.uniform(0.07, 0.11)
+            t = t_(d)
+            ph = np.cumsum(f0 * (1 + 0.04 * r.standard_normal()) * (1 - 0.15 * k / nsyl) * np.ones(t.size)) / SR
+            src = np.sign(np.sin(2 * np.pi * ph)) * 0.5 + 0.5 * r.standard_normal(t.size) * 0.4   # buzzy source, a little breath
+            x = bp(src, 600, 950) + 0.6 * bp(src, 1100, 1400) + 0.15 * bp(src, 2400, 2900)
+            x *= np.sin(np.pi * np.arange(t.size) / t.size) ** 1.5 * (1 - 0.6 * k / nsyl)
+            i = secs(start + k / rate)
+            th = (pan + 1) * np.pi / 4
+            j = min(out.shape[1], i + x.size)
+            out[:, i:j] += np.vstack([x * np.cos(th), x * np.sin(th)])[:, :j - i]
+    return lp(out, 3200) * 0.35
+
+
+def tape(seed=49):
+    """Sticky tape pulled off the roll: a quick crackly rip."""
+    r = rng(seed)
+    n = secs(r.uniform(0.25, 0.35))
+    imp = (r.random(n) < 0.03).astype(float) * r.uniform(0.3, 1.0, n)
+    x = bp(signal.lfilter([1], [1, -0.6], imp), 1500, 7000) + 0.2 * bp(r.standard_normal(n), 2000, 6000)
+    return fade(x * env(n, 0.02, 0.08), 0.002, 0.02) * 0.35
+
+
+def keytap(seed=50):
+    """One keyboard key: a plastic click with a soft bottom-out."""
+    r = rng(seed)
+    t = t_(0.05)
+    x = hp(r.standard_normal(t.size), 1800) * np.exp(-t / 0.003) * 0.6 + np.sin(2 * np.pi * r.uniform(280, 360) * t) * np.exp(-t / 0.008) * 0.4
+    return x * 0.35
